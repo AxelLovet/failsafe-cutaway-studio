@@ -5,7 +5,7 @@ Dépôt public `AxelLovet/failsafe-cutaway-studio`, workflow `produce`, sans auc
 ```
 author (1 machine)  sujet, scénario, scènes, brouillon critiqué   -> état dans Git, mémoire en cache
 render (10 machines) images du film final, 720p remonté en 1080p
-finish (1 machine)  montage, 15 mesures, dossier ready/           -> artefact « short-… », 4 jours
+finish (1 machine)  montage, 15 mesures, dossier ready/           -> artefact « short-… », 14 jours
 ```
 
 ## Choix (décembre 2026)
@@ -25,8 +25,19 @@ finish (1 machine)  montage, 15 mesures, dossier ready/           -> artefact «
 ## Secrets
 `CLAUDE_CODE_OAUTH_TOKEN` est un secret chiffré de l'environnement GitHub `production`. Seule l'étape d'écriture le reçoit ; Blender, qui exécute du code écrit par un agent, ne le voit jamais. Un agent n'a jamais à la fois le web et les fichiers. Validité : un an (`claude setup-token` pour le renouveler).
 
+## Réveil
+Les horaires de GitHub se sont révélés peu fiables (aucun déclenchement en 3 h le 27.12.2026). Le workflow `battement` attend 30 min sur le minuteur de l'environnement `attente`, sans occuper de machine, réveille production et publication, puis se relance. L'horaire GitHub ne sert qu'à le ranimer.
+
+## Publication (`studio/publish.py`)
+`ready` -> envoi privé (`uploaded`) -> traitement YouTube terminé -> public (`published`), avec la bonne chaîne vérifiée à chaque passage. Chaque étape est enregistrée dans Git avant la suivante ; une étiquette cachée permet de reconnaître une vidéo déjà envoyée si nos notes sont perdues. Réglages : `config/publishing.json` (activée, 3 par jour au plus, 8 h entre deux, 4 films d'avance au plus).
+
+- Panne réseau : l'envoi reprend où il s'était arrêté. Quota YouTube atteint : reporté sans bruit. Vidéo refusée : laissée de côté, la suivante passe.
+- Notifications : ticket GitHub « Vidéos publiées » (lien à chaque publication) et « Alertes du studio » (connexion perdue tout de suite ; autre panne après 3 échecs ; aucun film depuis 48 h).
+- Statistiques officielles une fois par jour, gardées hors du dépôt public, résumées aux agents à partir de 3 films ayant 200 vues.
+
 ## Commandes
-- Lancer maintenant : onglet Actions > produce > Run workflow.
-- Voir un résultat : `productions/<id>/preview.jpg`, et le film dans les artefacts du passage.
-- Suspendre : Actions > produce > Disable workflow.
-- Après une panne : rien à faire, le passage suivant reprend l'épisode.
+- **Tout suspendre ou reprendre :** Actions > « Suspendre ou reprendre » > Run workflow. Annule aussi la production en cours.
+- Produire tout de suite : Actions > produce > Run workflow.
+- Voir un résultat : `productions/<id>/preview.jpg`, et le film dans les artefacts du passage (14 jours).
+- Après une panne : rien à faire.
+- Reconnecter YouTube : `connecter-youtube.cmd`, puis coller le secret `YOUTUBE_OAUTH`.

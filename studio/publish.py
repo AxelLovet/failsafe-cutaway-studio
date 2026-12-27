@@ -160,6 +160,7 @@ if __name__ == "__main__":
         act, pid = (None, None) if paused() else due(episodes()); print(json.dumps({"act": act or "", "pid": pid or "", "run": str(episodes()[pid].get("film", "")) if act == "upload" else ""}))
     elif cmd == "run": run(Path(sys.argv[2]))
     elif cmd == "watchdog": watchdog()
+    elif cmd == "enough": sys.exit(0 if sum(s["state"] in ("ready", "uploaded") and bool(s.get("film")) for s in episodes().values()) >= RULES["max_waiting"] else 1)
     elif cmd == "hello": notify("Vidéos publiées", "ceci est un test de notification du studio. Vous recevrez un message comme celui-ci à chaque vidéo publiée.")
     elif cmd == "ok": healthy()
     elif cmd == "failed": trouble("Production interrompue", " ".join(sys.argv[2:]) or "voir le journal du passage")

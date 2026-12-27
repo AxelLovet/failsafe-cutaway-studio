@@ -26,6 +26,7 @@ jobs:
         run: |
           if [ -f productions/.paused ]; then echo "suspended by the owner"; exit 0; fi
           python3 -m studio.publish watchdog || true
+          if python3 -m studio.publish enough; then echo "enough films are waiting"; exit 0; fi
           slot=$(( ($(date +%s) - 21600) / 28800 )); last=$(cat productions/.last-slot 2>/dev/null || echo 0)
           if { [ "${{ github.event_name }}" != schedule ] && [ "${{ inputs.auto }}" != true ]; } || [ "$slot" -gt "$last" ]; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "slot $slot already served"; fi
   author:
