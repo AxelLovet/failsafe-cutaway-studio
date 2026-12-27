@@ -3,11 +3,11 @@ import json
 from pathlib import Path
 from .core import CFG, DATA, LIMITS, ROOT, checkpoint, check_resources, run
 
-def job(prod, shot, duration, out, only=None, percent=100, samples=None):
+def job(prod, shot, duration, out, only=None, percent=100, samples=None, trial=False):
     r = CFG["render"]
     return {"production_dir": str(ROOT / "productions" / prod), "shot": shot, "duration": duration, "frames": round(duration * r["fps"]),
             "fps": r["fps"], "width": r["width"], "height": r["height"], "samples": samples or r["samples"], "percent": percent,
-            "out": str(out), "control_dir": str(DATA), "only": only, "look": r.get("look")}
+            "out": str(out), "control_dir": str(DATA), "only": only, "look": r.get("trial_look", r.get("look")) if trial else r.get("look")}
 
 def drop_frozen(folder, threshold=.02, run_length=3):
     """Delete everything from the first run of identical frames, so a retry renders them again. Returns how many were dropped."""

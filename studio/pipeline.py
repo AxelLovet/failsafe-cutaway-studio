@@ -1,6 +1,6 @@
 """Executive producer: runs a production end to end, resumable, budgeted, stoppable.
 python -m studio.pipeline <production> [--draft] [--workers N]"""
-import argparse, json, re, time
+import argparse, json, re, shutil, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from .core import CFG, DATA, LIMITS, ROOT, Stopped, checkpoint, digest, tx
@@ -59,7 +59,7 @@ def fact_gate(pid):
 def produce(pid, draft=False, workers=2):
     P, pdir, work = audio.production(pid), ROOT / "productions" / pid, DATA / "cache" / pid
     work.mkdir(parents=True, exist_ok=True); A, src = work / "audio", lambda n: ROOT / "studio" / n
-    pc, smp = (25, 8) if draft else (CFG["render"].get("percent", 100), CFG["render"]["samples"]); tag = "draft" if draft else "final"
+    pc, smp = (25, CFG["render"].get("trial_samples", 8)) if draft else (CFG["render"].get("percent", 100), CFG["render"]["samples"]); tag = "draft" if draft else "final"; hold = CFG["render"].get("draft_hold", 1) if draft else 1
     ok = work / "facts.ok"
     step(pid, "facts", "gate", [P["claims"], [s["claims"] for s in P["shots"]]], ok, lambda: (fact_gate(pid), ok.write_text("ok")))
     tf = work / "timeline.json"; script = [P["shots"], P["languages"]]
@@ -71,7 +71,10 @@ def produce(pid, draft=False, workers=2):
     def shot(s):
         d = shot_dir(pid, s, tag, pc, smp); h = d.name; mark = d / "done"
         def go():
-            if len(list(d.glob("[0-9]*.png"))) < s["frames"]: render.render(render.job(pid, s["id"], s["duration"], d, None, pc, smp), DATA / "cache" / f"render_{s['id']}.log")
+            only = sorted({*range(0, s["frames"], hold), s["frames"] - 1}) if hold > 1 else None
+            if len(list(d.glob("[0-9]*.png"))) < s["frames"]: render.render(render.job(pid, s["id"], s["duration"], d, only, pc, smp, draft), DATA / "cache" / f"render_{s['id']}.log")
+            for f in range(s["frames"]) if only else ():      # each drawing is held, as in hand-drawn animation
+                if not (d / f"{f:05d}.png").exists(): shutil.copyfile(d / f"{f - f % hold:05d}.png", d / f"{f:05d}.png")
             bad = render.drop_frozen(d)
             if bad: raise RuntimeError(f"{bad} frozen frames dropped, will re-render")
             n = len(list(d.glob("[0-9]*.png")))
@@ -100,7 +103,7 @@ def time_shots(pid):
 
 def shot_dir(pid, s, tag, pc, smp):
     """Where the frames of a shot live; the name is a fingerprint of everything that shapes the picture, equal on every machine."""
-    pdir, src = ROOT / "productions" / pid, lambda n: ROOT / "studio/blender" / n; fx = [src("fx.py")] if "from fx import" in (pdir / "scenes.py").read_text(encoding="utf-8") else []; look = CFG["render"].get("look")
+    pdir, src = ROOT / "productions" / pid, lambda n: ROOT / "studio/blender" / n; fx = [src("fx.py")] if "from fx import" in (pdir / "scenes.py").read_text(encoding="utf-8") else []; look = CFG["render"].get("trial_look", CFG["render"].get("look")) if tag == "draft" else CFG["render"].get("look")
     h = digest([s["duration"], shot_source(pdir / "scenes.py", s["id"]), pc, smp, *([look] if look else [])], audio.events_fn(pid)(s["id"], s["duration"]), src("kit.py"), *fx)
     return DATA / "cache" / pid / tag / f"{s['id']}_{h}"
 

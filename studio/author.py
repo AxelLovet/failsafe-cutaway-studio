@@ -196,7 +196,7 @@ def stills(pid, code_path, shot, D, ev):
     if err.exists(): return None, err.read_text(encoding="utf-8")
     for attempt in (1, 2):
         t0 = time.time()
-        try: log = render.render(render.job(pid, shot, D, o, fr, 35, 12)); break
+        try: log = render.render(render.job(pid, shot, D, o, fr, 35, CFG["render"].get("trial_samples", 12), True)); break
         except TimeoutError: why = "the scene is far too heavy to render: use fewer objects and particles"
         except RuntimeError as e:
             checkpoint(); why = str(e); tb = why.rfind("Traceback")
