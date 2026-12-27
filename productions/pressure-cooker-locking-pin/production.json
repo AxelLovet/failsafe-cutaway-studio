@@ -1,0 +1,170 @@
+{
+ "id": "pressure-cooker-locking-pin",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "The Pressure That Locks Your Cooker"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "PRESSURE",
+    "LOCKS IT"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "A pressurized cooker can release hot food and steam if opened."
+   },
+   "claims": [
+    "c3"
+   ],
+   "picture": "Wide dollhouse kitchen in dark petrol and warm amber light. A big-headed vinyl cook watches a closed pressure cooker from a safe distance. A restrained cutaway reveals pale steam and rounded food shapes beneath the lid; nothing erupts."
+  },
+  {
+   "id": "hidden",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "But on some cookers, a small locking pin is watching the pressure for you."
+   },
+   "claims": [
+    "c1",
+    "c2"
+   ],
+   "picture": "The camera moves into a macro cutaway of the lid and handle, revealing the vermilion pin in its guide. All other parts are neutral-colored."
+  },
+  {
+   "id": "steam",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Inside the sealed pot, steam builds pressure around the food."
+   },
+   "claims": [
+    "c4"
+   ],
+   "picture": "A wider cutaway shows pale steam gathering above simple food shapes inside the sealed pot. The vermilion pin remains visible beside the lid."
+  },
+  {
+   "id": "rises",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "As that pressure builds, the pin rises through its guide."
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "Side-on macro cutaway: the vermilion pin moves upward through its neutral-colored guide beside the closed lid."
+  },
+  {
+   "id": "blocks",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Up there, it blocks the lid from opening under pressure."
+   },
+   "claims": [
+    "c2"
+   ],
+   "picture": "Extreme close-up of the raised vermilion pin occupying the lid's opening path. A ghosted neutral lid outline nudges toward the pin and stops."
+  },
+  {
+   "id": "drops",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "When the pressure is released, the same pin drops back down."
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "In the same cutaway, pale steam thins and the vermilion pin descends from the lid's path. The lid remains closed."
+  },
+  {
+   "id": "indicator",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "On this design, the lowered indicator also tells you the pressure has been released."
+   },
+   "claims": [
+    "c5"
+   ],
+   "picture": "Medium view of the cooker on the counter. The big-headed vinyl cook watches the fully lowered vermilion pin from a safe distance; the lid remains closed."
+  },
+  {
+   "id": "close",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "Go back to that raised pin: it's standing between you and an opening lid."
+   },
+   "claims": [
+    "c2"
+   ],
+   "picture": "A visual rewind returns to an extreme close-up of the raised vermilion pin blocking the lid. The camera pulls back just enough to reveal the restrained steam cutaway from the opening."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "Tefal describes an indicator that rises as pressure builds and drops when pressure is released.",
+   "sources": [
+    "https://www.tefal.com/instructions-for-use/csp/9100009318"
+   ],
+   "quote": "rises when pressure builds inside the cooker and drops when it is released",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "Tefal says a raised locking indicator pin prevents the cooker from being opened.",
+   "sources": [
+    "https://www.tefal.com/instructions-for-use/csp/9100009318"
+   ],
+   "quote": "locking indicator pin is raised and prevents it from being opened.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "An interlock lid prevents opening under pressure, protecting against a sudden release of hot liquid, steam and food.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pressure_cooker"
+   ],
+   "quote": "preventing accidents from a sudden release of hot liquid, steam and food.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "A pressure cooker is a sealed vessel that cooks food using high-pressure steam and liquid.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pressure_cooker"
+   ],
+   "quote": "A pressure cooker is a sealed vessel used for cooking food with the use of high pressure steam and water or a water-based liquid",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "Tefal says that when the pressure indicator is down, all pressure has been released.",
+   "sources": [
+    "https://www.tefal.com/instructions-for-use/csp/9100009318"
+   ],
+   "quote": "When the pressure indicator is down, all pressure has been released.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

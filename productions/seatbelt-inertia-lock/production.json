@@ -1,0 +1,168 @@
+{
+ "id": "seatbelt-inertia-lock",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Your Seatbelt Can Lock Before You Pull It"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "THE CAR",
+    "TRIGGERS IT"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Your car brakes hard. Your belt can lock before you pull it."
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "Wide side view: a dark petrol toy car brakes under amber streetlight. Inside, a big-headed vinyl driver leans forward, hands away from the charcoal seatbelt."
+  },
+  {
+   "id": "slack",
+   "pad": 0.35,
+   "estimate": 7.17,
+   "vo": {
+    "en": "On an ordinary drive, your belt needs to move with you. So how can it hold you back?"
+   },
+   "claims": [
+    "c2"
+   ],
+   "picture": "Interior medium shot: the toy driver reaches toward the dashboard as the charcoal belt gently extends."
+  },
+  {
+   "id": "reveal",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "In one design, the answer is inside the retractor: a little pendulum."
+   },
+   "claims": [
+    "c3"
+   ],
+   "picture": "The belt retractor opens like a doll's house. Camera pushes into a macro cutaway of a vermilion weighted pendulum hanging beside a charcoal toothed reel."
+  },
+  {
+   "id": "tip",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Brake hard, and the car slows. The pendulum swings away from vertical."
+   },
+   "claims": [
+    "c3"
+   ],
+   "picture": "Close side cutaway: the dark petrol housing abruptly slows while the vermilion pendulum swings away from vertical."
+  },
+  {
+   "id": "pawl",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "That swing moves a tiny catch, called a pawl, into a toothed gear."
+   },
+   "claims": [
+    "c3"
+   ],
+   "picture": "Extreme macro: the vermilion pendulum lifts a charcoal pawl into the teeth of a charcoal gear. Amber light picks out the contact."
+  },
+  {
+   "id": "lock",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "The gear stops the reel, so the belt cannot keep feeding out."
+   },
+   "claims": [
+    "c4"
+   ],
+   "picture": "Macro cutaway: the charcoal gear and reel stop turning together; the belt stops unwinding. The vermilion pendulum remains tipped."
+  },
+  {
+   "id": "close",
+   "pad": 0.35,
+   "estimate": 7.91,
+   "vo": {
+    "en": "You keep moving forward. But the car slowing can make the belt hold you back, even before you pull it."
+   },
+   "claims": [
+    "c1",
+    "c5",
+    "c6"
+   ],
+   "picture": "Return to the opening wide view: the toy driver moves forward into the charcoal belt, which holds them back. The camera drifts toward a cutaway of the retractor, where the vermilion pendulum remains visible."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "A vehicle-sensitive retractor can lock in response to vehicle deceleration caused by braking.",
+   "sources": [
+    "https://patents.google.com/patent/US3938754"
+   ],
+   "quote": "deceleration or change in orientation of the vehicle, which may result from cornering, braking or overturning",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "The occupant can move relatively freely while the reel keeps the belt taut.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Seat_belt"
+   ],
+   "quote": "The vehicle occupant can move around with relative freedom while the spring tension of the reel keeps the belt taut against the occupant.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "Vehicle-sensitive retractors can use a pendulum, a belt reel and a pawl that engages a ratchet wheel on the reel.",
+   "sources": [
+    "https://patents.google.com/patent/US3938754"
+   ],
+   "quote": "a pendulum assembly. Typically, such retractors also include a belt reel which is continually biased in a retracting direction and a pawl which is engageable with a ratchet wheel on the belt reel",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "A locking pawl can engage ratchet wheels and lock the spool against rotation in the belt-withdrawal direction.",
+   "sources": [
+    "https://patents.google.com/patent/US5145123A/en"
+   ],
+   "quote": "causes the locking pawl to pivot into engagement with the ratchet wheels and lock the spool against rotation in the belt withdrawal direction",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "In a collision, occupants continue moving in their original direction when the vehicle abruptly stops or changes direction.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GAOREPORTS-PEMD-95-4/html/GAOREPORTS-PEMD-95-4.htm"
+   ],
+   "quote": "As automobiles abruptly stop or change direction in a collision, occupants continue moving in the original direction of travel.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "A pendulum assembly can prevent further belt withdrawal and restrain the occupant.",
+   "sources": [
+    "https://patents.google.com/patent/US3938754"
+   ],
+   "quote": "the pendulum assembly 30 causes the ratchet wheels to prevent the belt from being withdrawn any further from the retractor, thereby restraining the occupant",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

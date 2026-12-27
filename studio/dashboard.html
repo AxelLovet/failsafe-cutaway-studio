@@ -1,0 +1,37 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Failsafe Studio</title><link rel="icon" href="data:,">
+<style>
+:root{--bg:#0d1719;--p:#142225;--l:#26393d;--t:#e9e4d8;--m:#93a5a5;--v:#ff5a2a;--ok:#6fc49a;--w:#f0b34a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:15px/1.5 "Segoe UI",system-ui,sans-serif}
+header{position:sticky;top:0;z-index:2;display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:14px 28px;background:var(--bg);border-bottom:1px solid var(--l)}
+h1{font-size:19px;margin:0}h2{font-size:16px;margin:0 0 14px}#st{color:var(--m);flex:1;min-width:200px}
+button{font:600 14px "Segoe UI";color:var(--t);background:var(--p);border:1px solid var(--l);border-radius:6px;padding:9px 16px;cursor:pointer}button:hover{border-color:var(--m)}button:focus-visible{outline:2px solid var(--w);outline-offset:2px}
+#stop{background:var(--v);border-color:var(--v);color:#190800}main{max-width:1320px;margin:auto;padding:26px 28px 70px;display:grid;gap:34px}
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}video{width:100%;aspect-ratio:9/16;background:#000;border-radius:8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:34px}@media(max-width:900px){.two{grid-template-columns:1fr}main{padding:20px 16px}}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--l);vertical-align:top}th{color:var(--m);font-weight:500}td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}.ok{color:var(--ok)}.bad{color:var(--v)}.warn{color:var(--w)}.m{color:var(--m)}
+.depts{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px 28px}.depts h3{font-size:14px;color:var(--m);font-weight:500;margin:0 0 6px;border-bottom:1px solid var(--l);padding-bottom:5px}.a{padding:7px 0}.a b{font-weight:600}.a.on b{color:var(--w)}.a p{margin:2px 0;color:var(--m);font-size:13.5px}
+progress{width:100%;height:8px;accent-color:var(--w)}details summary{cursor:pointer;color:var(--m)}
+</style><header><h1>Failsafe Studio</h1><div id="st" role="status">Chargement…</div><button data-a="pause">Mettre en pause</button><button data-a="resume">Reprendre</button><button id="stop" data-a="stop">Arrêt général</button></header>
+<main><section id="live"></section><section><h2>Vidéos et contrôles</h2><div class="vids" id="vids"></div></section>
+<section><h2>Équipe</h2><div class="depts" id="ag"></div></section>
+<div class="two"><section><h2>Prêt à publier, en attente de votre accord</h2><div class="scroll" id="pk"></div></section><section><h2>Défauts relevés</h2><div class="scroll" id="df"></div></section></div>
+<div class="two"><section><h2>Tâches</h2><div class="scroll" id="tk"></div></section><section><h2>Incidents</h2><div class="scroll" id="er"></div></section></div>
+<section><h2>Connecteurs évalués</h2><div class="scroll" id="cn"></div></section>
+<section><h2>Décisions</h2><div class="scroll" id="dc"></div></section></main>
+<script>
+const $=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),d=t=>new Date(t*1e3).toLocaleString('fr-CH',{dateStyle:'short',timeStyle:'short'}),S={done:'terminé',running:'en cours',failed:'échec',interrupted:'interrompu'},K={done:'ok',running:'warn',failed:'bad',interrupted:'warn'};
+const tb=(h,r,z)=>r.length?`<table><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${r.map(x=>`<tr>${x.join('')}</tr>`).join('')}</table>`:`<p class="m">${z}</p>`,td=(x,c='')=>`<td class="${c}">${x}</td>`;let last='';
+async function load(){let s;try{s=await(await fetch('/api/state')).json()}catch{$('st').textContent='Tableau de bord déconnecté.';return}
+const r=s.resources;$('st').innerHTML=`${s.stop?'<b class="bad">Arrêt général actif : rien ne peut démarrer</b>':s.pause?'<b class="warn">En pause</b>':s.progress.length?'<b class="warn">Production en cours</b>':'<b class="ok">Au repos</b>'} · mémoire libre ${r.ram_free_gb} Go · disque libre ${r.disk_free_gb} Go · ${s.cost.hours??0} h de calcul · ${s.cost.chf??0} CHF dépensés sur ${s.limits.budget_chf} autorisés · publication ${s.publishing.enabled?'activée':'désactivée'}`;
+$('live').innerHTML=s.progress.length?'<h2>Rendu en cours</h2>'+s.progress.map(p=>`<div>${e(p.shot)} <span class="m">${p.done} / ${p.total} images</span><progress max="${p.total}" value="${p.done}"></progress></div>`).join(''):'';
+const v=JSON.stringify(s.videos);if(v!==last){last=v;$('vids').innerHTML=s.videos.map(x=>{const c=x.qc?.checks||[],b=c.filter(y=>!y.passed);return`<div><video controls preload="metadata" src="${e(x.url)}?t=${x.ts}"></video><div><b>${e(x.name)}</b> <span class="m">${x.mb} Mo, ${d(x.ts)}</span></div>${x.qc?`<details><summary class="${b.length?'bad':'ok'}">${c.length-b.length} contrôles réussis sur ${c.length}</summary>${c.map(y=>`<div class="${y.passed?'m':'bad'}">${e(y.name)} : ${e(y.value)}</div>`).join('')}</details>`:'<span class="m">Pas encore contrôlée</span>'}</div>`}).join('')||'<p class="m">Aucune vidéo produite.</p>'}
+const g={};s.agents.forEach(a=>(g[a.dept]??=[]).push(a));$('ag').innerHTML=Object.entries(g).map(([k,l])=>`<div><h3>${e(k)}</h3>${l.map(a=>`<div class="a ${a.active?'on':''}"><b>${e(a.id)}</b> <span class="m">${a.kind==='claude'?'agent Claude, à la demande':'programme'}${a.active?', actif':''}${a.runs?`, ${a.runs} exécutions${a.failed?`, <span class="bad">${a.failed} échecs</span>`:''}`:''}</span><p>${e(a.mission)}</p></div>`).join('')}</div>`).join('');
+$('pk').innerHTML=tb(['Plateforme','Langue','Titre'],s.packages.map(p=>[td(e(p.platform.replace('_',' '))),td(e(p.lang)),td(e(p.title))]),'Rien à valider.');
+$('df').innerHTML=tb(['Version','Gravité','Défaut','État'],s.defects.map(x=>[td(e(x.version)),td(e(x.severity)),td(e(x.description)),td(e(x.status),/corrig/.test(x.status)?'ok':'warn')]),'Aucun défaut enregistré.');
+$('tk').innerHTML=tb(['Tâche','État','Durée'],s.tasks.map(t=>[td(e(t.id)),td(S[t.status]||e(t.status),K[t.status]),td(t.seconds!=null?Math.round(t.seconds)+' s':'','n')]),'Aucune tâche.');
+$('er').innerHTML=tb(['Quand','Tâche','Cause'],s.errors.map(x=>[td(d(x.started),'n'),td(e(x.task)),td(e((x.error||'').slice(-160)))]),'Aucun incident.');
+$('cn').innerHTML=tb(['Connecteur','Besoin','Licence','Verdict','Raison'],s.connectors.map(x=>[td(e(x.name)),td(e(x.need)),td(e(x.license)),td({integrated:'intégré',deferred:'reporté',rejected:'écarté',watch:'à suivre'}[x.verdict],{integrated:'ok',deferred:'warn',watch:'warn'}[x.verdict]||'m'),td(e(x.reason))]),'Aucun connecteur évalué.');
+$('dc').innerHTML=tb(['Sujet','Choix','Raison'],s.decisions.map(x=>[td(e(x.title)),td(e(x.choice)),td(e(x.reason))]),'Aucune décision enregistrée.')}
+document.querySelectorAll('button').forEach(b=>b.onclick=async()=>{await fetch('/api/'+b.dataset.a,{method:'POST',headers:{'X-Studio':'1'}});load()});load();setInterval(load,3000)
+</script></html>

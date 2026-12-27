@@ -1,0 +1,25 @@
+name: studio setup
+description: Blender, FFmpeg, voice and listening models, Python packages. Every download is pinned.
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with: {python-version: '3.11', cache: pip}
+    - id: tools
+      uses: actions/cache@v4
+      with: {path: "/opt/blender\n/tmp/studio/models", key: tools-blender5.2.6-kokoro1-whisperbase}
+    - shell: bash
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg libgl1 libegl1 libxi6 libxrender1 libxkbcommon0 libxfixes3 libsm6 libxxf86vm1 mesa-vulkan-drivers >/dev/null
+        pip install -q -r requirements.txt
+        if [ ! -x /opt/blender/blender ]; then
+          curl -fsSL --retry 5 -o /tmp/b.tar.xz https://download.blender.org/release/Blender5.2/blender-5.2.6-linux-x64.tar.xz
+          echo "cb46b4a3f2cb033e4a1813d024ca5b184bd8738194e5aca8e6d313cd8a4cde4e  /tmp/b.tar.xz" | sha256sum -c
+          sudo mkdir -p /opt/blender; sudo chown "$USER" /opt/blender; tar xJf /tmp/b.tar.xz -C /opt/blender --strip-components=1; rm /tmp/b.tar.xz
+        fi
+        M=/tmp/studio/models; mkdir -p $M; R=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+        [ -f $M/kokoro-v1.0.onnx ] || curl -fsSL --retry 5 -o $M/kokoro-v1.0.onnx $R/kokoro-v1.0.onnx
+        [ -f $M/voices-v1.0.bin ] || curl -fsSL --retry 5 -o $M/voices-v1.0.bin $R/voices-v1.0.bin
+        printf '%s  %s\n' 7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5 $M/kokoro-v1.0.onnx bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d $M/voices-v1.0.bin | sha256sum -c
+        python -c "from faster_whisper import WhisperModel; WhisperModel('base', device='cpu', compute_type='int8', download_root='$M/whisper')"

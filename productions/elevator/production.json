@@ -1,0 +1,231 @@
+{
+ "id": "elevator",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Your elevator cable just snapped. Why aren't you falling?",
+  "fr": "Le câble de votre ascenseur vient de casser. Pourquoi ne tombez-vous pas ?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  },
+  "fr": {
+   "voice": "ff_siwis",
+   "lang": "fr-fr",
+   "speed": 1.12,
+   "say": {
+    "Elisha": "Élicha",
+    "Otis": "Otisse",
+    "State": "Stèïte",
+    "Building": "Bildinngue",
+    "Betty": "Béti",
+    "Oliver": "Olivère"
+   }
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.25,
+   "vo": {
+    "en": "Your elevator cable just snapped. So why aren't you falling?",
+    "fr": "Le câble de votre ascenseur vient de casser. Alors pourquoi ne tombez-vous pas ?"
+   },
+   "claims": []
+  },
+  {
+   "id": "ropes",
+   "pad": 0.2,
+   "vo": {
+    "en": "First, it's never hanging by a thread. Most hang from several steel cables, and each one alone can hold a full car.",
+    "fr": "D'abord, il ne tient pas à un fil. La plupart ont plusieurs câbles d'acier, et chacun peut porter seul la cabine pleine."
+   },
+   "claims": [
+    "ropes_count",
+    "ropes_each"
+   ]
+  },
+  {
+   "id": "fall",
+   "pad": 0.7,
+   "vo": {
+    "en": "But let's say they all go.",
+    "fr": "Mais imaginons qu'ils cassent tous."
+   },
+   "claims": []
+  },
+  {
+   "id": "governor",
+   "pad": 0.3,
+   "vo": {
+    "en": "But a wheel feels you falling too fast. It clamps down on a separate safety rope.",
+    "fr": "Mais une roue détecte la chute. Elle bloque un câble de sécurité séparé."
+   },
+   "claims": [
+    "governor"
+   ]
+  },
+  {
+   "id": "wedges",
+   "pad": 0.25,
+   "vo": {
+    "en": "That rope yanks steel wedges against the rails.",
+    "fr": "Ce câble tire des coins d'acier contre les rails."
+   },
+   "claims": [
+    "wedges"
+   ]
+  },
+  {
+   "id": "halt",
+   "pad": 0.55,
+   "vo": {
+    "en": "And the car stops.",
+    "fr": "Et la cabine s'arrête."
+   },
+   "claims": [
+    "wedges"
+   ]
+  },
+  {
+   "id": "otis",
+   "pad": 0.1,
+   "vo": {
+    "en": "Elisha Otis proved the idea in 1854. High above a crowd, he had his own rope cut.",
+    "fr": "Elisha Otis a prouvé l'idée en 1854. Au-dessus de la foule, il a fait couper sa propre corde."
+   },
+   "claims": [
+    "otis"
+   ]
+  },
+  {
+   "id": "held",
+   "pad": 0.5,
+   "vo": {
+    "en": "It dropped an inch or two, and held.",
+    "fr": "Quelques centimètres de chute, et plus rien."
+   },
+   "claims": [
+    "otis"
+   ]
+  },
+  {
+   "id": "tower",
+   "pad": 0.45,
+   "vo": {
+    "en": "It has been beaten. In 1945, a bomber hit the Empire State Building.",
+    "fr": "Le système a été vaincu. En 1945, un bombardier frappe l'Empire State Building."
+   },
+   "claims": [
+    "oliver_fall"
+   ]
+  },
+  {
+   "id": "severed",
+   "pad": 0.4,
+   "vo": {
+    "en": "It destroyed even the brake cable.",
+    "fr": "Même le câble de freinage est détruit."
+   },
+   "claims": [
+    "oliver_brake"
+   ]
+  },
+  {
+   "id": "pit",
+   "pad": 0.5,
+   "vo": {
+    "en": "Betty Lou Oliver fell seventy-five floors. Badly hurt, but alive.",
+    "fr": "Betty Lou Oliver est tombée de soixante-quinze étages. Gravement blessée, mais vivante."
+   },
+   "claims": [
+    "oliver_fall"
+   ]
+  },
+  {
+   "id": "close",
+   "pad": 0.5,
+   "vo": {
+    "en": "So next time it shudders, relax. Something is already waiting to catch you.",
+    "fr": "Alors, à la prochaine secousse, restez calme. Quelque chose est déjà prêt à vous rattraper."
+   },
+   "claims": []
+  }
+ ],
+ "claims": {
+  "ropes_count": {
+   "text": "Most cable elevators hang from several steel cables",
+   "sources": [
+    "https://www.kone.com/global/en/newsroom/stories/top-6-elevator-myths-debunked.html"
+   ],
+   "confidence": "high",
+   "note": "Page read. 'Four to eight' was removed: the only source (HowStuffWorks) could not be opened."
+  },
+  "ropes_each": {
+   "text": "Each rope alone can support a fully loaded car",
+   "sources": [
+    "https://www.kone.com/global/en/newsroom/stories/top-6-elevator-myths-debunked.html"
+   ],
+   "confidence": "medium",
+   "note": "Page read: 'each cable alone can support a fully loaded car'. Manufacturer statement."
+  },
+  "governor": {
+   "text": "Overspeed trips a governor which stops the governor rope",
+   "sources": [
+    "https://arlweb.msha.gov/s&hinfo/paper7.htm"
+   ],
+   "confidence": "high",
+   "note": "Page read. Trips near 115% of rated speed, jaws grip near 125%. Paper concerns mine elevators; location of the governor not sourced, so not stated."
+  },
+  "wedges": {
+   "text": "The stopped rope pulls wedges that jam against the guide rails",
+   "sources": [
+    "https://arlweb.msha.gov/s&hinfo/paper7.htm"
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  "otis": {
+   "text": "Otis, New York Crystal Palace, 1854: rope cut, platform settled an inch or two",
+   "sources": [
+    "https://www.americanheritage.com/all-safe-gentlemen-all-safe?page=show",
+    "https://en.wikipedia.org/wiki/Elisha_Otis"
+   ],
+   "confidence": "high",
+   "note": "Year from Wikipedia and Time/Scientific American coverage; drop distance from American Heritage."
+  },
+  "oliver_brake": {
+   "text": "28 July 1945: B-25 crash also destroyed the automatic braking cable",
+   "sources": [
+    "https://www.guinnessworldrecords.com/news/2023/10/how-an-elevator-attendant-survived-a-1-000-ft-fall-down-the-empire-state-building-759670"
+   ],
+   "confidence": "medium",
+   "note": "Only Guinness states the brake cable was destroyed."
+  },
+  "oliver_fall": {
+   "text": "Betty Lou Oliver fell 75 stories and survived, seriously injured",
+   "sources": [
+    "https://www.guinnessworldrecords.com/news/2023/10/how-an-elevator-attendant-survived-a-1-000-ft-fall-down-the-empire-state-building-759670",
+    "https://en.wikipedia.org/wiki/1945_Empire_State_Building_B-25_crash"
+   ],
+   "confidence": "high",
+   "note": "Injuries: broken neck, back, pelvis. Description must mention them."
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 50,
+  "text": {
+   "en": [
+    "WHY AREN'T",
+    "YOU FALLING?"
+   ],
+   "fr": [
+    "POURQUOI NE",
+    "TOMBEZ-VOUS PAS ?"
+   ]
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "subject": "Pressure Cooker Locking Pin",
+ "state": "ready",
+ "origin": "auto",
+ "created": "2026-12-27 17:37",
+ "resumes": 0,
+ "topic": {
+  "subject": "Pressure Cooker Locking Pin",
+  "mechanism": "In some pressure cookers, steam pressure raises a pin that physically prevents the lid from opening. As pressure falls, the pin drops and releases the lock. The surprising part: the pressure that creates the danger also keeps the lid shut.",
+  "danger": "A pressurized lid opening can release scalding contents.",
+  "true_story": "",
+  "why_it_works_on_screen": "A kitchen counter becomes a doll’s-house cutaway. One vermilion pin rises beside a closed lid; a big-headed vinyl cook watches from a safe distance. The pin, lid and steam can each get their own clean shot.",
+  "source_urls": [
+   "https://www.tefal.com/instructions-for-use/csp/9100009318",
+   "https://www.services.t-fal.ca/medias/IFU-mirro-pressurecooker-and-canner-enus.pdf?context=bWFzdGVyfENTUyBPVEhFUiBET0NVTUVOVFN8NTczOTc2fGFwcGxpY2F0aW9uL3BkZnxDU1MgT1RIRVIgRE9DVU1FTlRTL2g4MS9oZTYvMTIwODg4NzUzMTkzMjYucGRmfGNlZTMwMTE1ZDUwNWZlZDIxYzYxMjY4YjQ4MDBiZTljYmZjYWZjMDc1YWJjOTI2MDkyNjU1YTE0MzI4NTJmYjk"
+  ]
+ },
+ "step": "done",
+ "updated": "2026-12-27 19:18",
+ "reason": ""
+}

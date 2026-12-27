@@ -1,0 +1,21 @@
+{
+ "subject": "Seatbelt Inertia Lock",
+ "state": "ready",
+ "origin": "auto",
+ "created": "2026-12-27 16:29",
+ "resumes": 0,
+ "topic": {
+  "subject": "Seatbelt Inertia Lock",
+  "mechanism": "In one common design, sudden vehicle deceleration tips a small pendulum, engaging a pawl that locks the belt reel. Counter-intuitive fact: the belt can lock because the car slows down, even before the occupant pulls hard on it.",
+  "danger": "A sudden stop throws an occupant forward.",
+  "true_story": "A 1969 US patent describes a pendulum-actuated belt retractor with mechanical locking components.",
+  "why_it_works_on_screen": "A toy driver leans forward; the car brakes; a cutaway reveals the vermilion pendulum tip and engage the reel. The car and its surroundings stay dark petrol under warm amber light.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Seat_belt",
+   "https://patents.google.com/patent/US3439932A/en"
+  ]
+ },
+ "step": "done",
+ "updated": "2026-12-27 17:36",
+ "reason": ""
+}

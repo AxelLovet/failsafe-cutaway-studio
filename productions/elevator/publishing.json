@@ -1,0 +1,27 @@
+{
+ "ai_disclosure": {
+  "en": "Original 3D animation made with AI-assisted code. Synthetic narration and music.",
+  "fr": "Animation 3D originale réalisée avec du code assisté par IA. Voix et musique de synthèse."
+ },
+ "youtube_ai_use": "Yes (synthesised music and voice; the animation itself is clearly stylised)",
+ "en": {
+  "description": "One snapped cable won't drop you. Here is the hidden part that catches the car, and the one time it was beaten.\n\nBetty Lou Oliver, a 20-year-old elevator operator, broke her pelvis, back and neck on 28 July 1945. Guinness lists hers as the longest fall survived in an elevator.\n\nScenes are simplified illustrations, not engineering advice.\n\nSources\nKONE, elevator myths: https://www.kone.com/global/en/newsroom/stories/top-6-elevator-myths-debunked.html\nMSHA, overspeed governors and safeties: https://arlweb.msha.gov/s&hinfo/paper7.htm\nAmerican Heritage, Otis: https://www.americanheritage.com/all-safe-gentlemen-all-safe\nGuinness World Records, Betty Lou Oliver: https://www.guinnessworldrecords.com/news/2023/10/how-an-elevator-attendant-survived-a-1-000-ft-fall-down-the-empire-state-building-759670",
+  "hashtags": [
+   "#engineering",
+   "#howitworks",
+   "#history",
+   "#elevator",
+   "#3danimation"
+  ]
+ },
+ "fr": {
+  "description": "Un câble qui casse ne vous fait pas tomber. Voici la pièce cachée qui retient la cabine, et la seule fois de cette histoire où elle a été vaincue.\n\nBetty Lou Oliver, liftière de 20 ans, a eu le bassin, le dos et le cou fracturés le 28 juillet 1945. Guinness y voit la plus longue chute en ascenseur à laquelle quelqu'un ait survécu.\n\nScènes simplifiées à titre d'illustration.\n\nSources\nKONE, elevator myths: https://www.kone.com/global/en/newsroom/stories/top-6-elevator-myths-debunked.html\nMSHA, overspeed governors and safeties: https://arlweb.msha.gov/s&hinfo/paper7.htm\nAmerican Heritage, Otis: https://www.americanheritage.com/all-safe-gentlemen-all-safe\nGuinness World Records, Betty Lou Oliver: https://www.guinnessworldrecords.com/news/2023/10/how-an-elevator-attendant-survived-a-1-000-ft-fall-down-the-empire-state-building-759670\nVoix : Kokoro, entraînée sur le corpus SIWIS (CC BY 4.0).",
+  "hashtags": [
+   "#ingenierie",
+   "#commentcamarche",
+   "#histoire",
+   "#ascenseur",
+   "#animation3d"
+  ]
+ }
+}

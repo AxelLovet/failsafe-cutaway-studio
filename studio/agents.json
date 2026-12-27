@@ -1,0 +1,16 @@
+[
+ {"id": "executive-producer", "dept": "Direction", "kind": "program", "mission": "Enchaîne les étapes, reprend après interruption, applique limites et arrêt général.", "permissions": ["base locale", "processus enfants"], "stages": []},
+ {"id": "market-scout", "dept": "Recherche", "kind": "claude", "mission": "Étudie niches, concurrence et tendances ; chaque chiffre porte une source.", "permissions": ["web en lecture"]},
+ {"id": "connector-scout", "dept": "Recherche", "kind": "claude", "mission": "Cherche des connecteurs à partir d'un besoin réel, lit leur code et consigne un verdict. N'installe rien.", "permissions": ["web en lecture", "registre MCP"]},
+ {"id": "fact-checker", "dept": "Recherche", "kind": "claude", "mission": "Vérifie chaque affirmation à la source avant l'écriture finale.", "permissions": ["web en lecture"]},
+ {"id": "script-writer", "dept": "Éditorial", "kind": "claude", "mission": "Écrit accroche, narration et versions linguistiques à partir des faits validés.", "permissions": ["productions/ en écriture"]},
+ {"id": "scene-builder", "dept": "Studio 3D", "kind": "claude", "mission": "Construit les plans avec le kit artistique et contrôle les planches fixes.", "permissions": ["productions/ et kit en écriture", "rendu local"]},
+ {"id": "fact-gate", "dept": "Recherche", "kind": "program", "mission": "Bloque toute production dont une affirmation n'a pas de source.", "permissions": ["lecture"], "stages": ["facts"]},
+ {"id": "timekeeper", "dept": "Éditorial", "kind": "program", "mission": "Synthétise la narration et fixe la durée des plans pour toutes les langues.", "permissions": ["cache"], "stages": ["timeline"]},
+ {"id": "sound-designer", "dept": "Son", "kind": "program", "mission": "Voix, effets et musique synthétisés, mixage à -14 LUFS.", "permissions": ["cache"], "stages": ["sound"]},
+ {"id": "renderer", "dept": "Studio 3D", "kind": "program", "mission": "Rend les images, une par une, avec reprise.", "permissions": ["cache", "GPU"], "stages": ["render"]},
+ {"id": "editor", "dept": "Montage", "kind": "program", "mission": "Étalonnage, sous-titres, encodage.", "permissions": ["cache", "output"], "stages": ["edit"]},
+ {"id": "inspector", "dept": "Qualité", "kind": "program", "mission": "Mesure le MP4 final sans lire les journaux de production.", "permissions": ["lecture"], "stages": ["qc"]},
+ {"id": "quality-critic", "dept": "Qualité", "kind": "claude", "mission": "Critique artistique indépendante sur images extraites ; ne connaît pas l'équipe de production.", "permissions": ["connecteur studio-critic seulement"]},
+ {"id": "packager", "dept": "Distribution", "kind": "program", "mission": "Prépare titres, descriptions et couvertures. Ne publie jamais.", "permissions": ["output"], "stages": ["package"]}
+]

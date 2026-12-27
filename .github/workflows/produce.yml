@@ -1,0 +1,101 @@
+# One Short per run, without any personal computer: author (agent) -> render on 10 machines -> finish and check.
+# Cost guard: standard runners are free on public repositories only, so nothing starts if this repository is private.
+name: produce
+on:
+  schedule:
+    - cron: '17 2 * * *'
+    - cron: '17 10 * * *'
+    - cron: '17 18 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/run-now]
+permissions: {contents: write}
+concurrency: {group: studio, cancel-in-progress: false}
+env: {STUDIO_PROFILE: cloud, PYTHONUNBUFFERED: '1'}
+jobs:
+  author:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    environment: production
+    outputs: {state: "${{ steps.run.outputs.state }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: ./.github/actions/setup
+      - name: Remember earlier work
+        uses: actions/cache/restore@v4
+        with: {path: "/tmp/studio/studio.db\n/tmp/studio/cache", key: memory-none, restore-keys: memory-}
+      - run: npm install -g --silent @anthropic-ai/claude-code@2.1.358
+      - name: Topic, script, scenes, reviewed draft
+        id: run
+        env: {CLAUDE_CODE_OAUTH_TOKEN: "${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}"}
+        run: |
+          code=0; python -m studio.auto --stage author || code=$?
+          case $code in
+            0) echo "state=ready" >> "$GITHUB_OUTPUT";;
+            4) echo "state=postponed" >> "$GITHUB_OUTPUT"; echo "::notice::Agent quota or sign-in missing: production postponed to the next run";;
+            *) exit $code;;
+          esac
+      - name: Save progress
+        if: always()
+        run: rm -rf /tmp/studio/cache/*/draft /tmp/studio/cache/*/final; bash .github/save.sh
+      - if: always()
+        uses: actions/cache/save@v4
+        with: {path: "/tmp/studio/studio.db\n/tmp/studio/cache", key: "memory-${{ github.run_id }}-${{ github.run_attempt }}"}
+  render:
+    needs: author
+    if: needs.author.outputs.state == 'ready'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy: {fail-fast: false, matrix: {part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}}
+    permissions: {contents: read}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: ./.github/actions/setup
+      - uses: actions/cache/restore@v4
+        with: {path: "/tmp/studio/studio.db\n/tmp/studio/cache", key: "memory-${{ github.run_id }}-${{ github.run_attempt }}", restore-keys: "memory-${{ github.run_id }}-", fail-on-cache-miss: true}
+      - run: python -m studio.auto --render-part ${{ matrix.part }}/10
+      - run: mkdir -p /tmp/part && cd /tmp/studio/cache && tar cf /tmp/part/${{ matrix.part }}.tar */final
+      - uses: actions/cache/save@v4
+        with: {path: /tmp/part, key: "frames-${{ github.run_id }}-${{ matrix.part }}-${{ github.run_attempt }}"}
+  finish:
+    needs: [author, render]
+    if: ${{ !cancelled() && needs.author.outputs.state == 'ready' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: ./.github/actions/setup
+      - uses: actions/cache/restore@v4
+        with: {path: "/tmp/studio/studio.db\n/tmp/studio/cache", key: "memory-${{ github.run_id }}-${{ github.run_attempt }}", restore-keys: "memory-${{ github.run_id }}-", fail-on-cache-miss: true}
+      # a missing part is not fatal: this job renders whatever is absent
+      - {uses: actions/cache/restore@v4, with: {path: /tmp/part, key: "frames-${{ github.run_id }}-0-x", restore-keys: "frames-${{ github.run_id }}-0-"}}
+      - run: 'for t in /tmp/part/*.tar; do [ -f "$t" ] && tar xf "$t" -C /tmp/studio/cache; done; rm -rf /tmp/part'
+      - {uses: actions/cache/restore@v4, with: {path: /tmp/part, key: "frames-${{ github.run_id }}-1-x", restore-keys: "frames-${{ github.run_id }}-1-"}}
+      - run: 'for t in /tmp/part/*.tar; do [ -f "$t" ] && tar xf "$t" -C /tmp/studio/cache; done; rm -rf /tmp/part'
+      - {uses: actions/cache/restore@v4, with: {path: /tmp/part, key: "frames-${{ github.run_id }}-2-x", restore-keys: "frames-${{ github.run_id }}-2-"}}
+      - run: 'for t in /tmp/part/*.tar; do [ -f "$t" ] && tar xf "$t" -C /tmp/studio/cache; done; rm -rf /tmp/part'
+      - {uses: actions/cache/restore@v4, with: {path: /tmp/part, key: "frames-${{ github.run_id }}-3-x", restore-keys: "frames-${{ github.run_id }}-3-"}}
+      - run: 'for t in /tmp/part/*.tar; do [ -f "$t" ] && tar xf "$t" -C /tmp/studio/cache; done; rm -rf /tmp/part'
+      - {uses: actions/cache/restore@v4, with: {path: /tmp/part, key: "frames-${{ github.run_id }}-4-x", restore-keys: "frames-${{ github.run_id }}-4-"}}
+      - run: 'for t in /tmp/part/*.tar; do [ -f "$t" ] && tar xf "$t" -C /tmp/studio/cache; done; rm -rf /tmp/part'
+      - {uses: actions/cache/restore@v4, with: {path: /tmp/part, key: "frames-${{ github.run_id }}-5-x", restore-keys: "frames-${{ github.run_id }}-5-"}}
+      - run: 'for t in /tmp/part/*.tar; do [ -f "$t" ] && tar xf "$t" -C /tmp/studio/cache; done; rm -rf /tmp/part'
+      - {uses: actions/cache/restore@v4, with: {path: /tmp/part, key: "frames-${{ github.run_id }}-6-x", restore-keys: "frames-${{ github.run_id }}-6-"}}
+      - run: 'for t in /tmp/part/*.tar; do [ -f "$t" ] && tar xf "$t" -C /tmp/studio/cache; done; rm -rf /tmp/part'
+      - {uses: actions/cache/restore@v4, with: {path: /tmp/part, key: "frames-${{ github.run_id }}-7-x", restore-keys: "frames-${{ github.run_id }}-7-"}}
+      - run: 'for t in /tmp/part/*.tar; do [ -f "$t" ] && tar xf "$t" -C /tmp/studio/cache; done; rm -rf /tmp/part'
+      - {uses: actions/cache/restore@v4, with: {path: /tmp/part, key: "frames-${{ github.run_id }}-8-x", restore-keys: "frames-${{ github.run_id }}-8-"}}
+      - run: 'for t in /tmp/part/*.tar; do [ -f "$t" ] && tar xf "$t" -C /tmp/studio/cache; done; rm -rf /tmp/part'
+      - {uses: actions/cache/restore@v4, with: {path: /tmp/part, key: "frames-${{ github.run_id }}-9-x", restore-keys: "frames-${{ github.run_id }}-9-"}}
+      - run: 'for t in /tmp/part/*.tar; do [ -f "$t" ] && tar xf "$t" -C /tmp/studio/cache; done; rm -rf /tmp/part'
+      - run: python -m studio.auto --stage finish
+      - name: Save state
+        if: always()
+        run: bash .github/save.sh
+      - uses: actions/upload-artifact@v4
+        with: {name: "short-${{ github.run_id }}", path: /tmp/studio/output/*/ready, retention-days: 7, if-no-files-found: error}

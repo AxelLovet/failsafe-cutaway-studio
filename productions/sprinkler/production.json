@@ -1,0 +1,168 @@
+{
+ "id": "sprinkler",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "This tiny glass bulb is waiting for a fire."
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "IT'S BUILT",
+    "TO BREAK"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.3,
+   "estimate": 4.2,
+   "vo": {
+    "en": "This tiny glass bulb is built to break. That's how it can save your life."
+   },
+   "claims": [
+    "bulb"
+   ]
+  },
+  {
+   "id": "valve",
+   "pad": 0.3,
+   "estimate": 4.4,
+   "vo": {
+    "en": "It holds back the water in the pipe above your head."
+   },
+   "claims": [
+    "bulb"
+   ]
+  },
+  {
+   "id": "heat",
+   "pad": 0.35,
+   "estimate": 6.2,
+   "vo": {
+    "en": "When a fire heats it, the liquid inside expands. A red bulb is rated for about sixty-eight degrees Celsius."
+   },
+   "claims": [
+    "bulb",
+    "red"
+   ]
+  },
+  {
+   "id": "burst",
+   "pad": 0.5,
+   "estimate": 2.6,
+   "vo": {
+    "en": "The glass shatters. Water."
+   },
+   "claims": [
+    "bulb"
+   ]
+  },
+  {
+   "id": "rooms",
+   "pad": 0.35,
+   "estimate": 6.4,
+   "vo": {
+    "en": "And no, they usually don't all go off like in the movies. Typically, only the one closest to the fire does."
+   },
+   "claims": [
+    "single"
+   ]
+  },
+  {
+   "id": "smoke",
+   "pad": 0.3,
+   "estimate": 3.4,
+   "vo": {
+    "en": "Smoke won't do it. It takes heat."
+   },
+   "claims": [
+    "smoke"
+   ]
+  },
+  {
+   "id": "mill",
+   "pad": 0.3,
+   "estimate": 6.2,
+   "vo": {
+    "en": "In 1882, George Parmelee had a fire lit inside an old cotton mill, to prove his brother's sprinklers worked."
+   },
+   "claims": [
+    "bolton"
+   ]
+  },
+  {
+   "id": "mill_out",
+   "pad": 0.5,
+   "estimate": 5.0,
+   "vo": {
+    "en": "One witness feared nothing could save the mill. In under four minutes, the fire was out."
+   },
+   "claims": [
+    "bolton"
+   ]
+  },
+  {
+   "id": "close",
+   "pad": 0.6,
+   "estimate": 4.6,
+   "vo": {
+    "en": "So look up. The little red one is on your side."
+   },
+   "claims": []
+  }
+ ],
+ "claims": {
+  "bulb": {
+   "text": "Many sprinklers are held shut by a glass bulb; heat expands the liquid, the glass shatters, the cap is released and water flows",
+   "sources": [
+    "https://www.vikinggroupinc.com/sites/default/files/2026-07/022514.pdf"
+   ],
+   "confidence": "high",
+   "note": "Some heads use a fusible link instead; the description says so."
+  },
+  "red": {
+   "text": "Red bulb: nominal rating 68 C / 155 F",
+   "sources": [
+    "https://www.vikinggroupinc.com/sites/default/files/2026-07/022514.pdf"
+   ],
+   "confidence": "high",
+   "note": "Rating of the bulb, not room temperature."
+  },
+  "single": {
+   "text": "Typically only the sprinkler closest to the fire activates",
+   "sources": [
+    "https://homefiresprinkler.org/wp-content/uploads/2024/06/NFPA-Sprinkler-Myths-and-Facts-Updated-6-2024.pdf",
+    "https://nfsa.org/itm-2-2/types-of-fire-sprinkler-systems/"
+   ],
+   "confidence": "high",
+   "note": "NFPA wording. Deluge systems are the exception, hence 'usually'."
+  },
+  "smoke": {
+   "text": "Sprinklers do not operate in response to smoke",
+   "sources": [
+    "https://homefiresprinkler.org/wp-content/uploads/2024/06/NFPA-Sprinkler-Myths-and-Facts-Updated-6-2024.pdf"
+   ],
+   "confidence": "high",
+   "note": "Ordinary heads. Deluge systems use separate detectors."
+  },
+  "bolton": {
+   "text": "22 March 1882, Spa Mill, Bolton: George Parmelee had a fire lit in an old cotton mill fitted with sprinklers based on his brother Henry's patent; out within three and a half minutes",
+   "sources": [
+    "https://canutesoft.com/off-the-main-track/history-of-fire-sprinkler-systems-1881-1888",
+    "https://patents.google.com/patent/US154076A/en"
+   ],
+   "confidence": "medium",
+   "note": "One detailed eyewitness account (John Wormald, 1923). Script says 'one witness'; description names the source."
+  }
+ }
+}

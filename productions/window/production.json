@@ -1,0 +1,203 @@
+{
+ "id": "window",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "There's a hole in your airplane window. On purpose."
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 78,
+  "text": {
+   "en": [
+    "WHY IS THERE",
+    "A HOLE?"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "There's a hole in your airplane window. And it's there on purpose."
+   },
+   "claims": [
+    "hole"
+   ]
+  },
+  {
+   "id": "cruise",
+   "pad": 0.12,
+   "estimate": 2.0,
+   "vo": {
+    "en": "At cruising altitude,"
+   },
+   "claims": []
+  },
+  {
+   "id": "press",
+   "pad": 0.25,
+   "estimate": 4.2,
+   "vo": {
+    "en": "the air inside pushes about three times harder than the air outside."
+   },
+   "claims": [
+    "pressure"
+   ]
+  },
+  {
+   "id": "panes",
+   "pad": 0.3,
+   "estimate": 4.8,
+   "vo": {
+    "en": "So most airliner windows have three layers. The middle one has the hole."
+   },
+   "claims": [
+    "panes",
+    "hole"
+   ]
+  },
+  {
+   "id": "hole",
+   "pad": 0.4,
+   "estimate": 4.6,
+   "vo": {
+    "en": "It lets cabin air through, so the outer pane carries the load."
+   },
+   "claims": [
+    "hole",
+    "outer"
+   ]
+  },
+  {
+   "id": "crack",
+   "pad": 0.4,
+   "estimate": 6.4,
+   "vo": {
+    "en": "If that pane ever fails, the middle one is designed to hold. The leak is small enough for the plane to handle."
+   },
+   "claims": [
+    "backup"
+   ]
+  },
+  {
+   "id": "blowout",
+   "pad": 0.2,
+   "estimate": 5.4,
+   "vo": {
+    "en": "A cockpit windscreen is another story. In 1990, one blew out at seventeen thousand feet."
+   },
+   "claims": [
+    "ba5390"
+   ]
+  },
+  {
+   "id": "bolts",
+   "pad": 0.3,
+   "estimate": 2.6,
+   "vo": {
+    "en": "It had been fitted with the wrong bolts."
+   },
+   "claims": [
+    "ba5390"
+   ]
+  },
+  {
+   "id": "grip",
+   "pad": 0.35,
+   "estimate": 5.2,
+   "vo": {
+    "en": "The captain was pulled halfway out. His crew held on to him for about twenty minutes."
+   },
+   "claims": [
+    "ba5390"
+   ]
+  },
+  {
+   "id": "landed",
+   "pad": 0.5,
+   "estimate": 3.6,
+   "vo": {
+    "en": "The co-pilot landed. And the captain survived."
+   },
+   "claims": [
+    "ba5390"
+   ]
+  },
+  {
+   "id": "close",
+   "pad": 0.6,
+   "estimate": 4.4,
+   "vo": {
+    "en": "So next flight, look for the little hole. It means you have a backup."
+   },
+   "claims": [
+    "backup"
+   ]
+  }
+ ],
+ "claims": {
+  "hole": {
+   "text": "The breather hole in the middle pane equalises pressure between cabin and gap; it also helps reduce fog",
+   "sources": [
+    "http://www.slate.com/blogs/the_eye/2015/05/29/what_s_that_thing_why_are_there_holes_in_airplane_windows.html",
+    "https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371"
+   ],
+   "confidence": "high",
+   "note": "Typical designs, not every aircraft."
+  },
+  "pressure": {
+   "text": "About 11 psi inside versus about 3.4 psi outside at 35,000 ft: roughly three times",
+   "sources": [
+    "https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371"
+   ],
+   "confidence": "medium",
+   "note": "Ratio computed from the quoted figures."
+  },
+  "panes": {
+   "text": "Three panes: scratch, middle, outer",
+   "sources": [
+    "http://www.slate.com/blogs/the_eye/2015/05/29/what_s_that_thing_why_are_there_holes_in_airplane_windows.html",
+    "https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371"
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  "outer": {
+   "text": "The outer pane is the primary structural pane and carries cabin pressure",
+   "sources": [
+    "https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371"
+   ],
+   "confidence": "high",
+   "note": "Quote from GKN Aerospace."
+  },
+  "backup": {
+   "text": "If the outer pane fails the middle pane takes over; the small leak is manageable",
+   "sources": [
+    "http://www.slate.com/blogs/the_eye/2015/05/29/what_s_that_thing_why_are_there_holes_in_airplane_windows.html",
+    "https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371",
+    "https://www.law.cornell.edu/cfr/text/14/25.775"
+   ],
+   "confidence": "medium",
+   "note": "'Designed to hold', not 'always holds'."
+  },
+  "ba5390": {
+   "text": "BA 5390, 10 June 1990: windscreen lost at about 17,300 ft, wrong bolts, captain partly pulled out, held about 20 minutes, survived with fractures and frostbite",
+   "sources": [
+    "https://code7700.com/case_study_british_airways_5390.htm",
+    "https://en.wikipedia.org/wiki/British_Airways_Flight_5390",
+    "https://www.gov.uk/aaib-reports/summary-aar-1-1992-bac-one-eleven-g-bjrt-10-june-1990"
+   ],
+   "confidence": "high",
+   "note": "No link with the breather hole: script says 'another story'."
+  }
+ }
+}
