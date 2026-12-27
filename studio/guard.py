@@ -1,5 +1,5 @@
 """Agent-written scene code runs on this machine, so it is limited to geometry: no files, network, processes or introspection."""
-import ast
+import ast, re
 
 MODULES = {"math", "random", "kit", "fx"}
 NAMES = {"eval", "exec", "compile", "open", "input", "breakpoint", "globals", "locals", "vars", "getattr", "setattr", "delattr", "bpy", "kit", "fx", "memoryview", "type", "object", "super", "exit", "quit", "help", "print"}
@@ -25,6 +25,19 @@ def problems(code):
     return out
 
 def functions(code): return {n.name: ast.get_source_segment(code, n) for n in ast.parse(code).body if isinstance(n, ast.FunctionDef)}
+
+def fork(old, new, open_shots):
+    """A repair changed helpers that accepted shots also use: keep the old helpers for those, give the repaired shots their own copies."""
+    A, B = functions(old), functions(new); uses = lambda src, n: re.search(rf"\b{re.escape(n)}\b", src)
+    hit = {n for n in A if n in B and A[n] != B[n] and not n.startswith("shot_")}; size = -1
+    while size != len(hit): size = len(hit); hit |= {n for n in B if not n.startswith("shot_") and any(uses(B[n].split(":", 1)[1], h) for h in hit)}
+    k = 2
+    while any(f"{h}_v{k}" in B for h in hit): k += 1
+    def ren(src):
+        for h in hit: src = re.sub(rf"\b{re.escape(h)}\b", f"{h}_v{k}", src)
+        return src
+    P = [{"function": h, "code": A[h]} for h in hit if h in A] + [{"function": f"{h}_v{k}", "code": ren(B[h])} for h in hit] + [{"function": f"shot_{s}", "code": ren(B[f"shot_{s}"])} for s in open_shots]
+    return merge(new, P)
 
 def merge(code, patches):
     """Replace or add whole functions; everything else stays byte for byte, so untouched shots keep their finished frames."""

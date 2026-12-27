@@ -133,11 +133,12 @@ def test_every_named_sound_exists():
         if n != "none": x = soundbank.synth(audio._S, n, 1.2); assert len(x) and audio.np.isfinite(x).all() and abs(x).max() > .01, n
 
 def test_accepted_shots_cannot_be_changed_by_a_repair(lab, monkeypatch):
-    code = guard.HEADER + "def part(): return box((1, 1, 1), (0, 0, 0), SAFE())\n\ndef shot_a(D, E): part()\n\ndef shot_b(D, E): part()\n"; n = []
-    def ask(prod, role, prompt, shape, images=(), web=False):
-        n.append(prompt); return {"patches": [{"function": "part", "code": "def part(): return None"}] if len(n) == 1 else [{"function": "part2", "code": "def part2(): return None"}, {"function": "shot_b", "code": "def shot_b(D, E): part2()"}]}
-    monkeypatch.setattr(llm, "ask", ask); monkeypatch.setattr(author, "brief", lambda p: ""); monkeypatch.setattr(author, "toolbox", lambda: ""); (lab / "cache/p").mkdir(parents=True)
-    new = author.repair("p", code, [], [], ["a", "b"], ["a"]); assert len(n) == 2 and "accepted shot a" in n[1] and "part2()" in new and "def shot_a(D, E): part()" in new
+    """A changed shared helper is copied for the repaired shot; the accepted one keeps the original, also through an intermediate helper."""
+    code = guard.HEADER + "def part(): return 1\n\ndef unit(): return part()\n\ndef shot_a(D, E): unit()\n\ndef shot_b(D, E): unit()\n"; n = []
+    monkeypatch.setattr(llm, "ask", lambda *a, **k: n.append(1) or {"patches": [{"function": "part", "code": "def part(): return 2"}]})
+    monkeypatch.setattr(author, "brief", lambda p: ""); monkeypatch.setattr(author, "toolbox", lambda: ""); (lab / "cache/p").mkdir(parents=True)
+    F = guard.functions(author.repair("p", code, [], [], ["a", "b"], ["a"])); assert len(n) == 1
+    assert F["part"] == "def part(): return 1" and F["shot_a"] == "def shot_a(D, E): unit()" and F["part_v2"] == "def part_v2(): return 2" and F["unit_v2"] == "def unit_v2(): return part_v2()" and F["shot_b"] == "def shot_b(D, E): unit_v2()"
 
 @pytest.mark.skipif(sys.platform != "win32", reason="Windows job objects")
 def test_exit_code_survives_and_children_die_with_the_studio(tmp_path):
