@@ -1,6 +1,6 @@
 # Production dans le cloud
 
-Dépôt public `AxelLovet/failsafe-cutaway-studio`, workflow `produce` : 06:17, 14:17 et 22:17 UTC, sans aucun ordinateur personnel.
+Dépôt public `AxelLovet/failsafe-cutaway-studio`, workflow `produce`, sans aucun ordinateur personnel : une production par créneau de 8 h (à partir de 06 h, 14 h et 22 h UTC). Un contrôle a lieu toutes les 30 min, car GitHub peut retarder ou sauter un déclenchement ; un créneau n'est jamais produit deux fois.
 
 ```
 author (1 machine)  sujet, scénario, scènes, brouillon critiqué   -> état dans Git, mémoire en cache
@@ -19,7 +19,7 @@ finish (1 machine)  montage, 15 mesures, dossier ready/           -> artefact «
 
 ## 0 CHF
 - Les machines standard ne sont gratuites que pour un dépôt public : le workflow **refuse de démarrer si le dépôt devient privé**.
-- L'IA passe par le jeton d'abonnement Claude, jamais par une clé d'API facturée. Les crédits d'utilisation du compte Claude doivent rester **désactivés** : quota atteint, la production est reportée au passage suivant.
+- L'IA passe par le jeton d'abonnement Claude, jamais par une clé d'API facturée. Les crédits d'utilisation du compte Claude doivent rester **désactivés** : quota atteint, la production est reportée et retentée au contrôle suivant.
 - Plafond propre : 90 appels d'agent par 24 h (`config/cloud.json`).
 
 ## Secrets

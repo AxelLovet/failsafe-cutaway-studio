@@ -3,9 +3,7 @@
 name: produce
 on:
   schedule:
-    - cron: '17 6 * * *'
-    - cron: '17 14 * * *'
-    - cron: '17 22 * * *'
+    - cron: '17,47 * * * *'      # a look every half hour; one production per 8-hour slot (06:00, 14:00, 22:00 UTC)
   workflow_dispatch:
   push:
     branches: [main]
@@ -14,8 +12,21 @@ permissions: {contents: write}
 concurrency: {group: studio, cancel-in-progress: false}
 env: {STUDIO_PROFILE: cloud, PYTHONUNBUFFERED: '1'}
 jobs:
-  author:
+  gate:      # GitHub may delay or drop a scheduled start: any later look catches up, and a slot is never produced twice
     if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs: {go: "${{ steps.g.outputs.go }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - id: g
+        run: |
+          slot=$(( ($(date +%s) - 21600) / 28800 )); last=$(cat productions/.last-slot 2>/dev/null || echo 0)
+          if [ "${{ github.event_name }}" != schedule ] || [ "$slot" -gt "$last" ]; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "slot $slot already served"; fi
+  author:
+    needs: gate
+    if: needs.gate.outputs.go == 'yes'
     runs-on: ubuntu-latest
     timeout-minutes: 330
     environment: production
@@ -33,6 +44,8 @@ jobs:
         env: {CLAUDE_CODE_OAUTH_TOKEN: "${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}"}
         run: |
           code=0; python -m studio.auto --stage author || code=$?
+          # a postponed production leaves its slot open, so the next look tries again; a failure does not, to protect the quota
+          [ $code = 4 ] || echo $(( ($(date +%s) - 21600) / 28800 )) > productions/.last-slot
           case $code in
             0) echo "state=ready" >> "$GITHUB_OUTPUT";;
             4) echo "state=postponed" >> "$GITHUB_OUTPUT"; echo "::notice::Agent quota or sign-in missing: production postponed to the next run";;
