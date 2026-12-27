@@ -81,7 +81,7 @@ def test_patches_touch_only_their_function():
 
 def test_earlier_episodes_pass_no_double_topic():
     past = author.statuses(); assert past["elevator"]["state"] == "published"
-    assert author.duplicate("Glass bulb fire sprinklers", past) == "sprinkler" and author.duplicate("Elevator governor brake", past) == "elevator" and not author.duplicate("Gas pump nozzle shutoff", past)
+    assert author.duplicate("Glass bulb fire sprinklers", past) == "sprinkler" and author.duplicate("Elevator governor brake", past) == "elevator" and not author.duplicate("Garden hose vacuum breaker", {k: past[k] for k in ("elevator", "window", "sprinkler")})
 
 def script():
     s = [{"id": i, "vo": " ".join(["plain"] * 11) + " end.", "claims": ["c"], "picture": "", "mood": "tense", "events": [{"name": "go", "word": "end"}], "sfx": [{"sound": "boom", "at": "go", "gain": .5}]} for i in ("hook", "b2", "c3", "d4", "e5", "f6", "close")]

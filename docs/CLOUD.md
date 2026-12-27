@@ -5,7 +5,7 @@ Dépôt public `AxelLovet/failsafe-cutaway-studio`, workflow `produce` : 06:17, 
 ```
 author (1 machine)  sujet, scénario, scènes, brouillon critiqué   -> état dans Git, mémoire en cache
 render (10 machines) images du film final, 720p remonté en 1080p
-finish (1 machine)  montage, 15 mesures, dossier ready/           -> artefact « short-… », 7 jours
+finish (1 machine)  montage, 15 mesures, dossier ready/           -> artefact « short-… », 4 jours
 ```
 
 ## Choix (décembre 2026)
@@ -27,5 +27,6 @@ finish (1 machine)  montage, 15 mesures, dossier ready/           -> artefact «
 
 ## Commandes
 - Lancer maintenant : onglet Actions > produce > Run workflow.
+- Voir un résultat : `productions/<id>/preview.jpg`, et le film dans les artefacts du passage.
 - Suspendre : Actions > produce > Disable workflow.
 - Après une panne : rien à faire, le passage suivant reprend l'épisode.

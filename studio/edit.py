@@ -45,7 +45,7 @@ def assemble(pid, lang, tl, frames, A, out, pc=100, draft=False):
           f"[b]format=gbrp[b2];[b2][g]blend=all_mode=screen:all_opacity=0.5,format=gbrp,vignette=PI/5.5,noise=alls=3:allf=t,format=yuv420p,"
           f"ass='{esc(work / 'c.ass')}':fontsdir='{esc(ROOT / 'assets/fonts')}'[v]")
     run(["ffmpeg", "-v", "error", "-y", *inp, "-i", A / f"mix_{lang}.wav", "-filter_complex", fc, "-map", "[v]", "-map", f"{n}:a", "-c:v", "libx264", "-preset", "fast" if draft else "medium",
-         "-crf", "23" if draft else "17", "-maxrate", "20M", "-bufsize", "30M", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "256k", "-ar", "48000",
+         "-crf", "23" if draft else str(CFG["render"].get("crf", 17)), "-maxrate", "20M", "-bufsize", "30M", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "256k", "-ar", "48000",
          "-t", f"{tl['duration']:.4f}", "-movflags", "+faststart", "-metadata", f"language={lang}", out], LIMITS["stage_timeout_s"])
 
 PLATFORMS = {   # adapter table: add or remove a platform here

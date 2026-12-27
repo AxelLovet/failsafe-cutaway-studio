@@ -62,6 +62,7 @@ jobs:
       - uses: actions/cache/save@v4
         with: {path: /tmp/part, key: "frames-${{ github.run_id }}-${{ matrix.part }}-${{ github.run_attempt }}"}
   finish:
+    permissions: {contents: write, actions: write}
     needs: [author, render]
     if: ${{ !cancelled() && needs.author.outputs.state == 'ready' }}
     runs-on: ubuntu-latest
@@ -98,4 +99,7 @@ jobs:
         if: always()
         run: bash .github/save.sh
       - uses: actions/upload-artifact@v4
-        with: {name: "short-${{ github.run_id }}", path: /tmp/studio/output/*/ready, retention-days: 7, if-no-files-found: error}
+        with: {name: "short-${{ github.run_id }}", path: /tmp/studio/output/*/ready, retention-days: 4, if-no-files-found: error}
+      - name: Free the space of the rendered frames
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: for i in 0 1 2 3 4 5 6 7 8 9; do gh cache delete "frames-${{ github.run_id }}-$i-${{ github.run_attempt }}" -R "$GITHUB_REPOSITORY" || true; done

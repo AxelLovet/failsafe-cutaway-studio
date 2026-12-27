@@ -2,7 +2,7 @@
 Run it again after any interruption: it continues the unfinished episode. It never publishes.
 Exit codes: 0 ready, 1 failed, 2 already running, 3 stopped by the owner, 4 an agent sign-in or quota is missing."""
 import argparse, json, os, shutil, sys, time, traceback
-from .core import CFG, DATA, Stopped, checkpoint, digest, tx
+from .core import CFG, DATA, Stopped, checkpoint, digest, run, tx
 from . import author, llm, pipeline, uploadkit
 from .author import PROD, Rejected, statuses, write
 
@@ -36,6 +36,7 @@ def deliver(pid):
         if x["id"] != pid and x["fingerprint"] == h: raise Rejected(f"same video as {x['id']}")
     write(t / "metadata.json", {"id": pid, "fingerprint": h, "title": P["title"]["en"], "description": f"{M['en']['description']}\n\n{M['ai_disclosure']['en']}\n{' '.join(M['en']['hashtags'][:3])}"[:4900], "tags": [x.lstrip("#") for x in M["en"]["hashtags"]], "language": "en", "category": "27",
           "made_for_kids": False, "synthetic_media": True, "files": {"video": "video.mp4", "captions": "captions.srt", "cover": "cover.jpg"}, "created": time.strftime("%Y-%m-%dT%H:%M:%S")})
+    run(["ffmpeg", "-v", "error", "-y", "-i", t / "video.mp4", "-vf", "fps=1/2,scale=216:-2,tile=8x4", "-frames:v", "1", "-q:v", "4", PROD / pid / "preview.jpg"], 120)      # one look from anywhere, without downloading the film
     if dst.exists(): shutil.rmtree(dst)
     t.rename(dst); return dst
 
