@@ -1,0 +1,289 @@
+{
+ "id": "gas-pump-nozzle-shutoff",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "How Does the Gas Pump Know Your Tank Is Full?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "TANK FULL?",
+    "IT KNOWS"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "Your tank is almost full. No electronics will stop this gas."
+   },
+   "claims": [
+    "c2"
+   ],
+   "picture": "Macro cutaway of a toy-like car's filler neck and tank, amber fuel pouring from the nozzle spout and the level climbing fast toward the neck. The nozzle turns see-through to show no wires or circuit board, only a thin vermilion tube inside the spout. Dark petrol surroundings, warm amber light."
+  },
+  {
+   "id": "away",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Miss that moment, and gas could spill at your feet."
+   },
+   "claims": [
+    "c10"
+   ],
+   "picture": "Wide view: a big-headed vinyl driver beside the car turns to look elsewhere while the nozzle stays latched in the filler. A ghostly preview shows a small amber puddle spreading toward the driver's shoes, then fades."
+  },
+  {
+   "id": "tube",
+   "pad": 0.35,
+   "estimate": 6.8,
+   "vo": {
+    "en": "The classic nozzle's secret is a tiny hole at the tip. That's how it senses your gas."
+   },
+   "claims": [
+    "c3",
+    "c4"
+   ],
+   "picture": "The nozzle splits open like a doll's house. Camera pushes in to a small hole at the spout tip, then travels along a thin vermilion tube back into the handle, toward a round disc diaphragm and a vermilion latch."
+  },
+  {
+   "id": "venturi",
+   "pad": 0.35,
+   "estimate": 7.17,
+   "vo": {
+    "en": "Inside the handle, fuel squeezes through a tight spot. That creates suction, which pulls air up the tube."
+   },
+   "claims": [
+    "c16",
+    "c5",
+    "c6"
+   ],
+   "picture": "Cutaway of the nozzle handle, the spout and vermilion tube still attached in frame. The fuel path inside the handle pinches into a narrow throat and amber fuel beads speed up through the pinch. Pale air beads enter the spout-tip hole, run up the vermilion tube and join the stream at the throat."
+  },
+  {
+   "id": "cover",
+   "pad": 0.35,
+   "estimate": 2.35,
+   "vo": {
+    "en": "Then fuel covers the hole."
+   },
+   "claims": [
+    "c7"
+   ],
+   "picture": "Extreme close view inside the filler neck: the amber fuel surface climbs up and swallows the hole at the end of the vermilion tube. The line of pale air beads breaks and stops."
+  },
+  {
+   "id": "disc",
+   "pad": 0.35,
+   "estimate": 6.43,
+   "vo": {
+    "en": "Now the suction can't get air, so it tugs a flexible disc. The latch lets go."
+   },
+   "claims": [
+    "c7",
+    "c8",
+    "c9"
+   ],
+   "picture": "Close cutaway inside the handle, starting on the chamber of a round cream-colored disc diaphragm where the vermilion tube ends. The disc bows upward, pulling a small pin. The vermilion latch swings free and the lever it was holding starts to drop."
+  },
+  {
+   "id": "snap",
+   "pad": 0.35,
+   "estimate": 3.09,
+   "vo": {
+    "en": "A spring snaps the valve shut. Click."
+   },
+   "claims": [
+    "c11"
+   ],
+   "picture": "Side cutaway of the main valve: a fat coil spring drives a flat valve disc onto its seat. The amber fuel stream is chopped off, the last beads drain away, and the level in the tank sits still below the rim."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 7.54,
+   "vo": {
+    "en": "In nineteen thirty-nine, Richard Corson heard a toilet flush and got an idea: a float that stops the fuel."
+   },
+   "claims": [
+    "c12",
+    "c13",
+    "c14",
+    "c17"
+   ],
+   "picture": "A warm little diorama with a small town sign for Olean, New York: a big-headed vinyl inventor in a cap stands beside a doll's-house toilet that flushes, its tank open. The inventor raises a finger as a thought bubble shows a little butterfly float over a barrel, rising with the fuel and closing the flow. A clear tag on the bubble reads CORSON'S FLOAT IDEA, setting it apart from the tube nozzle."
+  },
+  {
+   "id": "close",
+   "pad": 0.35,
+   "estimate": 6.8,
+   "vo": {
+    "en": "So don't top off: you could pay for gas you never get. Let the hole decide when"
+   },
+   "claims": [
+    "c15",
+    "c7"
+   ],
+   "picture": "Wide view: the vinyl driver hangs the nozzle back on the pump and twists the fuel cap on, shoes dry, as a few coins stay safely in the driver's hand. The camera then dives back toward the filler neck where the vermilion tube tip glows, matching the opening frame."
+  }
+ ],
+ "claims": {
+  "c2": {
+   "text": "The nozzle shutoff uses no electronics, just a diaphragm, a tube, a spring and their arrangement.",
+   "sources": [
+    "https://hackaday.com/2020/11/12/tech-hidden-in-plain-sight-gas-pumps/"
+   ],
+   "quote": "No electronics at all. Just a flexible diaphragm, a tube, a spring,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "A small hole near the end of the nozzle connects back toward a diaphragm and Venturi tube.",
+   "sources": [
+    "https://hackaday.com/2020/11/12/tech-hidden-in-plain-sight-gas-pumps/"
+   ],
+   "quote": "small hole near the end of the nozzle that has its other end near a flexible diaphragm and a Venturi tube.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "The hole is a sensing hole connected by a tube to a diaphragm near the shutoff valve.",
+   "sources": [
+    "https://www.mentalfloss.com/article/28113/how-gas-pump-knows-when-shut"
+   ],
+   "quote": "The hole is called a sensing hole; the tube connects it to a diaphragm",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "A venturi effect draws air in from the orifice through a line.",
+   "sources": [
+    "https://patents.google.com/patent/US4098306"
+   ],
+   "quote": "a venturi effect is created which aspirates air from orifice 32 through line 33",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "The Venturi effect is a pressure drop in a constricted moving fluid.",
+   "sources": [
+    "https://hackaday.com/2020/11/12/tech-hidden-in-plain-sight-gas-pumps/"
+   ],
+   "quote": "The Venturi effect causes a pressure drop when you compress a moving fluid.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c16": {
+   "text": "A narrow part of the fuel path in the handle compresses the fuel.",
+   "sources": [
+    "https://hackaday.com/2020/11/12/tech-hidden-in-plain-sight-gas-pumps/"
+   ],
+   "quote": "a narrow part of the fuel path in the handle compresses the fuel",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "Rising fuel blocks the hole at the tip and stops the air being drawn in.",
+   "sources": [
+    "https://hackaday.com/2020/11/12/tech-hidden-in-plain-sight-gas-pumps/"
+   ],
+   "quote": "When the rising level of fuel blocks the hole at the tip, it causes the suction to stop",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "Once air cannot get through the sensing hole, the diaphragm moves.",
+   "sources": [
+    "https://www.mentalfloss.com/article/28113/how-gas-pump-knows-when-shut"
+   ],
+   "quote": "Air can’t get through the sensing hole to the vacuum, which makes the atmospheric pressure move the diaphragm",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "The diaphragm moves up and releases the operating lever from its latch.",
+   "sources": [
+    "https://patents.google.com/patent/US4098306"
+   ],
+   "quote": "forcing diaphragm 38 to move upwardly and release operating lever 14",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "Workers had to fill barrels one at a time so as not to overfill.",
+   "sources": [
+    "https://hackaday.com/2020/11/12/tech-hidden-in-plain-sight-gas-pumps/"
+   ],
+   "quote": "He had noticed workers had to fill barrels one at a time so as not to overfill",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "A spring pushes the main valve disk to seat and close.",
+   "sources": [
+    "https://patents.google.com/patent/US4098306"
+   ],
+   "quote": "Main valve 3 consists of a valve disk 4, which is urged by spring 5 to seat against valve seat 6.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "Richard C. Corson came up with a version of the automatic shutoff in 1939.",
+   "sources": [
+    "https://hackaday.com/2020/11/12/tech-hidden-in-plain-sight-gas-pumps/"
+   ],
+   "quote": "Richard C. Corson originally came up with a version of the automatic shutoff in 1939",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c13": {
+   "text": "Corson was a resident of Olean, New York, in 1939.",
+   "sources": [
+    "https://www.mentalfloss.com/article/28113/how-gas-pump-knows-when-shut"
+   ],
+   "quote": "In 1939, Olean, New York, resident Richard Corson noticed a man filling a barrel with gas",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c14": {
+   "text": "Corson was reportedly inspired by a toilet to come up with an automatic valve.",
+   "sources": [
+    "https://hackaday.com/2020/11/12/tech-hidden-in-plain-sight-gas-pumps/"
+   ],
+   "quote": "was inspired by the operation of a toilet to come up with an automatic valve.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c17": {
+   "text": "Hearing a toilet flush led Corson to the idea of a butterfly float.",
+   "sources": [
+    "https://www.mentalfloss.com/article/28113/how-gas-pump-knows-when-shut"
+   ],
+   "quote": "went to the bathroom and heard the toilet flush that the solution hit him - a butterfly float.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c15": {
+   "text": "The EPA says topping off can make you pay for gasoline you don't get.",
+   "sources": [
+    "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/95efa29176fe1e1a852570d60070fa5c.html"
+   ],
+   "quote": "you lose money when you top off because you pay for gasoline",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

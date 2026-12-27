@@ -1,0 +1,21 @@
+{
+ "subject": "Gas Pump Nozzle Shutoff",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-27 18:25",
+ "resumes": 0,
+ "topic": {
+  "subject": "Gas Pump Nozzle Shutoff",
+  "mechanism": "Fuel rushing through a narrow throat (venturi) in the nozzle sucks air in through a tiny tube that ends at the spout tip. When rising fuel covers that hole, suction builds behind a diaphragm, which unlatches a spring and snaps the main valve shut. Build it as pipes, a disc diaphragm, latch, spring and valve. Red part: the sensing tube and its latch.",
+  "danger": "A full tank keeps receiving fuel, and gasoline spills around a car and a person.",
+  "true_story": "Richard C. Corson of Olean, New York, came up with a version of the automatic shutoff in 1939, reportedly inspired by how a toilet's valve works. Sources say it was first aimed at filling barrels. Later patent dates differ between accounts, so leave them out.",
+  "why_it_works_on_screen": "Almost every driver has felt the click, but few know why. The counter-intuitive fact is that a hole full of air, with no electronic sensor, tells the pump to stop. One clear chain: rising liquid, covered hole, snap. Some newer nozzles use electronic switches, so say 'the classic nozzle'.",
+  "source_urls": [
+   "https://patents.google.com/patent/US4098306",
+   "https://www.mentalfloss.com/article/28113/how-gas-pump-knows-when-shut",
+   "https://hackaday.com/2020/11/12/tech-hidden-in-plain-sight-gas-pumps/"
+  ]
+ },
+ "step": "film",
+ "updated": "2026-12-27 19:09"
+}
