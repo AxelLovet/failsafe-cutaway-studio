@@ -1,6 +1,6 @@
 {
  "subject": "Gas Pump Nozzle Shutoff",
- "state": "working",
+ "state": "ready",
  "origin": "auto",
  "created": "2026-12-27 18:25",
  "resumes": 0,
@@ -16,6 +16,6 @@
    "https://hackaday.com/2020/11/12/tech-hidden-in-plain-sight-gas-pumps/"
   ]
  },
- "step": "final",
- "updated": "2026-12-27 19:59"
+ "step": "done",
+ "updated": "2026-12-27 20:59"
 }
