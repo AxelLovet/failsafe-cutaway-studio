@@ -1,0 +1,9 @@
+{
+  "live": false,
+  "handle": "@failsafecutaway",
+  "channel_id": "UC_NhiPW8m1wCI5dhdCwjCJw",
+  "per_day": 2,
+  "min_gap_h": 8,
+  "alert_after_failures": 3,
+  "alert_after_idle_h": 48
+}

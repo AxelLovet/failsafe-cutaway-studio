@@ -56,7 +56,7 @@ def episode(pid, stage=None):
     if s["step"] == "film": author.draft_film(pid); s = update(pid, step="final")
     if stage == "author": pipeline.time_shots(pid); return pid      # other machines render, then stage "finish" takes over
     if s["step"] == "final": author.final_film(pid); s = update(pid, step="deliver")
-    d = deliver(pid); update(pid, state="ready", step="done"); clean(pid); return d
+    d = deliver(pid); update(pid, state="ready", step="done", ready_at=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), film=os.environ.get("GITHUB_RUN_ID", "")); clean(pid); return d
 
 def next_episode(wish=None):
     """Finish what was started first; give up on a topic that keeps failing; otherwise start a new one."""

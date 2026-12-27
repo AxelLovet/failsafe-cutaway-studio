@@ -4,7 +4,7 @@ import ast, json, re, time
 from pathlib import Path
 from PIL import Image
 from .core import CFG, DATA, ROOT, checkpoint, digest, run, tx
-from . import audio, facts, guard, llm, pipeline, qc, render, soundbank
+from . import audio, facts, guard, llm, pipeline, publish, qc, render, soundbank
 
 A = CFG["auto"]; PROD = ROOT / "productions"; REFERENCE = ROOT / "brand/reference.jpg"
 class Rejected(RuntimeError): "This topic cannot be made well enough: record why and take another one."
@@ -32,6 +32,7 @@ def pick_topic(wish=None):
 {SAFE_DATA}
 Search the web and propose 6 candidate episodes, best first. Already used or refused, never propose these or close variants:
 {seen}
+{publish.lessons()}
 {'The owner wants this subject: ' + wish + '. Give it as first candidate.' if wish else ''}
 Each needs: an everyday object that viewers touch or see; a hidden PHYSICAL mechanism that moves and protects people (not software, chemistry or pure electronics), simple enough to build from rigid boxes, cylinders, gears, springs, levers, valves, pipes and toy figures (avoid mechanisms whose proof is cloth, straps on a body, hands gripping or soft deformation); a real danger felt in two seconds; a counter-intuitive fact; and at least two authoritative pages open to everyone without login (manufacturer, standards or government body, museum, patent, university, Wikipedia) that explain it in plain text. Suitable for advertisers. No weapons, medical advice, politics, or instructions that could help anyone defeat a safety device.
 subject = the name of the object and part in 2-5 words. true_story = one documented event or inventor linked to it, or "" if none is documented."""
@@ -52,12 +53,14 @@ SCRIPT = {"title": str, "shots": [{"id": str, "vo": str, "claims": [str], "pictu
 NUMBERS = r"\d|\b(two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\w+teen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|percent)\b"
 
 def script_prompt(st):
+    note = DATA / "cache" / st["subject"].replace(" ", "_") / "lessons.txt"      # frozen when writing starts, so a resumed script finds its cached answers
+    if not note.exists(): note.parent.mkdir(parents=True, exist_ok=True); note.write_text(publish.lessons(), encoding="utf-8")
     ex = json.loads((PROD / "sprinkler/production.json").read_text(encoding="utf-8")); others = [json.loads((PROD / p / "production.json").read_text(encoding="utf-8")) for p, s in statuses().items() if s["state"] in ("ready", "published") and (PROD / p / "production.json").exists()]
     old = "\n".join(f"- {P['title']['en']} | opens: {P['shots'][0]['vo']['en']} | ends: {P['shots'][-1]['vo']['en']}" for P in others[-6:])
     return f"""{STYLE}
 {SAFE_DATA}
 Research on the web, then write the episode about: {json.dumps(st['topic'], ensure_ascii=False)}
-
+{note.read_text(encoding="utf-8")}
 EVIDENCE. Every factual sentence lists the ids of the claims behind it. Each claim has one url and a quote: 6 to 35 consecutive words copied exactly from the text of that page. A program downloads the page and refuses the claim if the words are not there, so open the page and copy; never rebuild a quote from memory or from a search summary. Use pages that open without login or JavaScript (plain HTML or PDF); Wikipedia is allowed but include at least one other site. A claim says no more than its quote. Drop anything you cannot source. If the true story is not solidly sourced, leave it out and use another concrete fact.
 
 SCRIPT. {A['min_words']}-{A['max_words'] - 8} spoken words in 7-9 shots. The first sentence (at most 14 words) puts the viewer in the danger or states the surprise. Build tension: danger, why the obvious protection is not enough, the hidden part, how it acts step by step, a surprise or a true story with a person, date and place when sourced, then the pay-off. Address the viewer as you; concrete images and strong verbs; no textbook sentences, no filler; every line adds something new, never the same point twice. One mechanism step per shot, in causal order. Short spoken sentences, plain words, honest scope words (most, usually). Spell numbers and units as spoken; no digits, abbreviations or symbols in vo. The last line leads back into the first so the video loops. Never tell people how to defeat a safety device. Different opening, structure and ending from these earlier episodes:
@@ -90,6 +93,17 @@ def script_errors(S):
             if audio.norm(e["word"]) not in W: E.append(f"shot {s['id']}: event word {e['word']!r} is not one word of its vo")
         for x in s["sfx"]:
             if x["at"] != "start" and x["at"] not in names: E.append(f"shot {s['id']}: sfx at {x['at']!r} is neither an event nor start")
+    return E
+
+def too_similar(pid, S):
+    """Shared phrases and shared build with any earlier film: a series, never a template."""
+    grams = lambda t: (lambda w: {" ".join(w[i:i + 4]) for i in range(len(w) - 3)})(re.findall(r"[a-z']+", t.lower())); mine = grams(" ".join(s["vo"] for s in S["shots"])); E = []
+    for p in statuses():
+        f = PROD / p / "production.json"
+        if p == pid or not f.exists(): continue
+        P = json.loads(f.read_text(encoding="utf-8")); other = grams(" ".join(s["vo"].get("en", "") for s in P["shots"]))
+        if len(mine & other) > .08 * len(mine): E.append(f"too many phrases shared with the film {P['title']['en']!r}: {', '.join(sorted(mine & other)[:4])}; say it differently")
+        if grams(S["shots"][0]["vo"]) & grams(P["shots"][0]["vo"].get("en", "")): E.append(f"the opening sounds like {P['title']['en']!r}; open in a different way")
     return E
 
 CHECK = {"lines": [{"shot": str, "verdict": ("supported", "opinion_or_no_fact", "overstated", "unsupported"), "reason": str, "safer_wording": str}], "harmful": bool, "harm_reason": str}
@@ -147,7 +161,7 @@ def make_script(pid, st):
     for i in range(A["script_rounds"]):
         note = "" if S is None else f"\n\nYOUR PREVIOUS VERSION:\n{json.dumps(S, ensure_ascii=False)}\n\nIt was refused for these reasons. Fix them all and change nothing that was fine:\n- " + "\n- ".join(E)
         if dead: note += "\n\nThese pages cannot be read by the checking program. Do not cite them again, nor other pages of the same sites:\n- " + "\n- ".join(sorted(dead))
-        S = llm.ask(pid, "writer", base + note, SCRIPT, web=True); E = script_errors(S) or evidence_errors(pid, S) or install_script(pid, S); dead |= {c["url"] for c in S["claims"] if any("cannot read " + c["url"] in e for e in E)}; stage = "refused"
+        S = llm.ask(pid, "writer", base + note, SCRIPT, web=True); E = script_errors(S) or too_similar(pid, S) or evidence_errors(pid, S) or install_script(pid, S); dead |= {c["url"] for c in S["claims"] if any("cannot read " + c["url"] in e for e in E)}; stage = "refused"
         if not E:
             valid = S
             if edits < 2: edits += 1; E = editor_errors(pid, S); stage = "correct, editor asks for more"      # twice: corrections of fact tend to flatten or repeat lines

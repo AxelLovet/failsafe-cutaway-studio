@@ -1,0 +1,48 @@
+# Looks every half hour whether a film must be uploaded or released. Separate from production, so a long render never delays it.
+name: publish
+on:
+  schedule: [{cron: '7,37 * * * *'}]
+  workflow_dispatch:
+  push: {branches: [main], paths: [.github/publish-now]}
+permissions: {contents: write, issues: write, actions: read}
+concurrency: {group: publish, cancel-in-progress: false}
+jobs:
+  publish:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment: production
+    continue-on-error: true
+    env: {STUDIO_PROFILE: cloud, PYTHONUNBUFFERED: '1', GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - id: plan
+        run: |
+          p=$(python3 -m studio.publish plan); echo "$p"
+          for k in act pid run; do echo "$k=$(echo "$p" | python3 -c "import json,sys; print(json.load(sys.stdin)['$k'])")" >> "$GITHUB_OUTPUT"; done
+          echo "day=$(date -u +%F)" >> "$GITHUB_OUTPUT"
+      - name: Fetch the film
+        if: steps.plan.outputs.act == 'upload'
+        env: {RUN: "${{ steps.plan.outputs.run }}", PID: "${{ steps.plan.outputs.pid }}"}
+        run: |
+          mkdir -p /tmp/film /tmp/dl
+          for i in 1 2 3 4; do gh run download "$RUN" -n "short-$RUN" -D /tmp/dl -R "$GITHUB_REPOSITORY" && break; rm -rf /tmp/dl/*; sleep $((i * 20)); done
+          m=$(find /tmp/dl -name metadata.json | head -1); [ -n "$m" ] && mv "$(dirname "$m")" "/tmp/film/$PID" || echo "::warning::film not found"
+      - name: Upload, check, release
+        if: steps.plan.outputs.act != ''
+        env: {YOUTUBE_OAUTH: "${{ secrets.YOUTUBE_OAUTH }}"}
+        run: python3 -m studio.publish run /tmp/film
+      - id: stats
+        uses: actions/cache/restore@v4
+        with: {path: /tmp/stats, key: "stats-${{ steps.plan.outputs.day }}", lookup-only: true}
+      - name: Statistics, once a day
+        if: steps.stats.outputs.cache-hit != 'true'
+        env: {YOUTUBE_OAUTH: "${{ secrets.YOUTUBE_OAUTH }}"}
+        id: figures
+        run: |
+          [ -z "$YOUTUBE_OAUTH" ] || python3 -m studio.publish stats /tmp/stats/stats.json
+          [ ! -f /tmp/stats/stats.json ] || echo "new=yes" >> "$GITHUB_OUTPUT"
+      - if: steps.figures.outputs.new == 'yes'
+        uses: actions/cache/save@v4
+        with: {path: /tmp/stats, key: "stats-${{ steps.plan.outputs.day }}"}

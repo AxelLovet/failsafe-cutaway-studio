@@ -1,0 +1,20 @@
+name: Suspendre ou reprendre
+on:
+  workflow_dispatch:
+    inputs:
+      action: {description: 'Production et publications', type: choice, options: [suspendre, reprendre], default: suspendre}
+permissions: {contents: write, actions: write}
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - env: {GH_TOKEN: "${{ github.token }}", ACTION: "${{ inputs.action }}"}
+        run: |
+          if [ "$ACTION" = suspendre ]; then
+            date -u > productions/.paused; bash .github/save.sh
+            for w in produce.yml publish.yml; do for s in in_progress queued pending; do gh run list -w $w -s $s --json databaseId -q '.[].databaseId' | xargs -r -n1 gh run cancel || true; done; done
+          else rm -f productions/.paused; bash .github/save.sh; fi
+          [ -f productions/.paused ] && echo "::notice::Studio suspendu" || echo "::notice::Studio actif"

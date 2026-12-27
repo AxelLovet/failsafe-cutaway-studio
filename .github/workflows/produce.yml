@@ -8,9 +8,9 @@ on:
   push:
     branches: [main]
     paths: [.github/run-now]
-permissions: {contents: write}
+permissions: {contents: write, issues: write}
 concurrency: {group: studio, cancel-in-progress: false}
-env: {STUDIO_PROFILE: cloud, PYTHONUNBUFFERED: '1'}
+env: {STUDIO_PROFILE: cloud, PYTHONUNBUFFERED: '1', STUDIO_STATS: /tmp/stats/stats.json}
 jobs:
   gate:      # GitHub may delay or drop a scheduled start: any later look catches up, and a slot is never produced twice
     if: ${{ !github.event.repository.private }}
@@ -21,10 +21,14 @@ jobs:
       - uses: actions/checkout@v4
         with: {ref: main}
       - id: g
+        env: {GH_TOKEN: "${{ github.token }}"}
         run: |
+          if [ -f productions/.paused ]; then echo "suspended by the owner"; exit 0; fi
+          python3 -m studio.publish watchdog || true
           slot=$(( ($(date +%s) - 21600) / 28800 )); last=$(cat productions/.last-slot 2>/dev/null || echo 0)
           if [ "${{ github.event_name }}" != schedule ] || [ "$slot" -gt "$last" ]; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "slot $slot already served"; fi
   author:
+    continue-on-error: true      # GitHub would send an e-mail for every red run; lasting trouble is reported by studio.publish
     needs: gate
     if: needs.gate.outputs.go == 'yes'
     runs-on: ubuntu-latest
@@ -38,6 +42,8 @@ jobs:
       - name: Remember earlier work
         uses: actions/cache/restore@v4
         with: {path: "/tmp/studio/studio.db\n/tmp/studio/cache", key: memory-none, restore-keys: memory-}
+      - uses: actions/cache/restore@v4
+        with: {path: /tmp/stats, key: stats-none, restore-keys: stats-}
       - run: npm install -g --silent @anthropic-ai/claude-code@2.1.358
       - name: Topic, script, scenes, reviewed draft
         id: run
@@ -49,8 +55,12 @@ jobs:
           case $code in
             0) echo "state=ready" >> "$GITHUB_OUTPUT";;
             4) echo "state=postponed" >> "$GITHUB_OUTPUT"; echo "::notice::Agent quota or sign-in missing: production postponed to the next run";;
-            *) exit $code;;
+            *) echo "state=failed" >> "$GITHUB_OUTPUT"; echo "::warning::production failed, see above";;
           esac
+      - name: Count the failure (the owner hears of it only if it lasts)
+        if: failure() || steps.run.outputs.state == 'failed'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: python3 -m studio.publish failed "étape écriture, passage ${{ github.run_id }}"
       - name: Save progress
         if: always()
         run: rm -rf /tmp/studio/cache/*/draft /tmp/studio/cache/*/final; bash .github/save.sh
@@ -58,6 +68,7 @@ jobs:
         uses: actions/cache/save@v4
         with: {path: "/tmp/studio/studio.db\n/tmp/studio/cache", key: "memory-${{ github.run_id }}-${{ github.run_attempt }}"}
   render:
+    continue-on-error: true
     needs: author
     if: needs.author.outputs.state == 'ready'
     runs-on: ubuntu-latest
@@ -75,7 +86,8 @@ jobs:
       - uses: actions/cache/save@v4
         with: {path: /tmp/part, key: "frames-${{ github.run_id }}-${{ matrix.part }}-${{ github.run_attempt }}"}
   finish:
-    permissions: {contents: write, actions: write}
+    continue-on-error: true
+    permissions: {contents: write, actions: write, issues: write}
     needs: [author, render]
     if: ${{ !cancelled() && needs.author.outputs.state == 'ready' }}
     runs-on: ubuntu-latest
@@ -108,11 +120,15 @@ jobs:
       - {uses: actions/cache/restore@v4, with: {path: /tmp/part, key: "frames-${{ github.run_id }}-9-x", restore-keys: "frames-${{ github.run_id }}-9-"}}
       - run: 'for t in /tmp/part/*.tar; do [ -f "$t" ] && tar xf "$t" -C /tmp/studio/cache; done; rm -rf /tmp/part'
       - run: python -m studio.auto --stage finish
+      - name: Count the failure
+        if: failure()
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: python3 -m studio.publish failed "étape montage, passage ${{ github.run_id }}"
       - name: Save state
         if: always()
         run: bash .github/save.sh
       - uses: actions/upload-artifact@v4
-        with: {name: "short-${{ github.run_id }}", path: /tmp/studio/output/*/ready, retention-days: 4, if-no-files-found: error}
+        with: {name: "short-${{ github.run_id }}", path: /tmp/studio/output/*/ready, retention-days: 14, if-no-files-found: error}
       - name: Free the space of the rendered frames
         env: {GH_TOKEN: "${{ github.token }}"}
         run: for i in 0 1 2 3 4 5 6 7 8 9; do gh cache delete "frames-${{ github.run_id }}-$i-${{ github.run_attempt }}" -R "$GITHUB_REPOSITORY" || true; done
