@@ -5,6 +5,7 @@ on:
   schedule:
     - cron: '17,47 * * * *'      # a look every half hour; one production per 8-hour slot (06:00, 14:00, 22:00 UTC)
   workflow_dispatch:
+    inputs: {auto: {description: 'Réservé au battement : ne produit que si le créneau est libre', type: boolean, default: false}}
   push:
     branches: [main]
     paths: [.github/run-now]
@@ -26,7 +27,7 @@ jobs:
           if [ -f productions/.paused ]; then echo "suspended by the owner"; exit 0; fi
           python3 -m studio.publish watchdog || true
           slot=$(( ($(date +%s) - 21600) / 28800 )); last=$(cat productions/.last-slot 2>/dev/null || echo 0)
-          if [ "${{ github.event_name }}" != schedule ] || [ "$slot" -gt "$last" ]; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "slot $slot already served"; fi
+          if { [ "${{ github.event_name }}" != schedule ] && [ "${{ inputs.auto }}" != true ]; } || [ "$slot" -gt "$last" ]; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "slot $slot already served"; fi
   author:
     continue-on-error: true      # GitHub would send an e-mail for every red run; lasting trouble is reported by studio.publish
     needs: gate

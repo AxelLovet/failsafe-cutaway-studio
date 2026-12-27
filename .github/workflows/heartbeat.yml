@@ -1,0 +1,22 @@
+# GitHub's own schedules can be late or missing. This beat waits 30 minutes on a timer (environment "attente", no machine used),
+# wakes production and publishing, then starts the next beat. The schedule below only revives it if the chain ever breaks.
+name: battement
+on:
+  workflow_dispatch:
+  schedule: [{cron: '27 * * * *'}]
+  push: {branches: [main], paths: [.github/workflows/heartbeat.yml]}
+permissions: {actions: write}
+concurrency: {group: beat, cancel-in-progress: false}
+jobs:
+  beat:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    environment: {name: attente}
+    timeout-minutes: 5
+    env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
+    steps:
+      - run: |
+          try() { for i in 1 2 3 4 5; do "$@" && return 0; sleep $((i * 10)); done; return 1; }
+          try gh workflow run heartbeat.yml      # first, so that nothing below can break the chain
+          try gh workflow run produce.yml -f auto=true || true
+          try gh workflow run publish.yml || true
