@@ -1,0 +1,21 @@
+{
+ "subject": "Earthquake gas valve ball",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-27 22:14",
+ "resumes": 0,
+ "topic": {
+  "subject": "Earthquake gas valve ball",
+  "mechanism": "A ball rests in a shallow cup inside the valve beside the gas meter. Strong shaking jolts it out, and it rolls into the outlet seat and plugs the gas line. It stays there until someone resets it, using an arm that rolls it back into the cup. Vermilion part: the ball.",
+  "danger": "An earthquake cracks a gas pipe in the house, and gas keeps pouring in, ready to catch fire.",
+  "true_story": "After the 1994 Northridge earthquake, fire departments reported over 1,000 gas leaks and at least 50 gas-related structure fires. Most surveyed seismic shutoff valves near the epicenter tripped, and Los Angeles then required them in new gas-serviced construction.",
+  "why_it_works_on_screen": "One ball, one cup, one hole: the whole idea reads without words. Counter-intuitive fact: the valve never smells or detects gas. It closes because the ground shook, even if no pipe is broken.",
+  "source_urls": [
+   "https://basc.pnnl.gov/resource-guides/automatic-gas-shutoff-valves",
+   "https://patents.google.com/patent/US6213142",
+   "https://www.osti.gov/biblio/403466"
+  ]
+ },
+ "step": "scenes",
+ "updated": "2026-12-27 22:24"
+}

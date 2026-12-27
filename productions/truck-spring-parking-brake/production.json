@@ -1,0 +1,267 @@
+{
+ "id": "truck-spring-parking-brake",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Air Holds This Truck Brake Off. So What If It Leaks?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "AIR HOLDS IT",
+    "BRAKE OFF"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "A heavy truck, a steep hill, and the brake air is leaking away."
+   },
+   "claims": [],
+   "picture": "Wide view in dark petrol dusk with amber light. A toy semi-truck sits tilted on a steep road, a big-headed vinyl driver in the cab. White puffs hiss from an air line under the trailer and a round dial needle sinks. A small house waits far down the slope. The truck creaks and shifts slightly. Nothing is red."
+  },
+  {
+   "id": "pedal",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "The brake pedal needs that air. No air, and pressing it does nothing."
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "Cab cut open like a doll's house. The driver's big boot stomps the pedal. A glass pipe runs from pedal to wheel, its pale air bubbles thinning until the pipe is empty. The boot stomps again and nothing moves: at the wheel, the brake shoes stay slack, a clear gap to the drum."
+  },
+  {
+   "id": "reveal",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "But inside this chamber hides a coil spring, squeezed and waiting."
+   },
+   "claims": [
+    "c2",
+    "c3"
+   ],
+   "picture": "Macro: the camera pushes toward a round metal brake chamber under the truck. Its front half swings open like a doll's-house door, revealing a fat VERMILION coil spring squashed tight behind a piston, with one rod pointing out. The spring trembles."
+  },
+  {
+   "id": "hold",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "This brake works backwards: the spring applies it, and air holds it off."
+   },
+   "claims": [
+    "c2",
+    "c3"
+   ],
+   "picture": "Same cutaway from the side. A small arrow-shaped toy block shows the vermilion spring straining to push the rod out. Soft pale blue air floods the space in front of the piston and shoves the spring back flat. In a small inset the wheel spins freely, shoes clear of the drum, while the road scrolls past behind."
+  },
+  {
+   "id": "free",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Dump the air, and the spring punches this rod out."
+   },
+   "claims": [
+    "c5"
+   ],
+   "picture": "Close cutaway. The blue air bursts out through a small port. The vermilion spring stretches out in one smooth, powerful motion, driving the piston and punching the rod out of the chamber."
+  },
+  {
+   "id": "drum",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Lever, twisting shaft, and the shoes bite the drum."
+   },
+   "claims": [
+    "c6",
+    "c7",
+    "c8"
+   ],
+   "picture": "Pull back to show the whole linkage in a sliced wheel. The rod tips a lever arm, the lever turns a shaft with an S-shaped cam, and the cam spreads two curved shoes until they press hard against the inside of the drum. The wheel stops. The vermilion spring glows at the edge of frame."
+  },
+  {
+   "id": "piping",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "So a leak can slam that spring on, all by itself."
+   },
+   "claims": [
+    "c9",
+    "c14"
+   ],
+   "picture": "Doll's-house view of the toy truck on the slope, nobody touching the controls. A big round dial fills one side of the frame, with a shaded low band marked by a plain darker wedge. The needle falls into the band and the vermilion spring in the cut-open chamber snaps out by itself; the shoes clap onto the drum."
+  },
+  {
+   "id": "knob",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "But not on every truck. Some drivers must pull this knob."
+   },
+   "claims": [
+    "c10",
+    "c9",
+    "c15"
+   ],
+   "picture": "A second toy truck in a different colour of cab, not red, cut open on the slope. Its dial needle is low but the vermilion spring has not moved. The big-headed driver reaches to the dashboard and pulls out a large yellow diamond-shaped knob; only then does this truck's vermilion spring stretch out."
+  },
+  {
+   "id": "close",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "So that leak on the hill? It may be what stops the truck."
+   },
+   "claims": [
+    "c9"
+   ],
+   "picture": "Outside on the hill, wide then closer. White puffs still hiss from the air line. The trailer wheel is cut open: the vermilion spring snaps out to full length, the shoes press to the drum, and the truck rocks once and holds still above the small house with its warm window. The camera eases back into the exact opening frame as the wheel's cut panel closes."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "In the service brake system, springs hold the brakes retracted and air pressure applies them.",
+   "sources": [
+    "https://www.gov.nl.ca/airbrakemanual/how-the-basic-system-works/parking-brakes/"
+   ],
+   "quote": "In the service brake system the brakes are held retracted by springs, and applied by air pressure.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "Spring brakes are held on by spring pressure and require no air.",
+   "sources": [
+    "https://sgi.sk.ca/air-brake/-/knowledge_base/air-brake/spring-brake-chambers-emergency-park-brake"
+   ],
+   "quote": "they are held on by spring pressure and require no air.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "During normal driving, air pressure cages the spring, holding it ready.",
+   "sources": [
+    "https://www.gov.nl.ca/airbrakemanual/how-the-basic-system-works/parking-brakes/"
+   ],
+   "quote": "During normal driving, air pressure cages the spring, holding it ready for parking or emergency braking.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "Exhausting air from the spring brake chamber lets spring force activate the spring brake.",
+   "sources": [
+    "https://www.gov.nl.ca/airbrakemanual/how-the-basic-system-works/parking-brakes/"
+   ],
+   "quote": "exhausts air from the spring brake chamber, causing spring force to activate the spring brake.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "The push rod is connected to a crank arm type lever.",
+   "sources": [
+    "https://www.gov.nl.ca/airbrakemanual/the-components-of-an-air-brake-system/brake-chambers-and-slack-adjusters/"
+   ],
+   "quote": "The push rod is connected by a clevis and pin to a crank arm type lever",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "The brake cam shaft twists.",
+   "sources": [
+    "https://www.gov.nl.ca/airbrakemanual/the-components-of-an-air-brake-system/brake-chambers-and-slack-adjusters/"
+   ],
+   "quote": "The twisting action of the brake cam shaft",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "The cam forces the brake shoes and linings against the drums.",
+   "sources": [
+    "https://www.gov.nl.ca/airbrakemanual/the-components-of-an-air-brake-system/brake-chambers-and-slack-adjusters/"
+   ],
+   "quote": "forces the brake shoes and linings against the drums.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "Loss of main system air may automatically apply the brakes, depending on the piping.",
+   "sources": [
+    "https://www.gov.nl.ca/airbrakemanual/how-the-basic-system-works/parking-brakes/"
+   ],
+   "quote": "Loss of air from the main system may automatically apply the brakes, depending on how the system is piped.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "In some arrangements the driver has to set the parking brakes manually.",
+   "sources": [
+    "https://www.gov.nl.ca/airbrakemanual/how-the-basic-system-works/parking-brakes/"
+   ],
+   "quote": "the driver will have to set the parking brakes manually with the cab control valve.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c15": {
+   "text": "Pulling the parking brake knob out puts the spring brakes on.",
+   "sources": [
+    "https://www.oregon.gov/odot/dmv/pages/online_cdl_manual_2/section_5.aspx"
+   ],
+   "quote": "You pull the knob out to put the parking brakes (spring brakes) on",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c14": {
+   "text": "Tractor and straight truck spring brakes come fully on when air pressure drops to a range of 20 to 45 psi.",
+   "sources": [
+    "https://www.oregon.gov/odot/dmv/pages/online_cdl_manual_2/section_5.aspx"
+   ],
+   "quote": "Tractor and straight truck spring brakes will come fully on when air pressure drops to a range of 20 to 45 psi",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "George Westinghouse first developed air brakes for railway service.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Air_brake_(road_vehicle)"
+   ],
+   "quote": "George Westinghouse first developed air brakes for use in railway service.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "Westinghouse patented a safer air brake on 5 March 1872.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Air_brake_(road_vehicle)"
+   ],
+   "quote": "He patented a safer air brake on March 5, 1872.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c13": {
+   "text": "Air brakes were later adopted by makers of trucks and heavy road vehicles.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Air_brake_(road_vehicle)"
+   ],
+   "quote": "adopted by manufacturers of trucks and heavy road vehicles",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

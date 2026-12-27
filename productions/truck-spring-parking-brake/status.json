@@ -1,0 +1,21 @@
+{
+ "subject": "Truck Spring Parking Brake",
+ "state": "rejected",
+ "origin": "auto",
+ "created": "2026-12-27 21:27",
+ "resumes": 0,
+ "topic": {
+  "subject": "Truck Spring Parking Brake",
+  "mechanism": "Inside the brake chamber a big coil spring pushes a piston and pushrod to apply the brake. Air pressure holds the spring squeezed back while driving. Release the air and the spring pushes the rod out, turning a lever that presses the brake shoes on the drum.",
+  "danger": "A heavy truck losing its brake air and rolling on a slope.",
+  "true_story": "George Westinghouse patented a safer railway air brake on 5 March 1872, and air braking was later adopted on trucks. This is the background to the system, not the invention of the truck spring brake.",
+  "why_it_works_on_screen": "Counter-intuitive fact: air holds this brake OFF, so losing air can put it ON. The doll's-house cut shows a squeezed vermilion spring, one piston and one rod. One motion, the spring springing out, tells the whole story. Depending on how the truck is piped, loss of main air may apply it automatically, so word the script with that care.",
+  "source_urls": [
+   "https://www.gov.nl.ca/airbrakemanual/how-the-basic-system-works/parking-brakes/",
+   "https://en.wikipedia.org/wiki/Air_brake_(road_vehicle)"
+  ]
+ },
+ "step": "scenes",
+ "updated": "2026-12-27 22:12",
+ "reason": "scene repairs were refused: line 468: name fx not allowed; line 468: name fx not allowed; line 472: name fx not allowed"
+}

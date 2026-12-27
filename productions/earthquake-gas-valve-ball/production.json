@@ -1,0 +1,246 @@
+{
+ "id": "earthquake-gas-valve-ball",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "The Gas Valve That Never Smells Gas"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "ONE BALL",
+    "STOPS GAS"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "The floor is shaking. One cracked gas pipe could start a fire."
+   },
+   "claims": [
+    "c2"
+   ],
+   "picture": "A doll's-house kitchen cut open in dark petrol surroundings with warm amber lamplight. A big-headed vinyl figure grips the table as the room sways and cups slide. Behind the cutaway wall a grey pipe splits. The camera pulls wide to the toy gas meter outside, its dial spinning, as pale translucent puffs travel along the pipe to the split and gather near a small amber pilot flame on the stove. No fire is shown and nothing is red."
+  },
+  {
+   "id": "gap",
+   "pad": 0.35,
+   "estimate": 6.06,
+   "vo": {
+    "en": "After a quake, if you smell gas, shut it off. But what if nobody's home?"
+   },
+   "claims": [
+    "c16",
+    "c17"
+   ],
+   "picture": "Outside the doll's house, a big-headed figure sniffs as pale puffs drift past, and reaches toward a grey manual handle at the meter with a grey wrench. Then the figure fades from view: the camera pulls back to an empty, dim house, the wrench hanging untouched on its hook while the meter dial keeps turning."
+  },
+  {
+   "id": "guard",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "Some homes hide a guard beside the meter: a ball in a shallow cup."
+   },
+   "claims": [
+    "c15",
+    "c3"
+   ],
+   "picture": "Camera pushes in to a squat valve box next to the meter, whose dial is still spinning. The box front swings open like a doll's house door, revealing a glossy vermilion ball resting in a shallow cone-shaped cup, with a round outlet hole just below and to one side."
+  },
+  {
+   "id": "jolt",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "A strong quake knocks it into the gas outlet, where it can seal gas-tight."
+   },
+   "claims": [
+    "c4",
+    "c5",
+    "c6"
+   ],
+   "picture": "Extreme macro side cutaway inside the valve, in one continuous move: the chamber jerks side to side, the vermilion ball wobbles, climbs the rim of its cup, tips over the edge, drops and rolls into the ring-shaped seat around the outlet hole, settling snugly. Pale gas puffs halt and stack up against the ball while the pipe below empties."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 6.8,
+   "vo": {
+    "en": "In Los Angeles in nineteen ninety-four, near the Northridge quake's center, most valves checked had snapped shut."
+   },
+   "claims": [
+    "c13",
+    "c11"
+   ],
+   "picture": "Wide miniature city at dusk with amber windows. A soft ripple spreads from one point and leaves a glowing radius ring around it. A big-headed researcher figure with a clipboard walks the model streets; inside the ring, small valve boxes open one after another, most showing seated vermilion balls and a few unchanged. No damage or fire is shown."
+  },
+  {
+   "id": "twist",
+   "pad": 0.35,
+   "estimate": 7.17,
+   "vo": {
+    "en": "It never smells for gas. It only feels the shake, so it can shut off perfectly good pipes."
+   },
+   "claims": [
+    "c9",
+    "c8"
+   ],
+   "picture": "The cutaway house, with the valve box small at the edge of frame, its vermilion ball already seated and still. A toy nose-shaped sensor icon floats beside it and is crossed out with two amber bars as the house trembles. The camera follows a whole, uncracked grey pipe across the house while the pale gas puffs inside drain away, ending on a big-headed figure at the stove who turns a knob and gets no flame."
+  },
+  {
+   "id": "close",
+   "pad": 0.35,
+   "estimate": 8.28,
+   "vo": {
+    "en": "A pro checks every pipe for leaks, then nudges the ball back to wait for the next time the floor shakes."
+   },
+   "claims": [
+    "c10",
+    "c7",
+    "c4"
+   ],
+   "picture": "A big-headed gas technician with an inspection lamp follows the pipes, checking each joint, then gives a thumbs up. Macro: the technician's hand turns a control on the outside of the valve, and inside, the linked metal arm swings and nudges the vermilion ball out of the outlet seat and back into its cup. It settles. The camera pulls back to the quiet kitchen floor, which gives one tiny quiver."
+  }
+ ],
+ "claims": {
+  "c2": {
+   "text": "Gas line breaks can lead to fires or explosions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Earthquake_valve"
+   ],
+   "quote": "Fires or explosions due to gas line breaks can be more damaging than the actual earthquake itself.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c16": {
+   "text": "Gas companies recommend cutting off the gas if you smell it after an earthquake.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Earthquake_valve"
+   ],
+   "quote": "Gas supply companies recommend that the gas supply be cut off immediately if there is a smell of gas after an earthquake",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c17": {
+   "text": "If nobody is there to do it, an unattended earthquake valve cuts off the gas.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Earthquake_valve"
+   ],
+   "quote": "if nobody is in place to do this, an unattended earthquake valve will instantly cut off the gas.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c15": {
+   "text": "The valve installs in the gas line just after the meter.",
+   "sources": [
+    "https://housecallsdiy.com/projects/the-northridge-valve-offers-automatic-defense-against-gas-leaks-from-earthquakes"
+   ],
+   "quote": "It installs in your gas line just after the meter",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "In this design the ball seat is a conical depression in the bottom of the valve.",
+   "sources": [
+    "https://patents.google.com/patent/US6213142"
+   ],
+   "quote": "the ball seat 5 can be seen to be a conical depression in bottom 3",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "In an earthquake the ball leaves the ball seat and falls into the valve seat.",
+   "sources": [
+    "https://patents.google.com/patent/US6213142"
+   ],
+   "quote": "during an earthquake the ball moves out of the ball seat and falls into the valve seat",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "The valve seat surrounds the gas outlet.",
+   "sources": [
+    "https://patents.google.com/patent/US6213142"
+   ],
+   "quote": "A valve seat surrounds a gas outlet passageway in the floor.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "The ball can form a gas tight seal in the seat.",
+   "sources": [
+    "https://patents.google.com/patent/US6213142"
+   ],
+   "quote": "its ability to form a gas tight seal in seat 13 without the necessity of using an O-ring",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "An arm operated from outside moves the ball back to the ball seat.",
+   "sources": [
+    "https://patents.google.com/patent/US6213142"
+   ],
+   "quote": "a moving arm is operated from outside the valve to move the ball from the valve seat back to the ball seat",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "Seismic events may trigger the valve even though the gas system is undamaged.",
+   "sources": [
+    "https://patents.google.com/patent/US5687758"
+   ],
+   "quote": "Seismic events may trigger the valve to stop the gas flow, even though the gas system is undamaged and remains intact.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "A seismic valve responds to movement and does not inspect the gas line.",
+   "sources": [
+    "https://alvarezplumbingsalinas.com/earthquake-shut-off-gas-valve/"
+   ],
+   "quote": "A seismic shut-off valve responds to movement. It does not inspect your gas line",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "After activation, the gas piping must be inspected for leaks before service is restored.",
+   "sources": [
+    "https://alvarezplumbingsalinas.com/earthquake-shut-off-gas-valve/"
+   ],
+   "quote": "the entire gas piping system must be professionally inspected for leaks before service is restored.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "Most surveyed valves within 29 km of the Northridge epicenter tripped.",
+   "sources": [
+    "https://www.osti.gov/biblio/403466"
+   ],
+   "quote": "Most surveyed SGSVs within 29 km of the mainshock`s epicenter tripped;",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c13": {
+   "text": "The Northridge earthquake struck Greater Los Angeles on January 17, 1994.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1994_Northridge_earthquake"
+   ],
+   "quote": "The 1994 Northridge earthquake affected Greater Los Angeles, California, United States, on January 17, 1994",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}
