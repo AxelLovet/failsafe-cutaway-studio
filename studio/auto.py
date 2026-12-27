@@ -60,7 +60,7 @@ def episode(pid, stage=None):
 
 def next_episode(wish=None):
     """Finish what was started first; give up on a topic that keeps failing; otherwise start a new one."""
-    for pid, s in statuses().items():
+    for pid, s in sorted(statuses().items(), key=lambda x: x[1].get("created", "")):      # oldest first
         if s.get("origin") == "auto" and s["state"] == "working":
             if s["resumes"] < A["max_resumes"]: return pid
             reject(pid, f"failed {s['resumes']} times: {s.get('reason', '')}")

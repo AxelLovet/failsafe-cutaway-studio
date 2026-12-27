@@ -74,6 +74,11 @@ def test_guard_blocks_everything_but_geometry():
     assert not guard.problems(guard.HEADER + "A = 1\ndef shot_a(D, E):\n    box((1, 1, 1), (0, 0, 0), SAFE())\n")
     for bad in ("import os", "from os import *", "def f(): open('x')", "def f(): ().__class__", "def f(): bpy.ops.wm.quit_blender()", "def f(): kit.bpy", "def f():\n while True: pass", "box((1,1,1),(0,0,0),None)", "def f(): '{0.x}'.format(1)", "def f(: pass", "from kit import bpy", "def f(): eval('1')"): assert guard.problems(bad), bad
 
+def test_guard_tolerates_harmless_variable_names():
+    ok = guard.HEADER + "def shot_a(D, E):\n    fx, fz = 1, 2\n    box((fx, fz, 1), (0, 0, 0), SAFE())\n"; assert not guard.problems(ok)
+    c = guard.tidy("def f(input):\n    type = input\n    return type"); assert not guard.problems(c) and "type_ = input_" in c
+    assert guard.problems(guard.tidy("def f(): open('x')")) and guard.problems(guard.tidy("def f(): return kit.bpy"))
+
 def test_patches_touch_only_their_function():
     c = "X = 1\n\ndef a():\n    return 1\n\ndef b(): return 2\n"; m = guard.merge(c, [{"function": "a", "code": "def a():\n    return 5\n"}, {"function": "c", "code": "def c(): return 3"}])
     assert guard.functions(m) == {"a": "def a():\n    return 5", "b": "def b(): return 2", "c": "def c(): return 3"} and m.startswith("X = 1")

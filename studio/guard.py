@@ -2,10 +2,19 @@
 import ast, re
 
 MODULES = {"math", "random", "kit", "fx"}
-NAMES = {"eval", "exec", "compile", "open", "input", "breakpoint", "globals", "locals", "vars", "getattr", "setattr", "delattr", "bpy", "kit", "fx", "memoryview", "type", "object", "super", "exit", "quit", "help", "print"}
+NAMES = {"eval", "exec", "compile", "open", "input", "breakpoint", "globals", "locals", "vars", "getattr", "setattr", "delattr", "bpy", "kit", "memoryview", "type", "object", "super", "exit", "quit", "help", "print"}
 NODES = (ast.While, ast.ClassDef, ast.AsyncFunctionDef, ast.Await, ast.Global, ast.Nonlocal, ast.Try, ast.With, ast.Yield, ast.YieldFrom)
 ATTRS = {"format", "format_map", "bpy", "SystemRandom"}
 HEADER = "import math, random\nfrom kit import *\nfrom fx import *\n"
+
+def tidy(code):
+    """Harmless local variables that happen to carry a refused name (input, type, vars...) get another name instead of costing a new answer.
+    Every occurrence is renamed, so the real builtin stays out of reach."""
+    try: tree = ast.parse(code)
+    except SyntaxError: return code
+    bound = {n.id for n in ast.walk(tree) if isinstance(n, ast.Name) and isinstance(n.ctx, ast.Store)} | {a.arg for a in ast.walk(tree) if isinstance(a, ast.arg)}
+    for x in bound & NAMES: code = re.sub(rf"(?<![\w.]){x}\b", x + "_", code)
+    return code
 
 def problems(code):
     """Reasons to refuse this source; an empty list means it may run."""
