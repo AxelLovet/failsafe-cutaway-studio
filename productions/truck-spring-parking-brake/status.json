@@ -1,6 +1,6 @@
 {
  "subject": "Truck Spring Parking Brake",
- "state": "rejected",
+ "state": "working",
  "origin": "auto",
  "created": "2026-12-27 21:27",
  "resumes": 0,
@@ -17,5 +17,5 @@
  },
  "step": "scenes",
  "updated": "2026-12-27 22:12",
- "reason": "scene repairs were refused: line 468: name fx not allowed; line 468: name fx not allowed; line 472: name fx not allowed"
+ "reason": ""
 }
