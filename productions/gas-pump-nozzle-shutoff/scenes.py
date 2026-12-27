@@ -361,43 +361,50 @@ def station(dusk=False):
 # === SHOTS ==============================================================================
 def shot_hook(D, E):
     f, r = E["full"], E["reveal"]
-    world((.02, .09, .11), .7, (.08, .24, .28)); bay(beyond=(.36, .26, .17)); rear_quarter(); par = mount(); nozzle(par); tip_glow(par); covers(par, r, step=.035)
+    world((.02, .09, .11), .7, (.08, .24, .28)); bay(beyond=(.36, .26, .17)); rear_quarter()
+    par = mount(); grip_frame(par); grip_inside(par); tip_glow(par); grip_skin(par, r)
     lvl = lambda t: lerp(-1.45, -.80, clamp(t / f) ** .85) + .46 * smooth(f - .15, D, t)
-    filler_clear(lvl, lambda t: 1.); fuel_run(par, lambda t: .75 * t)
+    filler_clear(lvl, lambda t: 1.)
     # the skin turns to clear glass: only its outline stays
-    g = prism(OUT, .02, glassy((.70, .88, .92), .05), par, (0, -.31, 0), bevel=0); show_from(g, r)
-    ed = tube(p3(OUT + [OUT[0]], -.31), .016, own("shelledge", (.75, .92, .95), .75, .35, .3), par, 10); ed.visible_shadow = False; show_from(ed, r)
+    out = grip_out()
+    g = prism(out, .02, glassy((.70, .88, .92), .05), par, (0, -.31, 0), bevel=0); show_from(g, r)
+    ed = tube(p3(out + [out[0]], -.31), .016, own("shelledge", (.75, .92, .95), .75, .35, .3), par, 10); ed.visible_shadow = False; show_from(ed, r)
     for i in range(12):                                                   # bubbles churned up in the tank
         x, y, ph = -.9 + .16 * i, .12 + .05 * (i % 5), (i * .37) % 1; b = ball(.030 + .006 * (i % 3), (x, y, -2.4), SURF(), n=10); b.visible_shadow = False
         bake(b, loc=lambda t, x=x, y=y, ph=ph: (x * .6 + .08 * math.sin(5 * t + ph * 9), y, lerp(-2.7, min(lvl(t), -.9), (t * 1.1 + ph) % 1)))
     hook_lights(); l = point(nw(-.8, .3, -1.0), 0, (1, .85, .6), .1); bake_energy(l, lambda t: 12 * smooth(r - .1, r + .1, t) + 45 * math.exp(-((t - r - .12) / .14) ** 2))
+    area((.6, -4.2, .9), nw(.9, -.75), 60, (1, .92, .80), .9)             # lifts lever and guard off the wall
     ping(par, (-1.378, -.27, -1.752), .12, .46, r + .75, mat("emit", (1, .85, .55), emit=2.))
     dust((.6, -1.2, .8), (1.7, .5, 1.8), 18, size=.010)
     # opens on the whole nozzle in the car's fender, pushes in on the rising fuel, then lifts to the see-through handle
-    cam([(0, (-1.0, -9.1, 1.5)), (f + .2, (-.45, -8.0, 1.25)), (r + .2, (.45, -8.15, 1.90)), (D, (1.55, -8.05, 1.95))],
-        [(0, (1.12, 0, .15)), (f + .2, (1.05, 0, .12)), (r + .2, (1.30, 0, .95)), (D, (1.32, 0, .98))], 45, 4., shake=.005)
+    cam([(0, (-1.0, -9.1, 1.5)), (f + .2, (-.45, -8.7, 1.30)), (r + .2, (.45, -8.35, 1.85)), (D, (1.55, -8.0, 1.95))],
+        [(0, (1.12, 0, .15)), (f + .2, (1.14, 0, .18)), (r + .2, (1.32, 0, .78)), (D, (1.38, 0, .86))], 45, 4., shake=.005)
 
 def shot_away(D, E):
-    tn, pd = E["turn"], E["puddle"]
-    station(); z0 = .775 - .72 * TS; toy_nozzle((FX, FY, z0))
-    tube([(1.0, FY + .02, z0 + .465), (1.16, .40, 1.02), (1.27, .28, .40), (1.42, .10, .30), (1.56, .02, .55), (1.62, .02, .98)], .028, RUBBER(), None, 14)
-    h = person((.0, -.27, 0), yaw=.8, **HERO); q = lambda t: smooth(tn, tn + .55, t)
+    tn, pd = E["turn"], E["puddle"]; K, z0 = .24, .655
+    forecourt()
+    # the nozzle, 1.4 times larger than before, stands with its spout in the brass filler ring
+    nz = empty((FX + 1.0525 * K, FY, z0 + 2.1047 * K), None, (0, TILT, 0)); nz.scale = (K, K, K); grip_frame(nz, hose=False); grip_skin(nz)
+    tube([(1.23, .43, 1.297), (1.35, .40, 1.30), (1.41, .16, 1.02), (1.42, -.08, .42), (1.52, -.12, .27), (1.61, -.08, .52), (1.63, .02, .98)], .038, RUBBER(), None, 16)
+    cyl(.05, .05, (1.63, .02, .98), BRASS(), None, (.1, 0, 0), 8)
+    h = person((-.06, -.27, 0), yaw=.8, **HERO); q = lambda t: smooth(tn, tn + .55, t)
     bake(h.root, rot=lambda t: (0, 0, lerp(.85, -.75, q(t)))); bake(h.head, rot=lambda t: (.12 * (1 - q(t)) - .04 * smooth(1.7, 2.2, t), .06 * math.sin(2.4 * t), .30 * smooth(0, .3, t) * (1 - smooth(tn - .15, tn + .1, t)) - .45 * smooth(tn - .1, tn + .3, t)))
     wave = lambda t: smooth(tn + .35, tn + .8, t)
-    h.arms(lambda t: {"L": (lerp(-.5, -2.3, wave(t)), .35 + .30 * wave(t) * math.sin(11 * t)), "R": (lerp(-.35, .15, q(t)), .30)})
+    h.arms(lambda t: {"L": (lerp(-.5, -2.45, wave(t)), .25 + .22 * wave(t) * math.sin(11 * t)), "R": (lerp(-.35, .15, q(t)), .22)})
     h.blink([.35, 1.3, 2.5]); h.brow(lambda t: (.02 * wave(t), -.1)); bake(h.body, loc=lambda t: (0, 0, .5 + .012 * math.sin(6 * t)))
     # ghost of what could happen: fuel runs down the fender and a puddle reaches for the shoes
     grow = lambda t: smooth(pd - .1, pd + .75, t); t1, t2 = D - .42, D - .24
     for i, (a, s0, s1) in enumerate(((.55, 0, t1), (.32, t1, t2), (.14, t2, D - .06))):
         g = own(f"ghost{i}", (1, .52, .05), a, .45 * a, .05)
-        for x, y, r, dl in ((.55, -.06, .40, 0), (.27, -.27, .27, .10), (.80, -.30, .24, .16), (.40, -.50, .22, .24), (.06, -.40, .17, .30)):
+        for x, y, r, dl in ((.55, -.06, .40, 0), (.25, -.27, .27, .10), (.80, -.30, .24, .16), (.38, -.50, .22, .24), (.02, -.42, .18, .30)):
             o = lathe([(.001, 0), (.96, 0), (1, .5), (.94, 1), (.001, 1)], g, None, (x, y, .008 + .001 * i), n=36); o.visible_shadow = False; show_from(o, s0, s1)
             bake(o, scale=lambda t, r=r, dl=dl: (lambda k: (r * k, r * k * .85, .010))(max(.001, grow(t - dl))))
-    drip = dens([(FX + .06, FY, .83), (FX + .05, .20, .80), (FX + .05, .165, .70), (FX + .05, .15, .02)], .08)
+    drip = dens([(FX + .02, FY - .10, .82), (FX + .02, .20, .80), (FX + .02, .165, .70), (FX + .02, .15, .02)], .08)
     beads(drip, lambda t: 1.6 * t, own("ghostbead", (1, .62, .12), .6, .7, .1), 16, .024, .012, amount=lambda t: smooth(pd - .3, pd - .1, t) * (1 - smooth(D - .5, D - .15, t)), seed=3)
     l = point((.5, -.7, .35), 0, AMBER, .15); bake_energy(l, lambda t: 9 * grow(t) * (1 - smooth(D - .4, D, t)))
+    area((.2, -2.4, 2.1), (.85, FY, 1.15), 26, (1, .94, .84), .6)          # small lamp on the nozzle
     dust((.3, -.8, 1), (1, .4, .8), 14, col=(1, .95, .8))
-    cam([(0, (-.75, -3.75, 1.30)), (pd, (-.35, -3.60, 1.55)), (D, (.10, -3.35, 1.85))], [(0, (.36, 0, .64)), (pd, (.36, 0, .56)), (D, (.36, -.05, .50))], 45, 4., lambda t: (.1, -.3, .9))
+    cam([(0, (-.50, -4.10, 1.40)), (pd, (-.20, -4.10, 1.55)), (D, (.10, -4.10, 1.80))], [(0, (.36, 0, .66)), (pd, (.35, 0, .60)), (D, (.34, -.05, .56))], 45, 4.5, lambda t: (.2, 0, .95))
 
 def workshop():
     world((.16, .10, .06), .8, (.34, .24, .15)); W = mat("wood", (.40, .21, .09), .55, scale=3); K = mat("wood", (.26, .13, .055), .6, scale=3)
@@ -491,10 +498,22 @@ def shot_disc(D, E):
     cream_lab(); stand(); par = mount()
     bow = lambda t: clamp(.10 * smooth(.7, 1.6, t) * (1 + .6 * math.sin(24 * t)) * (1 - smooth(bu, bu + .2, t)) + 1.0 * smooth(bu - .08, bu + .95, t) + ring(t - bu - .95, .05, 4, 5))
     free = lambda t: clamp(smooth(re, re + .18, t) - abs(ring(t - re - .18, .14, 4, 6))); drop = lambda t: .72 * clamp((t - re - .08) / (D - re - .12)) ** 1.7
-    nozzle(par, shut=drop, bow=bow, free=free); fuel_run(par, lambda t: .55 * t)
-    out = dens([(.20, -.08, .97), (-.05, -.08, .95), (-.24, -.09, .90), (-.42, -.09, .90), (-.42, -.09, .36), (-.19, -.09, .36), (-.19, -.09, .08), (-.27, .0, 0), (-.6, .04, 0)], .06)
-    beads(out, lambda t: .85 * t, AIRB(), 24, .021, .010, par, amount=lambda t: smooth(.25, .7, t) * (1 - smooth(bu + .7, bu + 1.15, t)), seed=3)      # the last air is sucked out above the disc
-    gl = mat("emit", (1, .70, .30), emit=2.2); ping(par, (.1, -.45, .82), .36, .50, bu, gl); ping(par, (.28, -.32, -.62), .14, .46, re, gl, .5)
+    nozzle(par, shut=drop, bow=bow, free=free)
+    # the fuel keeps running, in deep amber so that it can not be mistaken for air
+    AMB = own("fuelamber", (1, .50, .04), 1, .40, .4)
+    beads(dens([(2.1, .06, .33), (1.02, .06, .32), (.965, .04, .27)], .1), lambda t: 1.2 * t, AMB, 12, .026, .045, par, seed=4)
+    beads(dens(p3(fillet([(.965, .27), (.90, .20), (.86, .06), (.72, -.04), (.4, 0), (-.6, 0)], .08), .05) + p3(sp(0, 1.55)[1:], .02), .05), lambda t: .55 * t, AMB, 30, .028, .05, par, slow=gap, seed=5)
+    # the last five air beads leave the chamber for the throat, each smaller than the one before; no new air comes up the vermilion tube
+    at = track(dens([(.16, -.08, .95), (-.05, -.08, .95), (-.24, -.09, .90), (-.42, -.09, .90), (-.42, -.09, .36), (-.19, -.09, .36), (-.19, -.09, .08)], .06))
+    gone = bu - .28
+    for i in range(5):
+        b = ball(.030 * (1 - .13 * i), (0, 0, 0), AIRB(), par, n=12); b.visible_shadow = False; s0 = -.25 + i * (gone - .75 + .25) / 4
+        def way(t, s0=s0): return (t - s0) / .75
+        def size(t, way=way):
+            u = way(t); e = min(1, u * 8, (1 - u) * 5) * (1 - .5 * u) if 0 < u < 1 else 0.
+            return (e, e, e)
+        bake(b, loc=lambda t, way=way: at(clamp(way(t))), scale=size)
+    gl = mat("emit", (1, .70, .30), emit=2.2); ping(par, (.1, -.30, .80), .12, .27, bu, gl); ping(par, (.28, -.32, -.62), .14, .46, re, gl, .5)
     three_lights(nw(.2, .3), 2., 1.2); area((2.0, -3.4, .9), nw(.4, -.6), 95, (1, .90, .76), .8); point(nw(.1, .95, -.65), 5, (1, .85, .62), .07)
     l = point(nw(.15, -.7, -.8), 0, AMBER, .07); bake_energy(l, lambda t: 5 * smooth(re - .7, re, t) + 9 * math.exp(-6 * abs(t - re)))
     cam([(0, eye(.05, .75, 2.45, -.65, -.55)), (bu, eye(.1, .80, 1.95, -.30, -.30)), (bu + .9, eye(.1, .70, 1.95, .15, -.15)), (re - .12, eye(.30, -.50, 2.15, .50, .35)), (D, eye(.45, -.55, 2.60, .85, .15))],
@@ -738,3 +757,134 @@ def coin_palm(h, ra, t0, toss):
             def hop(t): u = clamp((t - toss) / .45); return .13 * 4 * u * (1 - u)
             bake(C, loc=lambda t, x=x, y=y, z=z: (x, y - .751 * hop(t), z + .660 * hop(t)), rot=lambda t: (-2 * math.pi * smooth(toss, toss + .45, t), 0, 0))
     return P
+
+def grip_out():
+    """Slim pistol-grip outline of the nozzle: rounded valve body in front, tapering to the hose. Nozzle local XZ."""
+    p = [(-.66, 0), (-.66, -.24), (-.46, -.31), (-.06, -.34), (.04, -.47), (.42, -.47), (.54, -.34), (.98, -.31), (1.35, -.10), (1.78, .02), (1.78, .46), (1.42, .52),
+         (1.10, .60), (1.02, .79), (.80, .89), (-.05, .89), (-.38, .80), (-.56, .62), (-.66, .26), (-.66, 0)]
+    return fillet(p, .10, 3)[:-1]
+
+def PIPE(): return own("spoutsatin", (.34, .37, .40), 1, 0, .32)
+
+def grip_skin(par, t0=None):
+    """Closed outside of the slim nozzle with one smooth bent spout. With t0 it disappears at that moment."""
+    m, w = COVER(), (HALF, 0, 0)
+    L = [prism(grip_out(), .68, m, par, (0, .07, 0), bevel=.025)]
+    # rubber grip on the handle
+    L.append(prism([(1.08, -.15), (1.36, .0), (1.70, .09), (1.70, .38), (1.38, .43), (1.08, .46)], .06, RUBBER(), par, (0, -.28, 0), bevel=.015))
+    for i in range(6): L.append(box((.035, .04, lerp(.40, .20, i / 5)), (1.16 + i * .094, -.31, lerp(.17, .235, i / 5)), CAST(), par, .012))
+    # round brass cover over the disc chamber
+    L.append(cyl(.29, .06, (.14, -.28, .44), BRASS(), par, w, 48)); L.append(cyl(.225, .05, (.14, -.31, .44), m, par, w, 48)); L.append(cyl(.06, .05, (.14, -.34, .44), BRASS(), par, w, 6))
+    for i in range(6): L.append(cyl(.022, .03, (.14 + .257 * math.cos(i * 1.047), -.32, .44 + .257 * math.sin(i * 1.047)), STEEL(), par, w, 6))
+    for x, z in ((-.50, -.17), (-.46, .56), (.90, -.18), (.88, .68), (.22, -.38)): L.append(cyl(.035, .04, (x, -.28, z), BRASS(), par, w, 12))
+    L.append(cyl(.265, .15, (-.67, 0, 0), BRASS(), par, (0, HALF, 0), 40))
+    L.append(tube(dens(p3(sp(0, 1.28), 0), .03), .205, PIPE(), par, 32))
+    if t0 is not None:
+        for o in L: show_from(o, 0, t0)
+    return L
+
+def grip_frame(par, hose=True):
+    """Everything outside the slim housing: tip, thick pale guard and lever, vermilion latch, hose nut and hose."""
+    w, PALE = (HALF, 0, 0), mat("paint", (.80, .80, .76), .4)
+    tip_ferrule(par)
+    tube(p3(fillet([(-.10, -.26), (-.10, -.80), (.06, -.94), (1.62, -.94), (1.80, -.78), (1.80, -.28), (1.54, .02)], .14), .14), .072, CREAMP(), par, 16)
+    LV = empty((1.78, .06, -.5725), par)
+    prism([(-1.36, -.07), (-.60, -.10), (-.15, -.08), (.09, -.08), (.11, .06), (-.10, .09), (-.65, .085), (-1.36, .07)], .18, PALE, LV, bevel=.02)
+    box((.66, .21, .055), (-.56, 0, -.105), RUBBER(), LV, .02)
+    cyl(.05, .36, (-1.30, -.06, 0), BRASS(), LV, w, 20); cyl(.065, .30, (0, .02, 0), BRASS(), LV, w, 20); cyl(.03, .33, (0, .02, 0), DARK(), LV, w, 6)
+    box((.17, .10, .20), (.28, .02, -.39), STEEL(), par, .02)
+    A = empty((.28, -.10, -.435), par); A.scale = (1, 1, .75); prism(LATCH, .10, SAFE(), A, bevel=.012)
+    cyl(.045, .15, (0, 0, 0), BRASS(), A, w, 20); cyl(.02, .17, (0, 0, 0), DARK(), A, w, 6)
+    cyl(.23, .16, (1.84, .13, .24), STEEL(), par, (0, HALF, 0), 32); cyl(.25, .09, (1.95, .13, .24), BRASS(), par, (0, HALF, 0), 6)
+    if hose:
+        tube([(1.96, .13, .24), (2.45, .13, .25), (2.95, .2, .0), (3.25, .3, -.9), (3.4, .4, -2.3)], .165, RUBBER(), par, 20)
+        for i in range(3): cyl(.185, .03, (2.05 + i * .07, .13, .242), DARK(), par, (0, HALF, 0), 24)
+
+def grip_inside(par):
+    """The slim nozzle in section: spout with sensing tube, throat, main valve, disc chamber. Parts under H are 25% flatter than in the big section shots."""
+    H = empty((0, 0, 0), par); H.scale = (1, 1, .75)
+    prism(grip_out(), .06, mat("paint", (.60, .53, .40), .5), par, (0, .36, 0))
+    low = [(-.6, -.32), (-.45, -.40), (.95, -.40), (1.33, -.12), (1.74, .05), (1.74, .17), (1.0, .17), (1.0, -.17), (.1, -.17), (-.14, -.06), (-.24, -.06), (-.4, -.16), (-.6, -.17)]
+    ur = [(1.0, .47), (1.74, .47), (1.74, .57), (1.40, .64), (1.0, .66)]
+    for poly in (UP, low, ur): prism(poly, .34, CAST(), H, (0, .16, 0), bevel=.012)
+    V1 = [(-.4, .16), (-.24, .06), (-.14, .06), (.1, .17), (.1, .235), (-.4, .235)]
+    prism(V1, .36, BRASS(), H, (0, .15, 0), bevel=.008); prism([(x, -z) for x, z in V1[::-1]], .36, BRASS(), H, (0, .15, 0), bevel=.008)
+    bolts([(-.52, .32), (.40, .38), (-.50, -.23), (.56, -.24), (.92, -.23), (1.62, .39), (1.60, .08), (.40, .20)], -.02, .030, par)
+    prism(FL1, .22, FUEL(), H, (0, .19, 0), bevel=0); prism([(.5, .17), (1.76, .17), (1.76, .47), (1.0, .47), (1.0, .62), (.5, .62)], .22, FUEL(), H, (0, .19, 0), bevel=0)
+    # spout, fuel column and the vermilion sensing tube, at full size
+    cutaway([(.27, -.10), (.27, .05)], BRASS(), par, (-.64, 0, 0), (0, HALF, 0), wall=.06, open_=180, n=24)
+    halfpipe(sp(0, 1.25), .20, SPOUT(), .035, par, 0, BRASS(), 28)
+    tube(dens(p3(sp(0, 1.45), .06), .03), .125, FUEL(), par, 16)
+    red = sp(.06, 1.28)[::-1] + fillet([(-.6, .06), (-.5, .10), (-.42, .20), (-.42, .675), (-.24, .675)], .07)[1:]
+    halfpipe(red, .056, SAFE(), .014, par, -.08, SAFE(), 14)
+    halfpipe(fillet([(-.42, .28), (-.19, .28), (-.19, .04)], .06), .040, BRASS(), .012, par, -.08, BRASS(), 12)
+    cutaway([(.075, -.04), (.075, .04)], BRASS(), H, (-.27, -.05, .90), (0, HALF, 0), wall=.022, open_=180, n=16)
+    # main valve with its fat spring
+    cutaway([(.26, .08), (.26, .18)], STEEL(), H, (.75, 0, 0), wall=.07, open_=180, n=30)
+    V = empty((.75, -.03, .38), H)
+    lathe([(.001, 0), (.21, 0), (.222, .015), (.222, .06), (.09, .075), (.07, .13), (.001, .13)], BRASS(), V, n=44); cyl(.205, .022, (0, 0, -.010), RUBBER(), V)
+    cyl(.028, 1.08, (0, 0, -.54), SPOUT(), V, n=16)
+    Q = spring(.145, .71, 6, mat("metal", (.72, .74, .76), .22), .032, H, (.75, -.03, .46)); Q.scale = (1, 1, .732)
+    cutaway([(.25, 0), (.25, .34), (.17, .42)], BRASS(), H, (.75, 0, .60), wall=.04, open_=180, n=30, rim=STEEL())
+    cyl(.17, .05, (.75, 0, 1.005), STEEL(), H); cyl(.10, .09, (.75, 0, 1.07), BRASS(), H, n=6)
+    # suction chamber with the round cream disc
+    cutaway([(.38, 0), (.38, .30), (.30, .42), (.12, .48)], STEEL(), H, (.1, 0, .60), wall=.035, open_=180, n=40)
+    box((.80, .36, .045), (.1, .18, .625), STEEL(), H, .01); cyl(.13, .05, (.1, .02, 1.085), BRASS(), H); cyl(.06, .05, (.1, .02, 1.125), BRASS(), H, n=6)
+    for z in (.10, .155): cutaway([(.415, z), (.415, z + .045)], BRASS(), H, (.1, 0, .60), wall=.055, open_=180, n=36)
+    cream = mat("vinyl", (.86, .74, .54), .5)
+    X = [.345 * (i / 6 - 1) for i in range(13)]
+    strap([[(.1 + x, -.02, .74 + .03 * (1 - (x / .345) ** 2)) for x in X]], .06, cream, H, .04)
+    W = empty((.1, -.05, .765), H)
+    lathe([(.001, .012), (.10, .012), (.105, .03), (.05, .045), (.001, .045)], SPOUT(), W, n=28); lathe([(.001, -.045), (.09, -.045), (.10, -.02), (.001, -.018)], SPOUT(), W, n=28)
+    cyl(.020, 1.27, (0, -.05, -.665), SPOUT(), W, n=14); ball(.032, (0, -.05, -1.285), BRASS(), W, n=14)
+    spring(.065, .27, 5, BRASS(), .013, H, (.1, -.05, .80))
+    # fuel racing through the throat and down the spout
+    up = dens([(2.0, .06, .24), (1.02, .06, .24), (.965, .04, .20)], .1)
+    dn = dens(p3(fillet([(.965, .20), (.90, .15), (.86, .045), (.72, -.03), (.4, 0), (-.6, 0)], .08), .05) + p3(sp(0, 1.55)[1:], .02), .05)
+    beads(up, lambda t: 1.65 * t, FBEAD(), 13, .026, .035, par, seed=4)
+    beads(dn, lambda t: .75 * t, FBEAD(), 30, .028, .042, par, slow=gap, seed=5)
+
+def car_open():
+    """The same car with its filler open: a wide brass ring on the fender and nothing standing behind the spout."""
+    P, S = CARP(), STEEL()
+    prism([(-2.9, .25), (.68, .25), (.78, .40), (.76, .66), (.68, .76), (.30, .80), (-.05, .82), (-.35, 1.28), (-.55, 1.36), (-1.45, 1.36), (-1.65, 1.28), (-2.0, .86), (-2.85, .75), (-2.98, .5)], 1.0, P, None, (0, .70, 0), bevel=.05)
+    G = mat("paint", (.10, .20, .27), .12)
+    for w in ([(-.95, .88), (-.17, .88), (-.43, 1.24), (-.95, 1.28)], [(-1.88, .88), (-1.03, .88), (-1.03, 1.28), (-1.52, 1.25)]):
+        prism(w, .03, G, None, (0, .195, 0)); tube(p3(w + [w[0]], .185), .014, S, None, 8)
+    for x in (.10, -2.25):
+        disc(.33, .03, mat("vinyl", (.02, .03, .035), .6), None, (x, .195, .30)); w = (HALF, 0, 0)
+        lathe([(.18, -.09), (.26, -.08), (.275, -.03), (.275, .03), (.26, .08), (.18, .09)], RUBBER(), None, (x, .17, .275), w); lathe([(.001, 0), (.17, 0), (.175, .02), (.13, .035), (.06, .05), (.001, .055)], S, None, (x, .085, .275), w)
+        bolts([(x + .10 * math.cos(i * 1.257), .275 + .10 * math.sin(i * 1.257)) for i in range(5)], .045, .014)
+    box((2.0, .02, .035), (-1.05, .19, .60), S, None, .008); box((.012, .02, .55), (-.12, .195, .58), DARK(), None, 0); box((.012, .02, .60), (-1.0, .195, .60), DARK(), None, 0)
+    box((.16, .04, .035), (-.32, .175, .74), S, None, .012); box((.10, 1.06, .11), (.80, .70, .36), S, None, .04)
+    for y in (.30, 1.10): ball(.06, (.755, y, .57), mat("emit", (1, .55, .12), emit=1.2), None, (.5, 1, 1.4), n=16)
+    # brass filler ring with a dark mouth
+    lathe([(.074, 0), (.128, 0), (.132, .022), (.118, .048), (.084, .052), (.074, .040)], BRASS(), None, (FX, FY, .766), n=40)
+    cyl(.076, .012, (FX, FY, .794), mat("vinyl", (.01, .01, .012), .6), n=32)
+    # the fuel cap lies on the deck, well away from the spout
+    lathe([(.001, 0), (.070, 0), (.075, .010), (.075, .036), (.064, .045), (.001, .045)], RUBBER(), None, (.24, .62, .803), n=28); box((.10, .022, .028), (.24, .62, .858), S, None, .008, (0, 0, .5))
+
+def forecourt():
+    """Daytime station for the driver shot: the cream shop stands behind the nozzle so its silhouette is clear."""
+    sky, low = (.20, .46, .78), (.55, .74, .88)
+    world(low, .8, sky); box((34, .1, 9), (0, 13, 8.2), mat("emit", sky, emit=.75), None, 0); box((34, .1, 6), (0, 12.8, 1.0), mat("emit", low, emit=.75), None, 0)
+    jo = mat("concrete", (.20, .18, .16), .9)
+    box((26, 24, .2), (0, 1, -.1), mat("concrete", (.42, .38, .33), .85, scale=3), None, 0)
+    for i in range(6): box((.025, 7, .006), (-3 + i * 1.2, -.8, .003), jo, None, 0)
+    box((9, .025, .006), (0, -.95, .003), jo, None, 0); box((26, .6, .14), (0, 3.3, .07), mat("concrete", (.62, .56, .46), .8), None, .03)
+    gr = mat("vinyl", (.16, .32, .12), .8)
+    for x, r in ((-6, 3.2), (-1.5, 2.6), (3.5, 3.4), (8, 3)): ball(r, (x, 11, -.4), gr, None, (1.5, .4, .75))
+    W, T, X = mat("paint", (.82, .66, .44), .6), CAST(), 2.3               # shop with awning, lit window and door
+    box((3.8, 1.6, 2.2), (X, 6, 1.1), W, None, .03); box((4.1, 1.9, .16), (X, 6, 2.26), T, None, .03); box((3.84, .06, .22), (X, 5.18, .13), mat("concrete", (.45, .34, .25), .8), None, .01)
+    box((1.5, .05, .95), (X - .75, 5.18, 1.15), mat("emit", (1, .72, .36), emit=1.2), None, 0)
+    for a in (-.75, 0, .75): box((.05, .08, 1.0), (X - .75 + a, 5.15, 1.15), CREAMP(), None, .01)
+    for a in (-.48, .48): box((1.6, .10, .06), (X - .75, 5.15, 1.15 + a), CREAMP(), None, .01)
+    box((.75, .06, 1.6), (X + .95, 5.17, .8), T, None, .02); box((.5, .04, .7), (X + .95, 5.13, 1.1), mat("emit", (1, .75, .42), emit=1.), None, 0); ball(.04, (X + .68, 5.11, .72), BRASS(), n=12)
+    for i in range(11): box((.34, .8, .05), (X - 1.73 + i * .346, 4.85, 1.88), CREAMP() if i % 2 else T, None, .01, (.4, 0, 0))
+    for x, y, h in ((-.6, 6.4, 1.5), (-2.4, 7, 1.9), (5.4, 6.5, 1.8)):
+        cyl(.10, h, (x, y, h / 2), mat("wood", (.24, .12, .05), .6)); [ball(.55 - .08 * j, (x + .3 * math.cos(j * 2.1), y, h + .28 * j), gr, n=20) for j in range(4)]
+    for x, z in ((-3, 5.2), (1.2, 4.3), (4, 5.6)): [ball(.55 - .1 * j, (x + .55 * j, 12, z + .1 * (j % 2)), mat("emit", (1, .95, .9), emit=.85), None, (1.5, .4, .6), n=18) for j in range(3)]
+    box((6.5, 3.2, .22), (.9, 1.9, 3.0), CREAMP(), None, .04); box((6.54, .06, .10), (.9, .29, 3.0), T, None, .01)
+    for x in (2.9, -2.6): cyl(.09, 2.9, (x, 2.2, 1.45), STEEL(), n=24); lathe([(.20, 0), (.18, .1), (.09, .16)], DARK(), None, (x, 2.2, 0))
+    car_open(); pump()
+    area((-3, -5, 4.6), (.5, 0, .7), 780, (1, .93, .82), 1.8); area((4, -4.2, 2.4), (.7, 0, .7), 330, (.62, .78, 1), 2); area((1.4, 3.2, 2.7), (.5, 0, .9), 170, (1, .78, .5), 1.2)
