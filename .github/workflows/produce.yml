@@ -3,9 +3,9 @@
 name: produce
 on:
   schedule:
-    - cron: '17 2 * * *'
-    - cron: '17 10 * * *'
-    - cron: '17 18 * * *'
+    - cron: '17 6 * * *'
+    - cron: '17 14 * * *'
+    - cron: '17 22 * * *'
   workflow_dispatch:
   push:
     branches: [main]
