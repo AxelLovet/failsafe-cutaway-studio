@@ -23,9 +23,6 @@ jobs:
           p=$(python3 -m studio.publish plan); echo "$p"
           for k in act pid run; do echo "$k=$(echo "$p" | python3 -c "import json,sys; print(json.load(sys.stdin)['$k'])")" >> "$GITHUB_OUTPUT"; done
           echo "day=$(date -u +%F)" >> "$GITHUB_OUTPUT"
-      - name: Notification test on request
-        if: github.event_name == 'push'
-        run: if grep -q notify .github/publish-now; then python3 -m studio.publish hello; fi
       - name: Fetch the film
         if: steps.plan.outputs.act == 'upload'
         env: {RUN: "${{ steps.plan.outputs.run }}", PID: "${{ steps.plan.outputs.pid }}"}
