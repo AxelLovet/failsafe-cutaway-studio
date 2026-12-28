@@ -143,7 +143,7 @@ def mix(pid, lang, tl, out):
     vo = filt(vo[:N], 75); vo /= np.abs(vo).max(); vo = np.tanh(vo * 1.6) / np.tanh(1.6) * .8
     env = np.sqrt(sosfilt(butter(1, 5, "low", fs=SR, output="sos"), vo ** 2).clip(0)); duck = 1 / (1 + 9 * env)     # sidechain under speech
     fx, mu = sfx(pid, tl)[:N], score(pid, tl)[:N]
-    tail = np.ones(N); k = min(N, int(1.3 * SR)); tail[-k:] = np.cos(np.linspace(0, np.pi / 2, k)) ** 2; fx, mu = fx * tail, mu * tail      # music and effects die away instead of being cut
+    tail = np.ones(N); k = min(N, int(.9 * SR)); tail[-k:] = .3 + .7 * np.cos(np.linspace(0, np.pi / 2, k)) ** 2; j = min(N, int(.04 * SR)); tail[-j:] *= np.linspace(1, 0, j); fx, mu = fx * tail, mu * tail      # settle without falling silent: the film loops
     m = vo + np.tanh(fx * .62) * (.35 + .65 * duck) * .72 + mu * .5 * duck; d = int(.012 * SR)
     side = np.roll(filt(fx, 400), d) * .10 * duck
     raw = out / f"mix_{lang}_raw.wav"; st = np.stack([m + side, m - side], 1); sf.write(raw, st / max(1, np.abs(st).max() / .95), SR, subtype="PCM_24")
