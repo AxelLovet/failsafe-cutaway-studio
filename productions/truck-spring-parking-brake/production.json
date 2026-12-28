@@ -2,7 +2,7 @@
  "id": "truck-spring-parking-brake",
  "series": "FAILSAFE",
  "title": {
-  "en": "Why Do Trucks Hiss When They Park?"
+  "en": "Air Holds This Truck Brake Off. So What If It Leaks?"
  },
  "languages": {
   "en": {
@@ -16,8 +16,8 @@
   "frame": 30,
   "text": {
    "en": [
-    "THAT HISS?",
-    "A SPRING"
+    "AIR HOLDS IT",
+    "BRAKE OFF"
    ]
   }
  },
@@ -27,20 +27,17 @@
    "pad": 0.35,
    "estimate": 5.31,
    "vo": {
-    "en": "Hear a truck hiss when it parks? That's a giant spring taking over."
+    "en": "A heavy truck, a steep hill, and the brake air is leaking away."
    },
-   "claims": [
-    "c5",
-    "c2"
-   ],
-   "picture": "Extreme close-up of ONE big truck wheel filling the whole frame width, still rolling on the first frame. At once a thick white jet of air bursts out beside it; in the open brake chamber next to the hub the fat VERMILION coil spring shoots out, the shoes clamp and the heavy tyre jolts to a dead stop, dust jumping off the tread. No wide view, no landscape, no driver."
+   "claims": [],
+   "picture": "Wide view in dark petrol dusk with amber light. A toy semi-truck sits tilted on a steep road, a big-headed vinyl driver in the cab. White puffs hiss from an air line under the trailer and a round dial needle sinks. A small house waits far down the slope. The truck creaks and shifts slightly. Nothing is red."
   },
   {
    "id": "pedal",
    "pad": 0.35,
-   "estimate": 4.94,
+   "estimate": 5.31,
    "vo": {
-    "en": "The brake pedal needs air. No air, and pressing it does nothing."
+    "en": "The brake pedal needs that air. No air, and pressing it does nothing."
    },
    "claims": [
     "c1"
@@ -50,9 +47,9 @@
   {
    "id": "reveal",
    "pad": 0.35,
-   "estimate": 3.83,
+   "estimate": 4.57,
    "vo": {
-    "en": "But that spring waits inside this chamber, squeezed tight."
+    "en": "But inside this chamber hides a coil spring, squeezed and waiting."
    },
    "claims": [
     "c2",
@@ -129,15 +126,14 @@
   {
    "id": "close",
    "pad": 1.6,
-   "estimate": 5.69,
+   "estimate": 5.31,
    "vo": {
-    "en": "So next time a truck hisses and stays put, picture that spring holding on."
+    "en": "So that leak on the hill? It may be what stops the truck."
    },
    "claims": [
-    "c2",
-    "c5"
+    "c9"
    ],
-   "picture": "Street-level close view of the same big truck wheel at rest, last wisps of white air drifting off; the open brake chamber shows the VERMILION spring stretched out, shoes tight on the drum. The wheel tries to roll, strains against the shoes and settles back, held. In the last second the camera eases into the exact extreme close-up framing of the opening."
+   "picture": "Outside on the hill, wide then closer. White puffs still hiss from the air line. The trailer wheel is cut open: the vermilion spring snaps out to full length, the shoes press to the drum, and the truck rocks once and holds still above the small house with its warm window. The camera eases back into the exact opening frame as the wheel's cut panel closes."
   }
  ],
  "claims": {
