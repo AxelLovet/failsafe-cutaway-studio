@@ -1,0 +1,257 @@
+{
+ "id": "kettle-steam-switch",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Your Kettle Switches Itself Off. What Told It?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "WHAT TOLD",
+    "IT TO STOP?"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "Your kettle switches itself off. What told it?"
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "Extreme macro of the chunky cream switch beside a dark petrol kettle handle, filling the frame. On the first frame it is already flipping up by itself and rebounds with a small wobble. A puff of steam drifts past in warm amber light."
+  },
+  {
+   "id": "steam",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "Steam did. It travels down a pipe to a red disc."
+   },
+   "claims": [
+    "c2"
+   ],
+   "picture": "The kettle splits open like a doll's house. Bubbling water sits below, and white steam beads stream from the space above it into a hidden pipe. The camera rides down the pipe to a domed vermilion disc."
+  },
+  {
+   "id": "snap",
+   "pad": 0.35,
+   "estimate": 3.09,
+   "vo": {
+    "en": "Heated, that domed disc snaps inside out."
+   },
+   "claims": [
+    "c3"
+   ],
+   "picture": "Side-on macro cutaway. Steam beads pat against the vermilion dome, which glows warmly at its rim. The dome suddenly inverts from bulging one way to bulging the other, jolting a little push tip forward."
+  },
+  {
+   "id": "lever",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "The disc trips a red lever, and snap, the power's cut."
+   },
+   "claims": [
+    "c4",
+    "c5",
+    "c6"
+   ],
+   "picture": "Wider cutaway of the toy-like mechanism. The disc's tip nudges a vermilion lever past its middle point, a steel spring whips it over, and two brass contacts spring apart. The amber glow in the wire to the element goes dark and the outer switch pops up."
+  },
+  {
+   "id": "dry",
+   "pad": 0.35,
+   "estimate": 6.8,
+   "vo": {
+    "en": "But switch it on empty: no steam comes. Unchecked, a plastic kettle can melt or catch fire."
+   },
+   "claims": [
+    "c7",
+    "c13"
+   ],
+   "picture": "A kitchen room in dark petrol shadow. A big-headed vinyl figure presses the switch on an open-sided, empty plastic kettle and turns away to get a mug. The steam pipe stays empty, the vermilion disc sits still, and the bare element plate glows a deeper and deeper amber while the plastic wall beside it begins to sag very slightly. No flames."
+  },
+  {
+   "id": "guard",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "So a second guard touches the heater, feels that heat, and cuts the power."
+   },
+   "claims": [
+    "c8",
+    "c9"
+   ],
+   "picture": "Camera dives under the empty kettle. A second vermilion disc sits pressed against the underside of the hot element. It warms, snaps, pushes a small vermilion pin, the contacts open and the element's amber glow fades."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "In nineteen eighty-two, English inventor John Taylor won a patent pairing both guards."
+   },
+   "claims": [
+    "c10",
+    "c11",
+    "c12",
+    "c14"
+   ],
+   "picture": "A small dark petrol workshop under a warm amber lamp. A big-headed vinyl inventor figure at a wooden bench slides a chunky steam unit onto a second unit beneath a cutaway kettle base, so the two vermilion discs sit in one assembly. The figure leans back as the parts seat together."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 3.46,
+   "vo": {
+    "en": "All you ever hear is one small click."
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "Outside the kettle, in a new view of the warm kitchen: the big-headed vinyl figure, back turned, hears the click, perks up and reaches for a mug. The camera then rushes past the figure's shoulder into the chunky cream switch, ending in the exact framing of the opening as the switch begins to flip."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "In modern electric kettles, the kettle switches itself off once the water boils.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kettle"
+   ],
+   "quote": "once the water has reached its boiling point, the kettle automatically deactivates",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "When the kettle boils, steam comes out of a tube and strikes the actuator, a domed bimetal disc.",
+   "sources": [
+    "https://patents.google.com/patent/US4358666"
+   ],
+   "quote": "When the kettle boils, steam issues from the steam tube 5 and impinges on the actuator 22.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "The actuator reverses its curvature with a snap.",
+   "sources": [
+    "https://patents.google.com/patent/US4358666"
+   ],
+   "quote": "The actuator then reverses its curvature with a snap action, so that its tongue",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "When the water boils, the actuator trips a lever.",
+   "sources": [
+    "https://patents.google.com/patent/US4358666"
+   ],
+   "quote": "The effect is that when the water boils, the lever 16 is tripped by the actuator 22",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "Over-centre springs act on the lever.",
+   "sources": [
+    "https://patents.google.com/patent/US4358666"
+   ],
+   "quote": "Two over-centre C-springs 19 extend between notches formed in the lever member and body member respectively",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "Separating the contacts cuts current to the heating element.",
+   "sources": [
+    "https://patents.google.com/patent/US4358666"
+   ],
+   "quote": "When the contacts are separated, the supply of electrical current to the heating element is cut off.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "A separate protector covers the case of an element overheating when the kettle is switched on dry.",
+   "sources": [
+    "https://patents.google.com/patent/US4358666"
+   ],
+   "quote": "should the element overheat through being switched-on when the container is dry.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "That protector has a heat-sensitive switch that interrupts the power to the heater.",
+   "sources": [
+    "https://patents.google.com/patent/US4358666"
+   ],
+   "quote": "thermally sensitive switch means effective, in use, to interrupt the electrical supply to the heater",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "The protector's actuator is in thermal contact with the head of the heater.",
+   "sources": [
+    "https://patents.google.com/patent/US4358666"
+   ],
+   "quote": "the main body of the actuator being in thermal contact with the head",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c13": {
+   "text": "A plastic kettle's body is liable to melt or catch fire if its safety cut-out fails.",
+   "sources": [
+    "https://patents.google.com/patent/CA1255730A/en"
+   ],
+   "quote": "as a safety feature for a plastic kettle, the body of which is liable to melting or going on fire in the event that the safety thermostat should fail",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "John C. Taylor is an English inventor whose designs many kettle controls are based on.",
+   "sources": [
+    "https://www.explainthatstuff.com/how-electric-kettles-work.html"
+   ],
+   "quote": "Many are based on designs developed by English inventor John C. Taylor,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "US patent 4,358,666 was published on 9 November 1982.",
+   "sources": [
+    "https://patents.google.com/patent/US4358666"
+   ],
+   "quote": "1982-11-09 Publication of US4358666A publication Critical",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "John C. Taylor is the assignor recorded for this patent.",
+   "sources": [
+    "https://patents.google.com/patent/US4358666"
+   ],
+   "quote": "ASSIGNMENT OF ASSIGNORS INTEREST.;ASSIGNOR:TAYLOR, JOHN C.;REEL/FRAME:004189/0967",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c14": {
+   "text": "The patent covers a water-boiling container with both switch-on-dry and steam-sensitive control units.",
+   "sources": [
+    "https://patents.google.com/patent/US4358666"
+   ],
+   "quote": "Water-boiling container with switch-on-dry and steam sensitive thermally responsive control units",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

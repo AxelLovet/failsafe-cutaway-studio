@@ -1,0 +1,21 @@
+{
+ "subject": "Kettle steam switch",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-28 19:39",
+ "resumes": 0,
+ "topic": {
+  "subject": "Kettle steam switch",
+  "mechanism": "Boiling water sends steam down a passage onto a domed bimetal disc. The disc snaps inside out and pushes an over-centre lever, which pulls the contacts apart with a click. Build it as a pipe, a disc, a lever, a spring and two contacts, with the disc and lever in vermilion.",
+  "danger": "A kettle that never switches off can boil away its water and overheat the element. Automatic cut-offs, including a separate boil-dry protector, guard against this.",
+  "true_story": "John C. Taylor's patent US 4,358,666, granted in 1982, describes a steam-sensitive snap-action kettle switch.",
+  "why_it_works_on_screen": "Close-up: the little switch by the handle flips up on its own. Hook: what told it the water boiled? The twist is that it senses steam through a hidden passage instead of dipping a thermometer in the water. Everyone knows the click.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Kettle",
+   "https://patents.google.com/patent/US4358666",
+   "https://en.wikipedia.org/wiki/John_C._Taylor_(inventor)"
+  ]
+ },
+ "step": "final",
+ "updated": "2026-12-28 20:34"
+}
