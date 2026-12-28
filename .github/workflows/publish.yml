@@ -4,7 +4,7 @@ on:
   schedule: [{cron: '7,37 * * * *'}]
   workflow_dispatch:
   push: {branches: [main], paths: [.github/publish-now]}
-permissions: {contents: write, issues: write, actions: read}
+permissions: {contents: write, issues: write, actions: write}
 concurrency: {group: publish, cancel-in-progress: false}
 jobs:
   publish:
@@ -50,3 +50,6 @@ jobs:
       - if: steps.figures.outputs.new == 'yes'
         uses: actions/cache/save@v4
         with: {path: /tmp/stats, key: "stats-${{ steps.plan.outputs.day }}"}
+      - name: Keep the heartbeat alive
+        if: always()
+        run: bash .github/revive.sh || true

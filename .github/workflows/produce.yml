@@ -135,3 +135,7 @@ jobs:
       - name: Free the space of the rendered frames
         env: {GH_TOKEN: "${{ github.token }}"}
         run: for i in 0 1 2 3 4 5 6 7 8 9; do gh cache delete "frames-${{ github.run_id }}-$i-${{ github.run_attempt }}" -R "$GITHUB_REPOSITORY" || true; done
+      - name: Keep the heartbeat alive
+        if: always()
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: bash .github/revive.sh || true
