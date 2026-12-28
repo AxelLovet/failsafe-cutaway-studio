@@ -1,6 +1,6 @@
 {
  "subject": "Truck Spring Parking Brake",
- "state": "uploaded",
+ "state": "published",
  "origin": "auto",
  "created": "2026-12-27 21:27",
  "resumes": 0,
@@ -22,5 +22,6 @@
  "film": "52215992774",
  "youtube_id": "gUKHt18FLck",
  "uploaded_at": "2026-12-28T06:52:10Z",
- "fingerprint": "f71811ec56f214f5"
+ "fingerprint": "f71811ec56f214f5",
+ "published_at": "2026-12-28T11:30:02Z"
 }
