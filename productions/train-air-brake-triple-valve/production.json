@@ -1,0 +1,301 @@
+{
+ "id": "train-air-brake-triple-valve",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Your Train Car Breaks Loose. Why Losing Air Can Stop It"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "AIR LOST?",
+    "BRAKES ON"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Your train car breaks loose on a hill, and starts rolling backwards."
+   },
+   "claims": [],
+   "picture": "Wide view at dusk: a toy-like train on a steep petrol-dark hillside under amber lamps. The coupling parts, and the last car, with a big-headed figure at the window, stops climbing and begins to creep downhill."
+  },
+  {
+   "id": "alone",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Behind you, down the hill, another train could be coming."
+   },
+   "claims": [
+    "c11"
+   ],
+   "picture": "From the rear window, over the vinyl figure's big head, the camera looks far down the dark slope. A small amber headlamp glows at the bottom of the line as sleepers slide away beneath the car toward it."
+  },
+  {
+   "id": "torn",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "But the break tears the air hose, and the pipe's air rushes out."
+   },
+   "claims": [
+    "c5"
+   ],
+   "picture": "Macro at the car's end: below the parted coupling, the dark rubber hose stretches and pops apart, and pale air puffs stream from the open end."
+  },
+  {
+   "id": "piston",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "Under your floor, a red piston sits between an air tank and that pipe."
+   },
+   "claims": [
+    "c1",
+    "c2",
+    "c3",
+    "c4"
+   ],
+   "picture": "The camera drops below the floor and the car opens like a doll's house. A valve body splits in half to show a vermilion piston in a chamber, a round air tank piped to one side and a long brake pipe to the other, with small amber air beads pushing on both faces."
+  },
+  {
+   "id": "shift",
+   "pad": 0.35,
+   "estimate": 6.06,
+   "vo": {
+    "en": "The pipe's air was pushing back. With it gone, the tank shoves the piston down."
+   },
+   "claims": [
+    "c3",
+    "c4",
+    "c6",
+    "c16",
+    "c17"
+   ],
+   "picture": "Extreme macro cutaway: the amber beads under the vermilion piston thin out, the crowded beads above press it downward, and it drags a small slide block along with it, uncovering a passage."
+  },
+  {
+   "id": "clamp",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "Stored air floods the brake cylinder, and shoes bite your wheels."
+   },
+   "claims": [
+    "c7",
+    "c8"
+   ],
+   "picture": "Side cutaway under the car: amber beads pour from the tank through the open passage into a cylinder, its rod slides out, levers swing, and dark brake shoes clamp the spinning wheels, which slow down."
+  },
+  {
+   "id": "armagh",
+   "pad": 0.35,
+   "estimate": 7.54,
+   "vo": {
+    "en": "Near Armagh in eighteen eighty-nine, one train's brakes weren't automatic. Cars rolled back into another train. Eighty people died."
+   },
+   "claims": [
+    "c9",
+    "c10",
+    "c11",
+    "c12"
+   ],
+   "picture": "A still, muted model landscape of an old Irish hillside. Dark vintage carriages drift slowly backwards down the line and pass out of frame behind a hill. The camera holds on a single amber lamp. No collision is shown."
+  },
+  {
+   "id": "law",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "Within two months, a law let officials demand automatic brakes on passenger trains."
+   },
+   "claims": [
+    "c13",
+    "c14"
+   ],
+   "picture": "A warm room with a big-headed official figure at a wooden desk. Two calendar pages flip, a stamp comes down on a document, and a small model passenger car on the desk shows its brake shoes closing."
+  },
+  {
+   "id": "close",
+   "pad": 1.6,
+   "estimate": 5.31,
+   "vo": {
+    "en": "It stops. Don't trust air to hold it there. Wind the hand brake."
+   },
+   "claims": [
+    "c7",
+    "c15",
+    "c16"
+   ],
+   "picture": "Back on the hill: the loose car grinds to a stop, shoes tight on the wheels, the torn hose hanging. The floor turns see-through to show the vermilion piston resting low. Then a big-headed crew figure climbs aboard and winds a dark hand brake wheel tight, as amber light warms the window."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "In the Westinghouse system, each car was equipped with a compressed-air reservoir and a triple valve.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Railway_air_brake"
+   ],
+   "quote": "each piece of railroad rolling stock was equipped with a dual-compartment, compressed-air reservoir and a triple valve",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "The triple valve has a chamber in which a piston works.",
+   "sources": [
+    "https://www.railwaywondersoftheworld.com/westinghouse-brake.html"
+   ],
+   "quote": "It consists of a chamber in which a piston works.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "One side of the piston connects to the auxiliary reservoir.",
+   "sources": [
+    "https://www.railwaywondersoftheworld.com/westinghouse-brake.html"
+   ],
+   "quote": "The slide-valve side of the piston is in direct communication with the auxiliary reservoir",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "The other side of the piston connects to the train pipe.",
+   "sources": [
+    "https://www.railwaywondersoftheworld.com/westinghouse-brake.html"
+   ],
+   "quote": "the other side with the train pipe",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "If a train breaks in two and the hose couplings tear apart, air escapes suddenly from the train pipe.",
+   "sources": [
+    "https://www.railwaywondersoftheworld.com/westinghouse-brake.html"
+   ],
+   "quote": "should a train break in two, and the train pipe hose couplings be torn apart, the sudden release of air from the train pipe",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "When pipe pressure is reduced, the piston is forced down, bringing the slide valve with it.",
+   "sources": [
+    "https://www.railwaywondersoftheworld.com/westinghouse-brake.html"
+   ],
+   "quote": "the piston is forced down, closing the feed groove and bringing the slide-valve with it.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "Air flows from the auxiliary reservoir into the brake cylinder, applying the brakes.",
+   "sources": [
+    "https://www.railwaywondersoftheworld.com/westinghouse-brake.html"
+   ],
+   "quote": "allowing air to flow from the auxiliary reservoir into the brake cylinder, and applying the brakes.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "The brake gear presses the shoes against the wheels.",
+   "sources": [
+    "https://www.railwaywondersoftheworld.com/westinghouse-brake.html"
+   ],
+   "quote": "which press the brake shoes against the wheels",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "The Armagh rail disaster happened on 12 June 1889 near Armagh.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Armagh_rail_disaster"
+   ],
+   "quote": "The Armagh rail disaster happened on 12 June 1889 near Armagh",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "Eighty people were killed.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Armagh_rail_disaster"
+   ],
+   "quote": "Eighty people were killed and 260 were injured",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "The rear portion of a train ran back down the gradient and collided with a following train.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Armagh_rail_disaster"
+   ],
+   "quote": "The rear portion was inadequately braked and ran back down the gradient, colliding with a following train.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "The excursion train's brakes were of the non-automatic vacuum type.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Armagh_rail_disaster"
+   ],
+   "quote": "they were of the non-automatic vacuum type",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c13": {
+   "text": "The 1889 Act authorised the Board of Trade to require continuous automatic brakes on passenger railways.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Armagh_rail_disaster"
+   ],
+   "quote": "which authorised the Board of Trade to require the use of continuous automatic brakes on passenger railways",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c14": {
+   "text": "Parliament enacted the Act within two months of the disaster.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Armagh_rail_disaster"
+   ],
+   "quote": "within two months of the Armagh disaster Parliament had enacted the Regulation of Railways Act 1889",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c15": {
+   "text": "Under US rail rules, a train's air brake is not to be relied on to hold unattended equipment on a slope.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/CFR-2006-title49-vol4/html/CFR-2006-title49-vol4-sec232-103.htm"
+   ],
+   "quote": "shall not be depended upon to hold equipment standing unattended on a grade",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c16": {
+   "text": "Pipe air enters the triple valve under the piston and forces it up.",
+   "sources": [
+    "https://www.railwaywondersoftheworld.com/westinghouse-brake.html"
+   ],
+   "quote": "This enters the triple-valve under the piston and forces it up",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c17": {
+   "text": "With reservoir pressure now greater than pipe pressure, the piston is forced down.",
+   "sources": [
+    "https://www.railwaywondersoftheworld.com/westinghouse-brake.html"
+   ],
+   "quote": "The pressure in the auxiliary reservoir now being greater than that in the train pipe, the piston is forced down",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

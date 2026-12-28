@@ -1,0 +1,20 @@
+{
+ "subject": "Train Air Brake Triple Valve",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-28 09:56",
+ "resumes": 0,
+ "topic": {
+  "subject": "Train Air Brake Triple Valve",
+  "mechanism": "A sliding piston valve under each car compares brake pipe air with that car's own air tank. When pipe pressure drops, it lets tank air into the brake cylinder, which pushes the shoes onto the wheels. When pressure is restored, it vents the cylinder and refills the tank. VERMILION: the triple valve piston.",
+  "danger": "A coupling breaks and part of a train starts rolling backwards downhill.",
+  "true_story": "In 1889 near Armagh, the rear of a stalled excursion train rolled back and hit a following train, killing 80 people. Its brakes were not automatic. Within about two months, a law was passed providing for automatic continuous brakes on passenger railways. George Westinghouse patented his air brake system in 1869; the Armagh train did not use it.",
+  "why_it_works_on_screen": "Counter-intuitive: losing air puts the brakes ON. A torn hose, a jumping piston and clamping shoes make one clear chain. Show only the cars stopping, never the collision.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Railway_air_brake",
+   "https://en.wikipedia.org/wiki/Armagh_rail_disaster"
+  ]
+ },
+ "step": "final",
+ "updated": "2026-12-28 10:58"
+}
