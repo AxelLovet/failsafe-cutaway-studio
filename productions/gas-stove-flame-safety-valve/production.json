@@ -1,0 +1,303 @@
+{
+ "id": "gas-stove-flame-safety-valve",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Why must you keep holding your stove knob?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "HOLD THAT",
+    "KNOB. WHY?"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "Why must you keep holding that stove knob?"
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "Extreme close-up of one gas burner filling the frame, already lit on the first frame. Blue and amber flame tongues flicker against a small bare metal pin beside them, and the pin's tip glows warm. A big vinyl thumb presses a petrol-grey knob at the frame's edge and trembles slightly. Nothing is red."
+  },
+  {
+   "id": "flame",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "On many stoves, that flame powers a valve. Flame dies, gas stops."
+   },
+   "claims": [
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c11"
+   ],
+   "picture": "The stove splits open like a doll's house. A thin amber pulse runs from the pin in the flame, along a wire, down to a coil beside a big vermilion disc valve with its spring, inside a see-through gas pipe. No plug or battery anywhere. The vermilion valve lifts as the pulse arrives. Then the flame flicks out, the pulse stops, the valve slams down and the gas puffs halt at the disc."
+  },
+  {
+   "id": "push",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "Until the flame heats this probe, your thumb holds the valve."
+   },
+   "claims": [
+    "c1",
+    "c6",
+    "c7"
+   ],
+   "picture": "Side cutaway: the burner has just been lit. The knob's rod, under the big vinyl thumb, pushes down on the vermilion disc, squashing its spring and holding the pipe open. Soft gas puffs flow past to the burner. Above, the flame licks the probe rod, which slowly turns from dull grey to warm amber."
+  },
+  {
+   "id": "magnet",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Then a tiny current lets a magnet take over."
+   },
+   "claims": [
+    "c4",
+    "c8"
+   ],
+   "picture": "Macro of the coil: small amber beads of current travel into it, and its iron core grips a metal plate on the stem of the vermilion valve. The vinyl thumb lifts off the knob above, and the valve stays open."
+  },
+  {
+   "id": "boil",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "A pot boils over, killing the flame, not the gas."
+   },
+   "claims": [
+    "c9",
+    "c10"
+   ],
+   "picture": "Wider kitchen at night in dark petrol with one amber lamp. A big-headed vinyl figure has turned away at the table. On the stove a pot foams over, water spills onto the burner and the flame vanishes. Pale translucent puffs of gas keep rising."
+  },
+  {
+   "id": "shut",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "The probe cools, the magnet lets go, a spring shuts the gas."
+   },
+   "claims": [
+    "c11",
+    "c12"
+   ],
+   "picture": "Macro cutaway: the probe's amber glow drains away to grey, the current beads stop, the coil releases the metal plate, and the spring drives the vermilion disc onto its seat. The gas puffs stop at the disc."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "Ronald Burford, eighty-eight, died after gas built up at his cooker."
+   },
+   "claims": [
+    "c13",
+    "c15",
+    "c17"
+   ],
+   "picture": "Quiet view of a small toy-like house at dawn, petrol blue, one kitchen window glowing amber. Through it, an older big-headed vinyl figure stands by a cooker while a pale haze thickens from the cooker and fills the window. The amber light then fades out, leaving the window dark and the house still. No fire, no blast, no body."
+  },
+  {
+   "id": "coroner",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "It had no flame-powered valve. A coroner said one could've saved him."
+   },
+   "claims": [
+    "c16",
+    "c18"
+   ],
+   "picture": "Cutaway of an old-style burner and pipe with an empty space where the valve would sit, outlined faintly in pale light. It slides beside a newer stove cutaway with the vermilion spring valve in place, which closes gently. The background stays still and dim."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Not every burner has one. See which makes you wait."
+   },
+   "claims": [
+    "c2",
+    "c6",
+    "c7"
+   ],
+   "picture": "A wide top view of a toy-like hob with several burners, its front panel cut open: under some knobs sits a vermilion spring valve, under one there is only an empty pipe. The camera glides to one knob held by the big vinyl thumb, the thumb waiting while the probe turns amber, and ends on the framing of the first shot."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "On lighting, you hold the valve open yourself with the knob until the sensor is hot.",
+   "sources": [
+    "https://plumbrevise.co.uk/guides/flame-supervision-device-explained"
+   ],
+   "quote": "Until then, you are holding the valve open yourself, with the knob.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "Not every cooker burner has a flame supervision device.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flame_supervision_device"
+   ],
+   "quote": "Cooker hotplates may not have a FSD on each burner.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "The flame's heat makes a tiny voltage.",
+   "sources": [
+    "https://plumbrevise.co.uk/guides/flame-supervision-device-explained"
+   ],
+   "quote": "The flame’s heat makes a tiny voltage, a few tens of millivolts.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "That voltage energises an electromagnet that holds the gas valve open.",
+   "sources": [
+    "https://plumbmatemastery.co.uk/blog/gas-flame-supervision-devices.html"
+   ],
+   "quote": "That tiny voltage energises an electromagnet holding the gas valve open.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "The thermo-electric monitor does not depend on the electricity supply.",
+   "sources": [
+    "https://www.manualslib.com/manual/1575584/Miele-Km-3014.html?page=26"
+   ],
+   "quote": "The thermo-electric flame failure monitor operates independently from the electricity supply.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "The thermocouple must get hot before it can hold the gas valve open.",
+   "sources": [
+    "https://plumbrevise.co.uk/guides/flame-supervision-device-explained"
+   ],
+   "quote": "The thermocouple has to get hot enough to hold the gas valve open.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "A thermocouple takes time to heat, so you hold the control in when lighting.",
+   "sources": [
+    "https://plumbmatemastery.co.uk/blog/gas-flame-supervision-devices.html"
+   ],
+   "quote": "A thermocouple takes a little time to heat up (so you hold the control in on lighting)",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "A thermocouple makes enough electricity to hold a magnet.",
+   "sources": [
+    "https://plumbrevise.co.uk/guides/flame-supervision-device-explained"
+   ],
+   "quote": "A thermocouple makes enough electricity to hold a magnet.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "A flame can go out because food boils over or because of a draught.",
+   "sources": [
+    "https://www.manualslib.com/manual/1575584/Miele-Km-3014.html?page=26"
+   ],
+   "quote": "If the flame goes out, for example because food has boiled over or if there has been a sudden draught,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "When a gas flame goes out, unburned gas may be released, a hazard.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thermocouple"
+   ],
+   "quote": "If the pilot flame goes out, unburned gas may be released, which is an explosion risk and a health hazard.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "With no flame the sensor cools and the valve shuts.",
+   "sources": [
+    "https://plumbrevise.co.uk/guides/flame-supervision-device-explained"
+   ],
+   "quote": "With no flame it cools, and the valve shuts.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "When the current stops, the magnet releases and a spring shuts the gas valve.",
+   "sources": [
+    "https://heatingandplumbingworld.co.uk/blog/flame-failure-devices-in-gas-fires-how-they-work"
+   ],
+   "quote": "The current stops, the magnet releases, and a spring snaps the gas valve shut.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c13": {
+   "text": "Ronald Burford, 88, lived in Bingham.",
+   "sources": [
+    "https://newarkadvertiser.co.uk/news/mans-death-could-have-been-prevented-coroner-9082127"
+   ],
+   "quote": "heard Ronald Burford, 88, of East Grove, Bingham,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c15": {
+   "text": "Lit hobs caused a build-up of gas.",
+   "sources": [
+    "https://newarkadvertiser.co.uk/news/mans-death-could-have-been-prevented-coroner-9082127"
+   ],
+   "quote": "which caused a build up of gas.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c16": {
+   "text": "His cooker did not have a flame failure device.",
+   "sources": [
+    "https://newarkadvertiser.co.uk/news/mans-death-could-have-been-prevented-coroner-9082127"
+   ],
+   "quote": "appliance did not have this feature.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c17": {
+   "text": "The man died at his home, and the inquest ruled the death could have been prevented.",
+   "sources": [
+    "https://newarkadvertiser.co.uk/news/mans-death-could-have-been-prevented-coroner-9082127"
+   ],
+   "quote": "the death of an elderly man at his home could have been prevented",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c18": {
+   "text": "The coroner said a more modern cooker with a thermocouple could have prevented the death.",
+   "sources": [
+    "https://newarkadvertiser.co.uk/news/mans-death-could-have-been-prevented-coroner-9082127"
+   ],
+   "quote": "death could have been prevented, in my view, if he had a more modern cooker fitted with a thermocouple.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "subject": "gas stove flame safety valve",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-28 21:12",
+ "resumes": 0,
+ "topic": {
+  "subject": "gas stove flame safety valve",
+  "mechanism": "A metal probe sits in the flame. Its heat makes a tiny current that lets an electromagnet hold a spring-loaded gas valve open. Pushing the knob presses the valve open by hand until the probe is hot. If the flame dies, the probe cools, the magnet lets go and the spring shuts the gas. Build it from a probe rod, a coil, a disc valve, a spring, a pipe and a knob. Not every stove has one, so say 'many stoves'.",
+  "danger": "A pot boils over or a draught blows the flame out, and unburnt gas keeps filling the kitchen.",
+  "true_story": "",
+  "why_it_works_on_screen": "Close-up: the small metal pin beside the burner flame. Hook: why must you keep holding the knob? Counter-intuitive fact: the flame itself powers the magnet that holds its own gas open, with no battery or plug. The vermilion part is the spring valve. The earthquake gas valve is already published, but the object and mechanism here are different.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Thermocouple",
+   "https://en.wikipedia.org/wiki/Flame_supervision_device",
+   "https://www.miele.co.uk/support/customer-assistance/hob-1232/all/flame_is_extinguished-92667160203"
+  ]
+ }
+}
