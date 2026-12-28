@@ -16,14 +16,15 @@
    "https://idighardware.com/2009/05/how-it-all-began/"
   ]
  },
- "step": "scenes",
- "updated": "2026-12-28 05:26",
+ "step": "final",
+ "updated": "2026-12-28 13:15",
  "reason": "",
  "redo": {
   "shots": [
    "hook",
    "close"
   ],
-  "why": "Viewers swiped away: the film opened on a wide view. The opening is now an extreme close-up of one familiar object in action from the very first frame, and the last second of the close returns to that same close-up so that the loop is seamless."
+  "why": "Viewers swiped away: the film opened on a wide view. The opening is now an extreme close-up of one familiar object in action from the very first frame, and the last second of the close returns to that same close-up so that the loop is seamless.",
+  "done": true
  }
 }

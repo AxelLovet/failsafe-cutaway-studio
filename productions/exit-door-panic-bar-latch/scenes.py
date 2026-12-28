@@ -166,76 +166,22 @@ def toyhand(par, lx, coat):
 
 # ---------------------------------------------------------------- 1 hook: hallway, bump, open
 def shot_hook(D, E):
-    b, o = E["bump"], E["open"]; c = b - .04
-    world((.10, .12, .13), .7, (.22, .20, .17))
-    W, T = mat("concrete", (.50, .45, .34), .85, scale=2), STEEL()
-    box((4, .24, 3.6), (-2.62, .08, 1.8), W, None, 0); box((4, .24, 3.6), (2.52, .08, 1.8), W, None, 0); box((1.14, .24, 1.47), (-.05, .08, 2.865), W, None, 0)
-    for x in (-.645, .545): box((.075, .32, 2.16), (x, .06, 1.08), T, None, .01)
-    box((1.27, .32, .075), (-.05, .06, 2.15), T, None, .01)
-    for sg, x in ((-1, -2.68), (1, 2.58)):
-        box((3.95, .03, .92), (x, -.05, .46), PETL(), None, .006); box((3.95, .06, .05), (x, -.06, .94), WOODL(), None, .01); box((3.95, .05, .12), (x, -.06, .06), WOODD(), None, .01)
-        for i in range(5): box((.012, .012, .78), (x - sg * 1.9 + sg * i * .42, -.068, .50), PET(), None, 0)
-    box((9, 5.6, .1), (0, -2.75, -.052), mat("paint", (.62, .56, .43), .35), None, 0); tiles(10, 10, .42, -2.1, -4.15, mat("paint", (.05, .17, .19), .35))
-    box((9, 5.6, .1), (0, -2.75, 3.3), CREM(), None, 0)
-    box((.50, .09, .20), (-.05, -.09, 2.36), mat("emit", (.04, .55, .28), emit=1.6), None, .01)
-    prism([(-.14, -.02), (.02, -.02), (.02, -.06), (.13, 0), (.02, .06), (.02, .02), (-.14, .02)], .01, mat("emit", (.8, 1, .9), emit=2.), None, (-.05, -.142, 2.36), bevel=0)
-    picture_frame((-1.02, -.07, 1.52), .42, .54, (.75, .48, .20))
-    for x in (.82, .92): tube([(x, -.10, .95), (x, -.10, 3.3)], .025, BRASS(), None, 12)
-    box((.16, .08, .24), (.87, -.10, 1.35), STEEL(), None, .02); hexbolt((.87, -.15, 1.35), .035)
-    # evening street waiting behind the door
-    box((9, 7, .1), (0, 3.7, -.055), mat("concrete", (.45, .32, .20), .9, scale=4), None, 0)
-    box((16, .1, 10), (0, 7.2, 3.5), mat("emit", (1, .56, .22), emit=1.5), None, 0)
-    for x, w, h in ((-2.0, 1.3, 2.7), (-.75, 1.0, 1.9), (.45, 1.1, 2.4), (1.7, 1.2, 3.1), (3.1, 1.3, 2.2)):
-        box((w, .5, h), (x, 6.3, h / 2), mat("paint", (.30, .15, .08), .8), None, .02)
-        for j in range(3): box((.16, .02, .22), (x - .28 + .28 * j, 6.03, h - .5), LAMP(), None, 0)
-    street_lamp((.30, 3.6, 0), 1.75, 50)
-    # the door: rattled from outside, stays shut; the bar goes fully down first, only then the leaf moves
-    H = (-.60, 0, 0); hd = empty(H); leaf(hd)
-    tug = lambda t: smooth(.04, .14, t) * (1 - smooth(.80, 1.05, t))
-    swing = lambda t: .12 * smooth(b + .32, b + .85, t) + 1.02 * smooth(o - .15, o + .62, t)
-    bake(hd, rot=lambda t: (0, 0, swing(t) + .020 * abs(math.sin(t * 2 * PI * 5)) * tug(t)))
-    p = lambda t: 1.5 * smooth(c, c + .24, t); panic(hd, p); rimlatch(hd, lambda t: clamp(p(t)))
-    # hands full with a parcel, so the hip does the work. Seen from the hinge side the bar stays clear of the body
-    f = person((.24, -.62, 0), yaw=-.95, **HERO)
-    wind = lambda t: smooth(b - .75, b - .35, t); k = lambda t: smooth(c - .26, c, t)
-    torso = lambda t: lerp(-.07 * wind(t), .12, k(t))                             # final tilt of the upper body
-    def lean(t):
-        """Tilt of the whole figure over its feet that puts the flank exactly on the front of the bar."""
-        a = torso(t); need = .50 + bar_at(BARZ, p(t))[0] - .036
-        hit = -math.asin(clamp((need - .24 * math.cos(a) + .19 * math.sin(a)) / .5, -1, 1))
-        return lerp(.12 * wind(t), hit, k(t))
-    step = lambda t: smooth(o - .10, o + .08, t) * (1 - smooth(o + .50, o + .72, t))
-    def fl(t):
-        a = swing(t); x = .84 - .02 * k(t) - .22 * smooth(0, .40, a); y = -lerp(.62, .50, k(t))
-        z = .13 * abs(math.sin(lean(t))) + .045 * math.sin(PI * k(t)) + .02 * abs(math.sin(11 * t)) * step(t)
-        return rel(H, a, x, y, z)
-    bake(f.root, loc=fl, rot=lambda t: (0, lean(t), lerp(-.95, -1.42, smooth(b - .75, b - .30, t)) + swing(t)))
-    gait(f, lambda t: .5 * step(t), 11)
-    bake(f.body, rot=lambda t: (.015 * math.sin(2.4 * t), torso(t) - lean(t), 0))
-    bake(f.head, rot=lambda t: (.03 * math.sin(2 * t) + .10 * smooth(c, c + .2, t) * (1 - smooth(b + .5, b + .9, t)), -.9 * torso(t) + .05 * math.sin(1.7 * t),
-                                -.05 - .30 * tug(t) + .47 * smooth(b - .70, b - .30, t) - .27 * smooth(o, o + .6, t)))
-    for s, sg in (("L", 1), ("R", -1)): bake(f.arm[s], rot=lambda t, sg=sg: (-1.40 - .10 * k(t) * (1 - smooth(c + .1, c + .5, t)), 0, sg * .25))
-    f.blink([1.12, 2.55]); f.brow(lambda t: (.02 * tug(t) + .025 * smooth(o, o + .25, t), 0))
-    pc = empty((0, -.33, .39), f.body)
-    box((.19, .22, .18), (0, 0, 0), mat("paint", (.62, .42, .22), .7), pc, .012)
-    box((.032, .226, .186), (0, 0, 0), PETL(), pc, .003); box((.196, .032, .186), (0, 0, 0), PETL(), pc, .003)
-    for sg in (-1, 1): ball(.026, (sg * .026, 0, .102), PETL(), pc, (1.3, .7, .6), (0, sg * .35, 0), 12)
-    ball(.014, (0, 0, .102), BRASS(), pc, n=10)
-    # low plant at the left edge, below the bar
-    px, py = -.74, -.62
-    lathe([(.08, 0), (.11, .20), (.125, .21), (.125, .245), (.001, .235)], BRASS(), None, (px, py, 0), n=28)
-    for i in range(11):
-        a = i * 2.4; r = .08 + .010 * i
-        tube([(px, py, .22), (px + r * .5 * math.cos(a), py + r * .5 * math.sin(a), .36 + .013 * i), (px + r * 1.4 * math.cos(a), py + r * 1.4 * math.sin(a), .38 + .013 * i)], .013, mat("vinyl", (.06, .24, .12), .5), None, 8)
-    three_lights((0, -.25, .95), 1.05); area((-.05, -1.9, 3.1), (0, -.3, .8), 90, (1, .86, .66), 1.)
-    area((-1.5, -2.3, 1.7), (-.1, -.1, .72), 34, (1, .92, .80), .6)
-    area((-.05, 3.0, 2.3), (0, -.9, .1), 420, (1, .58, .22), 1.1)
-    l = point((.28, 1.25, 1.55), 0, AMBER, .2); bake_energy(l, lambda t: 40 * clamp(swing(t) / 1.1))
-    dust((0, -.9, 1.2), (.8, .5, .8), 26, 3)
-    # close three-quarter view along the bar for the bump, then round to the front as the doorway opens
-    camera(track([(0, (-1.44, -2.92, 1.05)), (c, (-1.59, -2.57, 1.10)), (b + .60, (-1.50, -2.66, 1.11)), (D, (-.35, -3.50, 1.22))]),
-           track([(0, (.16, -.15, .90)), (c, (.10, -.15, .88)), (b + .60, (.09, -.13, .89)), (D, (-.02, .10, .98))]), 45, 4.5,
-           track([(0, (.12, -.42, .95)), (c, (.10, -.32, .85)), (b + .60, (.10, -.30, .88)), (D, (0, .30, 1.0))]), .005, 2, lambda t: .022 * math.exp(-8 * (t - c)) if t >= c else 0)
+    b, o = E["bump"], E["open"]; c = b - .05
+    exit_set()
+    # locked: the first knock only rattles door and bolt. The slam draws the bolt, a slit of light appears, then the door bursts open
+    swing = lambda t: max(0, ring(t - .08, .010, 8, 6)) + .055 * smooth(c + .17, c + .34, t) + .50 * smooth(o - .12, o + .50, t) + .05 * smooth(o + .30, D + .25, t)
+    press = lambda t: knock_press(t, c)
+    back = lambda t: clamp(.16 * abs(ring(t - .08, 1, 6, 4)) + smooth(c + .04, c + .17, t))
+    hd = exit_door(swing, press, back)
+    knock_hip(hd, lambda t: t, c, o)
+    exit_lights(swing)
+    dust((1.0, .75, .95), (.30, .35, .45), 28, 3, size=.005)
+    # the hip keeps to the left third; bar, right arm, bolt and keeper fill the rest of the picture
+    p0, q0, f0 = hook_view()
+    camera(track([(0, p0), (.45, (1.02, -1.22, .96)), (1.20, (1.10, -1.55, 1.00)), (b + .20, (1.18, -2.00, 1.03)), (D, (1.30, -1.95, 1.02))]),
+           track([(0, q0), (.45, (.74, -.18, .73)), (1.20, (.745, -.15, .80)), (b + .20, (.79, -.15, .86)), (D, (.82, -.10, .86))]), 45, 5,
+           track([(0, f0), (1.20, (.90, -.20, .82)), (b + .20, (.95, -.14, .85)), (D, (.92, .15, .85))]), .0012, 2,
+           lambda t: .010 * math.exp(-9 * (t - c)) if t >= c else (.007 * math.exp(-10 * (t - .07)) if t >= .07 else 0))
 
 
 # ---------------------------------------------------------------- 2 fire: silent theatre front, then the odd latch
@@ -585,52 +531,265 @@ def shot_force(D, E):
 
 # ---------------------------------------------------------------- 7 close: both sides of one door
 def shot_close(D, E):
-    sh, fr = E["shut"], E["free"]
-    world((.30, .22, .15), .75, (.42, .28, .18))
-    # inside: teal wallpaper, wood panelling, lamp. outside: amber evening
-    box((4, .12, 3.6), (-2.08, 1.5, 1.6), mat("concrete", (.10, .29, .31), .85, scale=2), None, 0); box((4, .05, .85), (-2.08, 1.42, .43), WOODL(), None, .01); box((4, .09, .05), (-2.08, 1.41, .88), WOODD(), None, .01)
-    for i in range(5): plate(rrect(.40, .56, .03), rrect(.32, .48, .02), .03, WOODD(), None, (-.38 - .5 * i, 1.385, .45))
-    for i in range(7): box((.035, .012, 1.8), (-.28 - .28 * i, 1.435, 1.83), mat("paint", (.16, .37, .38), .6), None, 0)
-    picture_frame((-.62, 1.40, 1.55), .46, .56, (.80, .55, .25)); box((4, 2.9, .10), (-2.08, .10, 2.62), CREM(), None, .01)
-    box((4, 2.9, .22), (-2.08, .10, 2.785), WOODD(), None, .01); box((4, 2.9, .9), (-2.08, .12, 3.35), WOODL(), None, .01)
-    lathe([(.05, .20), (.17, .02), (.18, 0), (.16, 0), (.04, .18)], BRASS(), None, (-.62, .25, 2.20), n=28); ball(.055, (-.62, .25, 2.22), LAMP(), n=14); tube([(-.62, .25, 2.38), (-.62, .25, 2.6)], .010, DARK(), None, 8); point((-.62, .1, 2.08), 22, AMBER, .1)
-    box((4, 3.0, .10), (-2.08, .0, -.05), WOODL(), None, .008); box((4, 3.0, .10), (-2.08, .0, -.16), CREM(), None, .008); box((9, 3.0, 1.8), (0, .01, -1.11), mat("concrete", (.30, .24, .19), .9, scale=4), None, .02)
+    sh, fr = E["shut"], E["free"]; leave = fr + .15; shutting = fr + .94
+    tries = (sh - .68, sh, sh + .75)                                              # three tugs from outside, the door holds every time
+    doorway_section()
+    # same door as in the hook, seen from its sliced side: stays shut for the stranger, opens for the hero, falls shut again
+    swing = lambda t: sum(.011 * max(0, ring(t - q, 1., 6, 4)) for q in tries) + 1.45 * smooth(fr + .06, fr + .72, t) * (1 - smooth(shutting, shutting + .58, t))
+    hand = lambda t: smooth(fr - .30, fr + .02, t) * (1 - smooth(fr + .55, fr + .85, t))
+    hd = exit_door(swing, lambda t: clamp(hand(t) + knock_press(t - D, 9.)), lambda t: clamp(sum(.10 * abs(ring(t - q, 1, 6, 4)) for q in tries) + smooth(fr - .10, fr + .05, t) * (1 - smooth(shutting + .56, shutting + .64, t))))
+    # fixed pull handle on the outer face, deep enough to be seen past the post
+    hx, hy2 = 1.03, .33
+    tube([(hx, .08, .92), (hx, hy2, .92), (hx, hy2, 1.22), (hx, .08, 1.22)], .018, BRASS(), hd, 12)
+    for z in (.92, 1.22): cyl(.034, .016, (hx, .088, z), BRASS(), hd, (PI / 2, 0, 0), 20)
+    # inside: the hero waits, reaches out, presses and walks straight out
+    hy = 2.45; f = person((.66, -.80, 0), yaw=hy, **HERO)
+    go = lambda t: smooth(leave, leave + .88, t); near = lambda t: smooth(sh + .1, sh + .9, t)
+    walk = lambda t: near(t) * (1 - near(t)) * 3 + smooth(leave, leave + .15, t) * (1 - smooth(leave + .75, leave + .9, t))
+    fl = lambda t: (.66 + .06 * near(t), -.80 + .12 * near(t) + 2.08 * go(t), .025 * abs(math.sin(10 * t)) * clamp(walk(t)))
+    bake(f.root, loc=fl); gait(f, lambda t: clamp(walk(t)), 10)
+    def palm(t):
+        y, z = exit_bar(hand(t)); return rel((0, 0, 0), swing(t), .66, y - .085, z + .060)
+    hand_to(f, "R", fl, hy, lambda t: vlerp(vlerp(rest_hand(fl(t), hy, "R"), palm(t), smooth(fr - 1.05, fr - .42, t)), rest_hand(fl(t), hy, "R"), smooth(fr + .28, fr + .60, t)))
+    bake(f.arm["L"], rot=lambda t: (-.1 + .5 * math.sin(10 * t) * clamp(walk(t)), .2, 0))
+    bake(f.body, rot=lambda t: (-.10 * smooth(leave, leave + .2, t) * (1 - go(t)), .014 * math.sin(2.2 * t), 0))
+    bake(f.head, rot=lambda t: (.04 * math.sin(1.9 * t) + .14 * smooth(fr - .95, fr - .55, t) * (1 - smooth(fr, fr + .25, t)), .04 * math.sin(1.4 * t), -.45 * (1 - smooth(fr - 1.1, fr - .7, t)) + .05 * math.sin(1.1 * t)))
+    f.blink([.8, 2.1, 3.5]); f.brow(lambda t: (.03 * smooth(fr, fr + .2, t), 0))
+    # outside: the stranger stands clear behind the shut leaf, holds its handle and leans back on it; nothing gives.
+    # When the hero presses the bar they let go and step back out of the way of the door
+    sy = .22; s = person((.95, .64, 0), (.22, .30, .40), hair=(.05, .03, .02), hat="bowler", yaw=sy, pants=(.08, .08, .10), shirt=(.8, .8, .75))
+    aw = lambda t: smooth(fr - .30, fr + .28, t)
+    tug = lambda t: sum(smooth(q - .16, q + .04, t) * (1 - smooth(q + .16, q + .36, t)) for q in tries)
+    tilt = lambda t: -.09 * tug(t)
+    sl = lambda t: (.95 + .43 * aw(t), .64 + .10 * aw(t) + .035 * tug(t), .03 * abs(math.sin(11 * t)) * aw(t) * (1 - aw(t)) * 4)
+    bake(s.root, loc=sl); gait(s, lambda t: 2.8 * aw(t) * (1 - aw(t)), 11)
+    bake(s.body, rot=lambda t: (tilt(t), 0, 0))
+    def grip(t):
+        # hand closed round the handle, expressed before the lean of the body so that it stays on the handle
+        g = rel((0, 0, 0), swing(min(t, fr)), hx + .012, hy2 + .034, 1.075); l = sl(t); a = tilt(t)
+        y, z = g[1] - l[1], g[2] - l[2] - .5
+        return (g[0], l[1] + y * math.cos(a) + z * math.sin(a), l[2] + .5 - y * math.sin(a) + z * math.cos(a))
+    hand_to(s, "R", sl, sy, lambda t: vlerp(vlerp(rest_hand(sl(t), sy, "R"), grip(t), smooth(-.50, .25, t)), rest_hand(sl(t), sy, "R"), smooth(fr - .50, fr - .15, t)), 1.7)
+    bake(s.arm["L"], rot=lambda t: (-.12 + .22 * tug(t), .2 + .15 * tug(t), 0))
+    bake(s.head, rot=lambda t: (.05 * math.sin(1.7 * t) + .10 * tug(t), .12 * smooth(sh + .2, sh + .5, t) * (1 - smooth(fr - .5, fr - .1, t)), .16 + .06 * math.sin(1.3 * t) - .34 * smooth(fr + .1, fr + .5, t)))
+    s.brow(lambda t: (.01 + .025 * smooth(fr + .05, fr + .3, t), .24 * smooth(sh - .5, sh, t) * (1 - smooth(fr, fr + .3, t)))); s.blink([.5, 1.9, 2.9, 3.9])
+    # the hip of the hook is already on its way when the film restarts
+    knock_hip(hd, lambda t: t - D, 9., 10.)
+    exit_lights(swing)
+    fade = lambda t: 1 - smooth(D - 1.10, D - .20, t)                             # lamps of the wide view leave with it
+    for p, q, e, col, sz in (((4.3, -2.5, 2.9), (.60, -.30, .90), 230, (1, .92, .82), 1.4), ((3.4, 1.6, 2.4), (1.0, .55, 1.0), 170, (1, .76, .48), 1.2), ((-.5, -2.7, 2.7), (-.90, 0, 1.30), 85, (1, .90, .76), 1.2)):
+        l = area(p, q, 0, col, sz); bake_energy(l, lambda t, e=e: e * fade(t))
+    dust((1.0, 1.2, 1.3), (.7, .7, .8), 26, 14)
+    # both figures with the closed door between them, a small pan with the opening, then one glide into the first frame of the hook
+    p0, q0, f0 = hook_view()
+    camera(track([(0, (5.12, -2.16, 1.52)), (sh, (5.04, -2.13, 1.46)), (fr - .10, (4.92, -2.09, 1.42)), (fr + .60, (4.80, -2.20, 1.36)), (D - .20, (.965, -1.075, .928)), (D, p0)]),
+           track([(0, (.70, .02, .95)), (sh, (.71, .03, .94)), (fr - .10, (.72, .04, .93)), (fr + .60, (1.00, .22, .91)), (D - .20, (.725, -.196, .713)), (D, q0)]), 45, 5,
+           track([(0, (.95, .05, 1.0)), (fr - .10, (.95, .05, 1.0)), (fr + .60, (1.00, .20, .95)), (D - .20, (.782, -.25, .752)), (D, f0)]), .0012, 2,
+           lambda t: .004 * math.exp(-9 * (t - sh)) if t >= sh else 0)
+
+def hook_view():
+    """First frame of the film: camera place, target and focus. The last shot ends exactly here."""
+    return (.94, -1.04, .92), (.72, -.20, .71), (.78, -.25, .75)
+
+def exit_bar(p):
+    """Centre (y, z) of the thick crossbar pressed by p, in the space of the door."""
+    a = .75 * p
+    return -.05 - .17 * math.cos(a) + .07 * math.sin(a), .82 - .17 * math.sin(a) - .07 * math.cos(a)
+
+def exit_door(swing, press, back):
+    """The exit door of hook and close: petrol leaf, thick vermilion bar on two arms, latch case with an open window."""
+    ZL = .995
+    hd = empty((0, 0, 0)); bake(hd, rot=lambda t: (0, 0, swing(t))); leaf(hd)
+    for zc, h in ((.465, .27), (1.115, .34)):                                     # raised mouldings on the face
+        plate(rrect(.72, h, .035), rrect(.66, h - .06, .02), .022, PETL(), hd, (.53, -.006, zc), .006)
+        for sx in (-1, 1):
+            for sz in (-1, 1): ball(.009, (.53 + sx * .345, -.019, zc + sz * (h / 2 - .015)), BRASS(), hd, n=10)
+    tube([(.93, .08, .84), (.93, .15, .87), (.93, .15, 1.13), (.93, .08, 1.16)], .016, BRASS(), hd, 10)   # pull handle outside
+    # far end case
+    box((.12, .055, .27), (.12, -.0275, .80), STEEL(), hd, .014)
+    for z in (.70, .90): hexbolt((.12, -.060, z), .017, hd)
+    # near end case: closed below, open window above where the bolt slides
+    box((.16, .055, .25), (1.01, -.0275, .765), STEEL(), hd, .014)
+    box((.155, .012, .21), (1.01, -.006, ZL), DARK(), hd, .002)
+    plate(rrect(.16, .22, .022), rrect(.112, .125, .014), .070, STEEL(), hd, (1.01, -.037, ZL), .005)
+    for x in (.945, 1.075):
+        for z in (ZL - .087, ZL + .087): hexbolt((x, -.074, z), .010, hd)
+    for x in (.95, 1.07): hexbolt((x, -.058, .665), .013, hd)
+    # vermilion bolt with its return spring
+    bo = empty((1.1325, -.040, ZL), hd); bake(bo, loc=lambda t: (1.1325 - .115 * back(t), -.040, ZL))
+    prism([(-.0725, -.042), (.0725, -.042), (.0725, .012), (.048, .042), (-.0725, .042)], .050, SAFE(), bo, bevel=.006)
+    hexbolt((-.045, -.027, 0), .011, bo)
+    s = spring(.024, .10, 6, BRASS(), .0055, hd, (.957, -.040, ZL), (0, PI / 2, 0)); bake(s, scale=lambda t: (1, 1, max(.04, 1 - 1.15 * back(t))))
+    # swinging arms and the bar
+    for x in (.12, .98):
+        cyl(.036, .13 if x < .5 else .09, (x, -.05, .82), BRASS(), hd, (0, PI / 2, 0), 24)
+    pv = empty((0, -.05, .82), hd); bake(pv, rot=lambda t: (.75 * press(t), 0, 0))
+    for x in (.12, .98): tube([(x, 0, 0), (x, -.10, .004), (x, -.17, -.07)], .027, SAFE(), pv, 14)
+    cyl(.050, .94, (.55, -.17, -.07), SAFE(), pv, (0, PI / 2, 0), 40)
+    for x in (.08, 1.02): ball(.050, (x, -.17, -.07), SAFE(), pv, n=24)
+    for x in (.19, .895): cyl(.0545, .026, (x, -.17, -.07), BRASS(), pv, (0, PI / 2, 0), 36)
+    return hd
+
+def exit_set(cut=False):
+    """Doorway shared by hook and close. Inside is -Y, the evening street +Y; the wall is sliced at x = 1.34.
+    cut=True also slices the latch-side post off above the keeper, so both sides of the shut door can be seen at once."""
+    world((.17, .17, .16), .75, (.30, .27, .22))
+    W, BR, T = mat("concrete", (.60, .50, .35), .85, scale=2), mat("concrete", (.50, .31, .18), .9, scale=5), STEEL()
+    # wall left of the hinge, header, sliced stub on the latch side
+    box((3.4, .2, 3.6), (-1.795, .1, 1.8), W, None, 0)
+    box((1.435, .1, 1.43), (.6225, .05, 2.885), W, None, 0); box((1.435, .1, 1.43), (.6225, .15, 2.885), BR, None, 0)
+    sh = .14 if cut else 2.17                                                     # height left of the wall stub
+    box((.125, .1, sh), (1.2775, .05, sh / 2), W, None, 0); box((.125, .1, sh), (1.2775, .15, sh / 2), BR, None, 0)
+    for i in range(26):
+        z = .08 + i * .136
+        if not cut or z < .10 or z > 2.23: box((.014, .082, .112), (1.343, .152, z), mat("concrete", (.64, .41, .24), .9, scale=5), None, .006)
+    for i in range(9):
+        z = .25 + i * .40
+        if not cut or z > 2.2: box((.012, .070, .014), (1.343, .050, z), WOODD(), None, 0)
+    # steel frame
+    ph = 1.14 if cut else 2.16
+    box((.10, .21, ph), (1.165, .10, ph / 2), T, None, .006); box((1.235, .21, .05), (.5975, .10, 2.145), T, None, .006); box((.08, .012, 2.14), (-.065, -.008, 1.07), T, None, .003)
+    if cut: box((.104, .214, .012), (1.165, .10, ph + .004), BRASS(), None, .003)
+    for z in (.35, .70, 1.35, 1.75):
+        if z < ph: hexbolt((1.165, -.010, z), .014)
+    box((1.10, .24, .025), (.56, .11, -.004), BRASS(), None, .005)
+    # open keeper on the frame: back plate, two lips and an end stop
+    ZL = .995
+    box((.130, .012, .25), (1.182, -.011, ZL), BRASS(), None, .003)
+    for sg in (-1, 1): box((.130, .056, .022), (1.182, -.044, ZL + sg * .060), BRASS(), None, .005); hexbolt((1.182, -.022, ZL + sg * .098), .014, m=T)
+    box((.020, .056, .14), (1.237, -.044, ZL), BRASS(), None, .005)
+    # inside: wainscot, wallpaper stripes, picture, lamp, plant
+    box((3.30, .024, .86), (-1.78, -.012, .43), WOODL(), None, .004); box((3.32, .06, .05), (-1.78, -.025, .88), WOODD(), None, .01); box((3.32, .05, .12), (-1.78, -.024, .06), WOODD(), None, .01)
+    for i in range(6): plate(rrect(.42, .56, .03), rrect(.33, .47, .02), .03, WOODD(), None, (-.42 - .52 * i, -.030, .47))
+    for i in range(11): box((.05, .008, 2.6), (-.28 - .29 * i, -.003, 2.22), mat("paint", (.16, .36, .36), .6), None, 0)
+    picture_frame((-1.12, -.035, 1.56), .50, .60, (.80, .55, .25))
+    lathe([(.02, 0), (.07, .02), (.085, .10), (.05, .17), (.001, .18)], LAMP(), None, (-.42, -.17, 1.66), n=18)
+    tube([(-.42, -.01, 1.54), (-.42, -.13, 1.54), (-.42, -.17, 1.66)], .013, BRASS(), None, 8); disc(.045, .02, BRASS(), None, (-.42, -.012, 1.54), 24); point((-.42, -.36, 1.74), 9, AMBER, .1)
+    lathe([(.10, 0), (.14, .24), (.155, .25), (.155, .29), (.001, .28)], BRASS(), None, (-1.10, -.34, 0), n=28)
+    for i in range(11):
+        a = i * 2.4; r = .10 + .012 * i
+        tube([(-1.10, -.34, .27), (-1.10 + r * .5 * math.cos(a), -.34 + r * .5 * math.sin(a), .52 + .03 * i), (-1.10 + r * 1.2 * math.cos(a), -.34 + r * 1.1 * math.sin(a), .58 + .03 * i)], .018, mat("vinyl", (.08, .30, .14), .5), None, 8)
+    # lit exit sign, symbol only
+    box((.50, .08, .20), (.55, -.04, 2.40), mat("emit", (.04, .55, .28), emit=1.6), None, .01)
+    prism([(-.14, -.02), (.02, -.02), (.02, -.06), (.13, 0), (.02, .06), (.02, .02), (-.14, .02)], .01, mat("emit", (.8, 1, .9), emit=2.), None, (.55, -.087, 2.40), bevel=0)
+    # floor, pavement and the ground in section
+    box((5.6, 3.6, .1), (-.70, -1.8, -.052), mat("paint", (.64, .57, .43), .4), None, 0); tiles(13, 8, .42, -3.36, -3.40, mat("paint", (.07, .22, .24), .4))
+    box((14.1, 7, .09), (-4.95, 3.5, -.060), mat("concrete", (.52, .38, .25), .9, scale=4), None, 0)
+    for i in range(6): box((.016, 6.9, .008), (1.5 - .9 * i, 3.5, -.014), mat("concrete", (.28, .20, .14), .9), None, 0)
+    box((14.1, 10.6, 1.8), (-4.95, 1.7, -1.004), mat("concrete", (.30, .24, .19), .9, scale=4), None, 0)
     rnd = random.Random(12)
-    for i in range(22): ball(rnd.uniform(.03, .07), (rnd.uniform(-1.2, 2.2), -1.49, rnd.uniform(-1.1, -.34)), mat("concrete", rnd.choice([(.55, .47, .36), (.42, .32, .22), (.36, .36, .34)]), .85), None, (1.25, .4, .85), (0, rnd.uniform(0, 3), 0), 10)
-    for i in range(8): box((.012, 2.98, .008), (-.35 - .27 * i, 0, .001), WOODD(), None, 0)
-    box((5, 8.5, .20), (2.42, 2.75, -.11), mat("concrete", (.55, .42, .29), .9, scale=4), None, .01)
-    for i in range(5): box((4.8, .018, .01), (2.42, -1.1 + i * .62, -.006), mat("concrete", (.28, .20, .14), .9), None, 0)
-    box((16, .1, 10), (5, 8, 3.6), mat("emit", (1, .60, .26), emit=1.35), None, 0); ball(.55, (1.75, 7.6, 2.35), mat("emit", (1, .82, .50), emit=3.), n=24)
-    for x, w, h in ((.75, .9, 1.75), (1.70, .95, 1.35), (2.75, 1.1, 2.3)):
-        box((w, .5, h), (x, 6.2, h / 2), mat("paint", (.40, .21, .12), .8), None, .02); prism([(-w * .56, 0), (w * .56, 0), (0, .42)], .6, mat("paint", (.22, .15, .13), .8), None, (x, 6.2, h))
-        for a in (-.2, .2): box((.15, .02, .22), (x + a, 5.94, h * .66), LAMP(), None, 0)
-    street_lamp((1.02, 2.3, 0), 1.95, 60)
-    for i, (x, z) in enumerate(((.48, .16), (.72, .22), (1.35, .20), (1.62, .15))): ball(.24, (x, 3.2, z), mat("vinyl", (.24, .30, .11), .9), None, (1.1, .9, 1), n=16)
-    # dividing wall and lintel, sliced towards the viewer
-    BR = mat("concrete", (.52, .34, .20), .9, scale=5)
-    box((.13, .92, 3.7), (-.03, 1.03, 1.85), CREM(), None, 0); box((.12, .92, 3.7), (.10, 1.03, 1.85), BR, None, 0); box((.13, 1.24, 1.5), (-.03, -.05, 2.91), CREM(), None, .008); box((.12, 1.24, 1.5), (.10, -.05, 2.91), BR, None, .008)
-    for i in range(8): box((.10, .02, .13), (.10, -.675, 2.26 + i * .16), mat("concrete", (.62, .41, .25), .9, scale=5), None, .01); box((.10, .015, .012), (-.03, -.675, 2.24 + i * .16), WOODD(), None, 0)
-    box((.24, 1.26, .06), (.03, -.05, 2.14), STEEL(), None, .01); box((.26, 1.24, .03), (.04, -.05, .004), BRASS(), None, .006); box((.26, .06, 2.12), (.03, .60, 1.06), STEEL(), None, .008)
-    box((.16, .10, .34), (.05, -.64, .17), STEEL(), None, .01); box((.045, .03, LATZ - .36), (.075, -.655, .34 + (LATZ - .36) / 2), STEEL(), None, .005)
-    for z in (LATZ - .065, LATZ + .065): box((.10, .13, .022), (.045, -.635, z), BRASS(), None, .004)
-    box((.022, .13, .13), (.10, -.635, LATZ), BRASS(), None, .004)
-    # the door itself: bar dips, then the bolt draws back, then the leaf swings
-    H = (0, .55, 0); ang = lambda t: 1.42 * smooth(fr + .14, fr + 1.12, t) + ring(t - fr - 1.12, .03, 1.2, 2.6) + .010 * max(0, ring(t - sh, 1., 6, 5)); yw = lambda t: -PI / 2 + ang(t)
-    hd = empty(H, rot=(0, 0, -PI / 2)); bake(hd, rot=lambda t: (0, 0, yw(t))); leaf(hd)
-    p = lambda t: smooth(fr - .34, fr - .02, t) * (1 - smooth(fr + .60, fr + 1.0, t)); panic(hd, p); rimlatch(hd, lambda t: smooth(fr - .06, fr + .10, t) * (1 - smooth(fr + 1.15, fr + 1.4, t)))
-    # inside: the hero walks up, lays the palm on the bar, presses, follows the door and leaves
-    fy = 1.22; f = person((-.78, -.12, 0), yaw=fy, **HERO)
-    go = lambda t: smooth(fr + .18, D - .40, t); walk = lambda t: smooth(1.3, 1.5, t) * (1 - smooth(2.1, 2.35, t)) + smooth(fr + .25, fr + .5, t) * (1 - smooth(D - .75, D - .42, t))
-    fl = lambda t: (-.78 + .26 * smooth(1.3, 2.35, t) + .88 * go(t), -.12 - .10 * go(t), .02 * abs(math.sin(8 * t)) * walk(t)); bake(f.root, loc=fl); gait(f, lambda t: .75 * walk(t), 8)
-    hand_to(f, "L", fl, fy, lambda t: vlerp(vlerp(rest_hand(fl(t), fy, "L"), on_bar(H, yw(t), .80, BARZ, p(t)), smooth(fr - 1.0, fr - .48, t)), rest_hand(fl(t), fy, "L"), smooth(fr + .36, fr + .75, t)))
-    bake(f.arm["R"], rot=lambda t: (.45 * math.sin(8 * t) * walk(t) - .1, -.2, 0)); bake(f.body, rot=lambda t: (0, .012 * math.sin(2 * t), 0))
-    bake(f.head, rot=lambda t: (.05 * math.sin(1.8 * t) + .12 * smooth(fr - .8, fr - .4, t) * (1 - smooth(fr + .1, fr + .4, t)) - .12 * smooth(D - 1.1, D - .4, t), .05 * math.sin(1.3 * t), -.30 * smooth(.2, .7, t) * (1 - smooth(1.2, 1.6, t)) - .45 * smooth(D - 1.1, D - .5, t))); f.blink([.9, 2.3, 3.9, 4.75]); f.brow(lambda t: (.025 * smooth(fr + .3, fr + .7, t), 0))
-    # outside: the stranger is stopped, then steps well aside before the door moves; the way out stays empty
-    sy = -1.22; s = person((.66, -.12, 0), (.24, .30, .38), hair=(.05, .03, .02), hat="bowler", yaw=sy, pants=(.08, .08, .10)); aw = lambda t: smooth(sh + .45, fr - .12, t)
-    sl = lambda t: (.66 - .09 * smooth(.1, sh - .3, t) + .86 * aw(t), -.12 + .20 * aw(t), .02 * abs(math.sin(8 * t)) * aw(t) * (1 - aw(t)) * 4); bake(s.root, loc=sl, rot=lambda t: (0, 0, sy + .72 * smooth(sh + .75, fr, t))); gait(s, lambda t: 2.6 * aw(t) * (1 - aw(t)), 8)
-    pushy = lambda t: (.150 + .10 * max(0, ring(t - sh, 1., 2.5, 3)) + .06 * (1 - smooth(sh - .25, sh, t)), -.34, .98)
-    hand_to(s, "R", sl, sy, lambda t: vlerp(vlerp(rest_hand(sl(t), sy, "R"), pushy(t), smooth(.35, sh - .15, t)), rest_hand(sl(t), sy, "R"), smooth(sh + .35, sh + .75, t)))
-    s.arm["L"].rotation_euler = (-.1, .2, 0); bake(s.head, rot=lambda t: (.04 * math.sin(1.6 * t) + .10 * ring(t - sh, 1, 2, 3), .14 * smooth(sh + .1, sh + .5, t) * (1 - smooth(fr - .3, fr, t)), -.40 * smooth(fr + .1, fr + .8, t))); s.brow(lambda t: (.01 + .02 * smooth(fr + .2, fr + .5, t), .22 * smooth(sh, sh + .3, t) * (1 - smooth(fr, fr + .4, t)))); s.blink([.7, 1.9, 3.6, 4.6])
-    three_lights((.1, -.1, 1.0), 1.25); area((3.0, -1.6, 2.5), (.5, -.1, .9), 230, (1, .60, .24), 1.2); area((-1.6, -2.2, 2.2), (-.7, 1.2, 1.3), 80, (.85, .93, 1), 1.2)
-    l = point((.70, -.45, 2.10), 0, AMBER, .15); bake_energy(l, lambda t: 5 + 15 * smooth(fr + .2, D - .5, t)); dust((.5, -.2, 1.3), (.9, .5, .9), 28, 14)
-    camera(track([(0, (-.34, -4.90, 1.45)), (sh, (-.20, -4.80, 1.40)), (fr - .30, (.34, -5.95, 1.32)), (fr + .60, (.42, -5.90, 1.30)), (D, (.72, -5.25, 1.24))]), track([(0, (-.05, 0, .98)), (sh, (-.03, 0, .98)), (fr - .30, (.42, 0, .93)), (fr + .60, (.46, 0, .93)), (D, (.74, 0, .95))]), 45, 5, lambda t: (0, -.25, 1.0), .004, 15, lambda t: .010 * math.exp(-9 * (t - sh)) if t >= sh else 0)
+    for i in range(26): ball(rnd.uniform(.03, .08), (2.10, rnd.uniform(-2.2, 2.8), rnd.uniform(-1.2, -.18)), mat("concrete", rnd.choice([(.55, .47, .36), (.42, .32, .22), (.36, .36, .34)]), .85), None, (.35, 1.25, .85), (rnd.uniform(0, 3), 0, 0), 10)
+    # amber evening street
+    box((44, .1, 16), (-5, 6.9, 5), mat("emit", (1, .58, .24), emit=1.5), None, 0)
+    for i in range(10):
+        x, w, h = 2.4 - i * 1.45, 1.05 + .12 * (i % 3), 1.7 + .55 * ((i * 2) % 3)
+        box((w, .5, h), (x, 5.9, h / 2), mat("paint", (.36, .18, .10), .8), None, .02); prism([(-w * .56, 0), (w * .56, 0), (0, .42)], .6, mat("paint", (.20, .13, .11), .8), None, (x, 5.9, h))
+        for a in (-.22, .22): box((.16, .02, .24), (x + a, 5.64, h * .68), LAMP(), None, 0)
+    street_lamp((.62, 3.2, 0), 1.75, 40); street_lamp((-1.50, 2.7, 0), 1.95, 50)
+    for i in range(5): ball(.26, (-2.3 - i * .62, 3.5, .17), mat("vinyl", (.24, .32, .12), .9), None, (1.1, .9, 1), n=16)
+
+def exit_lights(swing):
+    """Light of the close-up, identical in hook and close; the amber blade only exists while the door is ajar."""
+    three_lights((.75, -.10, .85), .80, 1.0)
+    area((2.0, -2.4, 1.9), (.85, -.10, .80), 62, (1, .93, .84), .7)
+    area((.55, -1.7, 2.7), (.80, -.05, .75), 34, (1, .90, .76), .6)
+    l = area((1.05, 2.0, 1.55), (.90, -.8, .70), 0, (1, .58, .22), .8); bake_energy(l, lambda t: 300 * clamp(swing(t) / .22))
+    q = point((1.02, .42, 1.05), 0, AMBER, .08); bake_energy(q, lambda t: 11 * clamp(swing(t) / .10))
+
+def knock_press(u, c):
+    """Bar travel in hook time u: a first knock that is too weak, then the full slam at c."""
+    return .45 * smooth(.07, .16, u) * (1 - smooth(.36, .58, u)) + max(0, ring(u - .58, .08, 5, 6)) * (1 - smooth(c - .3, c - .1, u)) + smooth(c, c + .15, u)
+
+def knock_hip(par, clock, c, o):
+    """Hip in a long yellow coat, in the space of the door; clock(t) gives hook time (negative = still on the way).
+    Its far side always lies on the front of the bar while it pushes. Coat and sleeve run out of the picture above and below."""
+    def place(t):
+        u = clock(t)
+        if u < -.62: return (0, -1.5, -9)
+        s = 1.6 * max(0, .07 - u); q = clamp((u - c + .27) / .27)
+        gap = .10 * smooth(.50, .95, u) * (1 - q * q)
+        x = .49 - .67 * max(0, s - .112) - .08 * smooth(.50, .95, u) - .15 * smooth(o - .10, o + .60, u)
+        return (x, exit_bar(knock_press(u, c))[0] - .275 - .74 * s - gap, .72 - .035 * knock_press(u, c) + .012 * smooth(.6, 1., u) * (1 - q))
+    def turn(t):
+        u = clock(t); w = smooth(.50, .95, u) * (1 - smooth(c - .27, c, u))
+        return (.10 * knock_press(u, c) - .07 * w, .04 * w, -.10 * w + .08 * smooth(o, o + .6, u))
+    r = empty((0, -1.5, -9), par); bake(r, loc=place, rot=turn)
+    C, CD, L = mat("vinyl", HERO["coat"], .5), mat("vinyl", (.62, .31, .03), .55), mat("vinyl", (.16, .07, .03), .4)
+    lathe([(.001, -.13), (.235, -.13), (.250, -.08), (.250, .08), (.238, .17), (.218, .30), (.212, .45), (.222, .65), (.228, .95), (.226, 1.28), (.001, 1.32)], C, r, scale=(1, .9, 1), n=56)
+    lathe([(.236, .140), (.249, .146), (.246, .200), (.230, .206)], L, r, scale=(1, .9, 1), n=56)
+    # long skirt of the coat, swinging a little after each knock
+    k = empty((0, 0, -.09), r); bake(k, rot=lambda t: (ring(clock(t) - .09, .05, 2.2, 4) + ring(clock(t) - c - .03, .06, 2.2, 3.5), 0, 0))
+    lathe([(.001, 0), (.249, 0), (.254, -.10), (.266, -.30), (.284, -.51), (.286, -.53), (.270, -.53), (.001, -.42)], C, k, scale=(1, .9, 1), n=56)
+    lathe([(.281, -.480), (.2875, -.484), (.2900, -.500), (.285, -.504)], CD, k, scale=(1, .9, 1), n=56)
+    def on(a, rad, z): return (rad * math.cos(a), .9 * rad * math.sin(a), z)
+    f = -.62                                                                      # front opening, turned a little to the viewer
+    tube([on(f, .248, -.12), on(f, .253, -.06), on(f, .253, .08), on(f, .241, .17), on(f, .221, .30), on(f, .215, .45), on(f, .225, .65), on(f, .231, .95), on(f, .229, 1.26)], .006, CD, r, 8)
+    tube([on(f, .252, -.02), on(f, .257, -.10), on(f, .269, -.30), on(f, .286, -.50)], .006, CD, k, 8)
+    for z, rad in ((-.05, .254), (.07, .254), (.29, .224), (.42, .217), (.58, .223), (.74, .228)): ball(.020, on(f + .20, rad, z), BRASS(), r, n=14)
+    for z, rad in ((-.10, .258), (-.24, .266)): ball(.020, on(f + .20, rad, z), BRASS(), k, n=14)
+    box((.080, .020, .080), on(f, .250, .173), BRASS(), r, .008, (0, 0, f + PI / 2)); box((.046, .026, .046), on(f, .250, .173), L, r, .004, (0, 0, f + PI / 2))
+    g = -1.50                                                                     # pocket with flap on the side
+    box((.125, .026, .125), on(g, .248, .010), C, r, .010, (0, 0, g + PI / 2)); box((.142, .034, .042), on(g, .250, .072), CD, r, .012, (0, 0, g + PI / 2)); ball(.013, on(g, .272, .068), BRASS(), r, n=12)
+    # near arm hanging at the side, elbow slightly bent
+    tube([(-.13, -.24, 1.12), (-.14, -.27, .80), (-.12, -.31, .45), (-.03, -.345, .16)], .075, C, r, 20)
+    tube([(-.047, -.338, .215), (-.022, -.348, .135)], .083, CD, r, 20)
+    ball(.074, (-.005, -.355, .085), mat("vinyl", SKIN, .42), r, (1, .9, 1.15), n=20)
+    return r
+
+def doorway_section():
+    """The doorway of the hook, sliced for the last shot. Inside is -Y, the evening street +Y.
+    The latch-side post stands at full door height as a thin slice (steel, plaster, brick), so the doorway is closed
+    from floor to header while both sides of the door stay in view."""
+    world((.17, .17, .16), .75, (.30, .27, .22))
+    W, BR, T = mat("concrete", (.60, .50, .35), .85, scale=2), mat("concrete", (.50, .31, .18), .9, scale=5), STEEL()
+    BK = mat("concrete", (.64, .41, .24), .9, scale=5)
+    # wall left of the hinge, header, foot of the wall on the latch side
+    box((3.4, .2, 3.6), (-1.795, .1, 1.8), W, None, 0)
+    box((1.435, .1, 1.43), (.6225, .05, 2.885), W, None, 0); box((1.435, .1, 1.43), (.6225, .15, 2.885), BR, None, 0)
+    box((.125, .1, .14), (1.2775, .05, .07), W, None, 0); box((.125, .1, .14), (1.2775, .15, .07), BR, None, 0)
+    for i in range(26):
+        z = .08 + i * .136
+        if z < .10 or z > 2.23: box((.014, .082, .112), (1.343, .152, z), BK, None, .006)
+    for i in range(9):
+        z = .25 + i * .40
+        if z > 2.2: box((.012, .070, .014), (1.343, .050, z), WOODD(), None, 0)
+    # steel frame; the latch post is a thin slice from the floor to the header
+    box((.10, .12, 2.13), (1.165, .055, 1.065), T, None, .006); box((1.235, .21, .05), (.5975, .10, 2.145), T, None, .006); box((.08, .012, 2.14), (-.065, -.008, 1.07), T, None, .003)
+    box((.018, .056, 2.03), (1.224, .028, 1.155), W, None, 0)
+    for i in range(15): box((.020, .055, .118), (1.225, .0865, .205 + i * .1352), BK, None, .005)
+    for z in (.35, .70, 1.35, 1.75): hexbolt((1.165, -.010, z), .014)
+    box((1.10, .24, .025), (.56, .11, -.004), BRASS(), None, .005)
+    # open keeper on the frame: back plate, two lips and an end stop
+    ZL = .995
+    box((.130, .012, .25), (1.182, -.011, ZL), BRASS(), None, .003)
+    for sg in (-1, 1): box((.130, .056, .022), (1.182, -.044, ZL + sg * .060), BRASS(), None, .005); hexbolt((1.182, -.022, ZL + sg * .098), .014, m=T)
+    box((.020, .056, .14), (1.237, -.044, ZL), BRASS(), None, .005)
+    # inside: wainscot, wallpaper stripes, picture, lamp, plant
+    box((3.30, .024, .86), (-1.78, -.012, .43), WOODL(), None, .004); box((3.32, .06, .05), (-1.78, -.025, .88), WOODD(), None, .01); box((3.32, .05, .12), (-1.78, -.024, .06), WOODD(), None, .01)
+    for i in range(6): plate(rrect(.42, .56, .03), rrect(.33, .47, .02), .03, WOODD(), None, (-.42 - .52 * i, -.030, .47))
+    for i in range(11): box((.05, .008, 2.6), (-.28 - .29 * i, -.003, 2.22), mat("paint", (.16, .36, .36), .6), None, 0)
+    picture_frame((-1.12, -.035, 1.56), .50, .60, (.80, .55, .25))
+    lathe([(.02, 0), (.07, .02), (.085, .10), (.05, .17), (.001, .18)], LAMP(), None, (-.42, -.17, 1.66), n=18)
+    tube([(-.42, -.01, 1.54), (-.42, -.13, 1.54), (-.42, -.17, 1.66)], .013, BRASS(), None, 8); disc(.045, .02, BRASS(), None, (-.42, -.012, 1.54), 24); point((-.42, -.36, 1.74), 9, AMBER, .1)
+    lathe([(.10, 0), (.14, .24), (.155, .25), (.155, .29), (.001, .28)], BRASS(), None, (-1.10, -.34, 0), n=28)
+    for i in range(11):
+        a = i * 2.4; r = .10 + .012 * i
+        tube([(-1.10, -.34, .27), (-1.10 + r * .5 * math.cos(a), -.34 + r * .5 * math.sin(a), .52 + .03 * i), (-1.10 + r * 1.2 * math.cos(a), -.34 + r * 1.1 * math.sin(a), .58 + .03 * i)], .018, mat("vinyl", (.08, .30, .14), .5), None, 8)
+    # lit exit sign, symbol only
+    box((.50, .08, .20), (.55, -.04, 2.40), mat("emit", (.04, .55, .28), emit=1.6), None, .01)
+    prism([(-.14, -.02), (.02, -.02), (.02, -.06), (.13, 0), (.02, .06), (.02, .02), (-.14, .02)], .01, mat("emit", (.8, 1, .9), emit=2.), None, (.55, -.087, 2.40), bevel=0)
+    # floor, pavement and the ground in section
+    box((5.6, 3.6, .1), (-.70, -1.8, -.052), mat("paint", (.64, .57, .43), .4), None, 0); tiles(13, 8, .42, -3.36, -3.40, mat("paint", (.07, .22, .24), .4))
+    box((14.1, 7, .09), (-4.95, 3.5, -.060), mat("concrete", (.52, .38, .25), .9, scale=4), None, 0)
+    for i in range(6): box((.016, 6.9, .008), (1.5 - .9 * i, 3.5, -.014), mat("concrete", (.28, .20, .14), .9), None, 0)
+    box((14.1, 10.6, 1.8), (-4.95, 1.7, -1.004), mat("concrete", (.30, .24, .19), .9, scale=4), None, 0)
+    rnd = random.Random(12)
+    for i in range(26): ball(rnd.uniform(.03, .08), (2.10, rnd.uniform(-2.2, 2.8), rnd.uniform(-1.2, -.18)), mat("concrete", rnd.choice([(.55, .47, .36), (.42, .32, .22), (.36, .36, .34)]), .85), None, (.35, 1.25, .85), (rnd.uniform(0, 3), 0, 0), 10)
+    # amber evening street
+    box((44, .1, 16), (-5, 6.9, 5), mat("emit", (1, .58, .24), emit=1.5), None, 0)
+    for i in range(10):
+        x, w, h = 2.4 - i * 1.45, 1.05 + .12 * (i % 3), 1.7 + .55 * ((i * 2) % 3)
+        box((w, .5, h), (x, 5.9, h / 2), mat("paint", (.36, .18, .10), .8), None, .02); prism([(-w * .56, 0), (w * .56, 0), (0, .42)], .6, mat("paint", (.20, .13, .11), .8), None, (x, 5.9, h))
+        for a in (-.22, .22): box((.16, .02, .24), (x + a, 5.64, h * .68), LAMP(), None, 0)
+    street_lamp((.62, 3.2, 0), 1.75, 40); street_lamp((-1.50, 2.7, 0), 1.95, 50)
+    for i in range(5): ball(.26, (-2.3 - i * .62, 3.5, .17), mat("vinyl", (.24, .32, .12), .9), None, (1.1, .9, 1), n=16)
