@@ -114,3 +114,11 @@ def test_release_followed_by_a_film_not_fetched_yet_is_no_failure(yt):
     import shutil
     yt.add("aaa"); yt.add("bbb", "2"); shutil.rmtree(yt.films / "bbb"); yt.go(); assert yt.state("aaa")["state"] == "published" and yt.state("bbb")["state"] == "ready" and not (yt.dir / ".health.json").exists()
     publish.update("aaa", published_at="2020-01-01T00:00:00Z"); yt.go(); assert json.loads((yt.dir / ".health.json").read_text())["failures"] == 1      # really missing: counted
+
+def test_a_film_being_redone_is_neither_released_nor_mistaken_for_the_new_cut(monkeypatch):
+    monkeypatch.setattr(publish, "episodes", lambda: {"p": {"state": "ready", "replaces": ["OLD"]}})
+    class Y:
+        def __init__(s, *ids): s.ids = ids
+        def recent(s, u): return [{"id": i, "snippet": {"title": "Same title", "tags": [publish.tag("p")]}} for i in s.ids]
+    assert publish.already(Y("OLD"), {"uploads": "u"}, "p", "Same title") is None and publish.already(Y("OLD", "NEW"), {"uploads": "u"}, "p", "Same title") == "NEW"
+    assert publish.due({"p": {"state": "held", "uploaded_at": "2020-01-01T00:00:00Z", "film": "1"}}, live=True) == (None, None)

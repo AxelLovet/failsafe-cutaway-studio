@@ -1,6 +1,6 @@
 {
  "subject": "Exit door panic bar latch",
- "state": "held",
+ "state": "working",
  "origin": "auto",
  "created": "2026-12-28 04:09",
  "resumes": 0,
@@ -16,9 +16,14 @@
    "https://idighardware.com/2009/05/how-it-all-began/"
   ]
  },
- "step": "done",
+ "step": "scenes",
  "updated": "2026-12-28 05:26",
- "ready_at": "2026-12-28T05:26:00Z",
- "film": "52219683186",
- "reason": "opening to be redone (owner, 2026-12-28)"
+ "reason": "",
+ "redo": {
+  "shots": [
+   "hook",
+   "close"
+  ],
+  "why": "Viewers swiped away: the film opened on a wide view. The opening is now an extreme close-up of one familiar object in action from the very first frame, and the last second of the close returns to that same close-up so that the loop is seamless."
+ }
 }

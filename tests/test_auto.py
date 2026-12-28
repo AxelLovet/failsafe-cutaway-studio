@@ -90,8 +90,20 @@ def test_earlier_episodes_pass_no_double_topic():
 
 def script():
     s = [{"id": i, "vo": " ".join(["plain"] * 11) + " end.", "claims": ["c"], "picture": "", "mood": "tense", "events": [{"name": "go", "word": "end"}], "sfx": [{"sound": "boom", "at": "go", "gain": .5}]} for i in ("hook", "b2", "c3", "d4", "e5", "f6", "close")]
+    s[0]["vo"] = " ".join(["plain"] * 9) + " end."
     return {"title": "A title that is long enough", "shots": s, "claims": [{"id": "c", "text": "t", "url": "https://a.org/x", "quote": "q"}, {"id": "d", "text": "t", "url": "https://b.org/x", "quote": "q"}], "description": "d", "hashtags": ["a"], "cover": ["ONE", "TWO"]}
 def test_last_line_must_be_finished(): S = script(); S["shots"][-1]["vo"] = S["shots"][-1]["vo"].replace("end.", "end when"); assert any("complete sentence" in e for e in author.script_errors(S))
+
+def test_the_opening_must_be_short():
+    S = script(); S["shots"][0]["vo"] = " ".join(["plain"] * 11) + " end."; assert any("first sentence" in e for e in author.script_errors(S))
+    S = script(); S["shots"][0]["vo"] = "Short start. " + " ".join(["plain"] * 15) + " end."; assert any("hook narration" in e for e in author.script_errors(S))
+
+def test_redo_rebuilds_only_the_shots_asked_for_and_only_once(lab, monkeypatch):
+    episode(lab, "ep", redo={"shots": ["hook"], "why": "dull"}); seen = []
+    monkeypatch.setattr(author, "repair", lambda pid, code, D, im, shots, ok: seen.append(([d["shot"] for d in D], ok)) or "new"); monkeypatch.setattr(author, "store", lambda p, c: None)
+    assert author.redo("ep", "old", ["hook", "b", "close"]) == ("new", ["b", "close"]) and seen == [(["hook"], ["b", "close"])]
+    assert author.redo("ep", "new", ["hook", "b", "close"]) == ("new", ["b", "close"]) and len(seen) == 1
+    episode(lab, "plain"); assert author.redo("plain", "x", ["hook"]) == ("x", [])
 
 def test_script_rules():
     assert author.script_errors(script()) == []

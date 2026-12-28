@@ -25,16 +25,44 @@
   {
    "id": "hook",
    "pad": 0.35,
-   "estimate": 4.94,
+   "estimate": 4.2,
    "vo": {
-    "en": "This exit door is locked. Bump it from inside, and it opens."
+    "en": "This door is locked. Your hip can still open it."
    },
    "claims": [
     "c1",
     "c2",
     "c3"
    ],
-   "picture": "Close view of a dark petrol hallway door with a wide vermilion bar at waist height. A calm big-headed vinyl figure bumps it with a hip. The bar dips, the door swings outward and warm amber light spills in."
+   "picture": "Extreme close-up of ONE wide VERMILION push bar on a dark petrol exit door, crossing the whole frame width. From the first frame a hip in a yellow coat swings in and slams the bar: the bar dips, the latch bolt beside it snaps back out of the metal frame and the door edge bursts open with a blade of warm amber light. Only the hip and coat are seen, no whole figure, no room."
+  },
+  {
+   "id": "press",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Press it, and hidden levers pull the latch back."
+   },
+   "claims": [
+    "c2",
+    "c16",
+    "c17"
+   ],
+   "picture": "Macro doll's-house cutaway of the door. A round toy hand presses the vermilion bar. Vermilion bent levers pivot inside a small open case and draw the vermilion latch bolt back out of the frame, compressing a metal spring."
+  },
+  {
+   "id": "rods",
+   "pad": 0.35,
+   "estimate": 6.43,
+   "vo": {
+    "en": "On some doors, that same push moves long rods, freeing latches at the top and bottom."
+   },
+   "claims": [
+    "c8",
+    "c9",
+    "c18"
+   ],
+   "picture": "Full-height cutaway of the door, starting close on the vermilion bar as a toy hand pushes it in. The camera follows that motion from the bar's linkage into the long vermilion rods: up one rod as the top latch slips free of the frame, then down the other. The shot ends close on the bottom latch slipping free of the floor."
   },
   {
    "id": "fire",
@@ -67,34 +95,6 @@
    "picture": "A workbench in warm amber light where two big-headed vinyl inventors fit a vermilion crossbar onto a small model door. One taps the bar lightly and the little door pops open."
   },
   {
-   "id": "press",
-   "pad": 0.35,
-   "estimate": 3.83,
-   "vo": {
-    "en": "Press it, and hidden levers pull the latch back."
-   },
-   "claims": [
-    "c2",
-    "c16",
-    "c17"
-   ],
-   "picture": "Macro doll's-house cutaway of the door. A round toy hand presses the vermilion bar. Vermilion bent levers pivot inside a small open case and draw the vermilion latch bolt back out of the frame, compressing a metal spring."
-  },
-  {
-   "id": "rods",
-   "pad": 0.35,
-   "estimate": 6.43,
-   "vo": {
-    "en": "On some doors, that same push moves long rods, freeing latches at the top and bottom."
-   },
-   "claims": [
-    "c8",
-    "c9",
-    "c18"
-   ],
-   "picture": "Full-height cutaway of the door, starting close on the vermilion bar as a toy hand pushes it in. The camera follows that motion from the bar's linkage into the long vermilion rods: up one rod as the top latch slips free of the frame, then down the other. The shot ends close on the bottom latch slipping free of the floor."
-  },
-  {
    "id": "force",
    "pad": 0.35,
    "estimate": 6.06,
@@ -118,7 +118,7 @@
     "c3",
     "c5"
    ],
-   "picture": "Wide cutaway of the whole doorway, seen side-on with the door in the middle so both sides are clearly visible side by side. On the outside, one figure stands stopped at the shut door. On the inside, another figure presses the vermilion bar, the door swings open and that figure walks out into amber light."
+   "picture": "Side-on cutaway of the doorway, both sides visible: outside, one figure stands stopped at the shut door; inside, another figure presses the VERMILION bar and the door swings open into amber light. In the last second the camera glides into the exact extreme close-up of the VERMILION bar from the opening, the door shut again."
   }
  ],
  "claims": {

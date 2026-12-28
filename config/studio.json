@@ -20,7 +20,7 @@
     "max_wait_s": 28800,
     "max_calls_per_episode": 80
   },
-  "auto": {"min_words": 80, "max_words": 130, "min_s": 28, "max_s": 58, "script_rounds": 8, "still_rounds": 6, "draft_rounds": 2, "max_topics": 3, "max_resumes": 3},
+  "auto": {"min_words": 65, "max_words": 104, "min_s": 26, "max_s": 42, "script_rounds": 8, "still_rounds": 6, "draft_rounds": 2, "max_topics": 3, "max_resumes": 3},
   "publishing": {"enabled": false, "note": "Requires explicit owner approval. No publisher is implemented."},
   "render": {"width": 1080, "height": 1920, "fps": 24, "samples": 16}
 }

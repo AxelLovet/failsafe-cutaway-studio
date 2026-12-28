@@ -90,7 +90,8 @@ def connect():
 
 def already(y, c, pid, title):
     """The film if the channel already has it, whatever happened to our notes."""
-    return next((v["id"] for v in y.recent(c["uploads"]) if tag(pid) in v["snippet"].get("tags", []) or v["snippet"]["title"].strip().lower() == title.strip().lower()), None)
+    old = episodes().get(pid, {}).get("replaces", [])      # earlier cuts the owner had redone: they stay private and are never released
+    return next((v["id"] for v in y.recent(c["uploads"]) if v["id"] not in old and (tag(pid) in v["snippet"].get("tags", []) or v["snippet"]["title"].strip().lower() == title.strip().lower())), None)
 
 def upload(y, c, pid, folder):
     M = read(folder / "metadata.json", None); others = [p for p, s in episodes().items() if p != pid and s.get("fingerprint") == M["fingerprint"]]
