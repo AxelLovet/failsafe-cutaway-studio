@@ -9,6 +9,8 @@
   "early_min": 35,
   "late_min": 90,
   "trial_h": 48,
+  "min_stock": 2,
+  "refill_h": 1.5,
   "max_waiting": 4,
   "alert_after_failures": 3,
   "alert_after_idle_h": 48

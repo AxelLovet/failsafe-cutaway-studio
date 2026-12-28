@@ -140,3 +140,9 @@ def test_a_full_day_brings_out_four_films_at_their_hours(yt, monkeypatch):
     monkeypatch.setattr(publish.time, "sleep", nap); [yt.add(f"e{i}", str(i)) for i in range(6)]; yt.clock = datetime(2027, 1, 9, 23, 10, tzinfo=timezone.utc); end = yt.clock + timedelta(days=1)
     while yt.clock < end: yt.go(); yt.clock += timedelta(minutes=29)
     assert sorted(s["published_at"][11:16] for s in publish.episodes().values() if s.get("published_at")) == ["05:30", "11:30", "16:30", "20:30"]
+
+def test_production_follows_the_stock(yt):
+    def last(h): publish.write(yt.dir / ".last-start.json", {"at": (yt.clock - timedelta(hours=h)).strftime("%Y-%m-%dT%H:%M:%SZ")}); return publish.produce_now()
+    assert not last(1.4) and last(1.6); yt.add("aaa"); assert last(1.6)                        # empty or one film: refill at once
+    yt.add("bbb"); assert publish.stock() == 2 and not last(5.5) and last(5.7)                 # enough: normal rhythm
+    publish.update("bbb", state="published"); assert last(1.6); publish.write(yt.dir / ".health.json", {"failures": 1}); assert not last(1.6) and last(5.7)      # a fault slows it down

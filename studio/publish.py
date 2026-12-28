@@ -55,8 +55,11 @@ def adjust():
     q = None if paused() else next_pace(p, episodes(), read(HEALTH(), {}))
     if q: write(PACE(), q); save(); print(f"[pace] {p['per_day']} -> {q['per_day']} a day: {q['why']}", flush=True)
 def produce_now():
-    """Is it time to start another film?"""
-    last = read(PROD / ".last-start.json", {}).get("at"); return not last or age_h(last) >= 24 / pace()["per_day"] - .4
+    """Is it time to start another film? Below min_stock finished films, at once after the previous one; otherwise at the publishing rhythm.
+    After a failure the slow rhythm applies, so that a persistent fault cannot eat the agent quota."""
+    last = read(PROD / ".last-start.json", {}).get("at"); low = stock() < RULES["min_stock"] and not read(HEALTH(), {}).get("failures")
+    return not last or age_h(last) >= (RULES["refill_h"] if low else 24 / pace()["per_day"] - .4)
+def stock(): return sum(s["state"] in ("ready", "uploaded") and bool(s.get("film")) for s in episodes().values())
 
 HEALTH = lambda: PROD / ".health.json"
 def trouble(kind, msg, at_once=False):
@@ -203,7 +206,7 @@ if __name__ == "__main__":
     elif cmd == "time": sys.exit(0 if produce_now() else 1)
     elif cmd == "started": write(PROD / ".last-start.json", {"at": sys.argv[2]})
     elif cmd == "unfinished": sys.exit(0 if any(s["state"] == "working" and s.get("step") in ("final", "deliver") for s in episodes().values()) else 1)      # only the film is missing: no agent needed
-    elif cmd == "enough": sys.exit(0 if sum(s["state"] in ("ready", "uploaded") and bool(s.get("film")) for s in episodes().values()) >= RULES["max_waiting"] else 1)
+    elif cmd == "enough": sys.exit(0 if stock() >= RULES["max_waiting"] else 1)
     elif cmd == "hello": notify("Vidéos publiées", "ceci est un test de notification du studio. Vous recevrez un message comme celui-ci à chaque vidéo publiée.")
     elif cmd == "ok": healthy()
     elif cmd == "failed": trouble("Production interrompue", " ".join(sys.argv[2:]) or "voir le journal du passage")
