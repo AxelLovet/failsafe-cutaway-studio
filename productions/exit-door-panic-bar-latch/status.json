@@ -1,0 +1,21 @@
+{
+ "subject": "Exit door panic bar latch",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-28 04:09",
+ "resumes": 0,
+ "topic": {
+  "subject": "Exit door panic bar latch",
+  "mechanism": "A waist-high bar pivots on levers and pulls spring-loaded latch bolts out of the frame, or rods out of the floor and ceiling. The outward-swinging door then opens. Outside entry stays locked. Red part: the push bar and its latch linkage.",
+  "danger": "A frightened crowd presses against a door that will not open.",
+  "true_story": "After the 1903 Iroquois Theatre fire in Chicago, where hundreds died and door latches were hard to open, Carl Prinzler worked with Henry DuPont on the Von Duprin exit bar. A UK panic bolt had already been patented by Robert Briggs in 1892.",
+  "why_it_works_on_screen": "Counter-intuitive fact: the door stays locked to people outside, yet anyone inside opens it just by bumping into it, with no key or know-how. One push moves bar, rods and bolts in a clear chain. Show the crowd as calm vinyl figures and stop before any crush.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Crash_bar",
+   "https://indyencyclopedia.org/panic-bar/",
+   "https://idighardware.com/2009/05/how-it-all-began/"
+  ]
+ },
+ "step": "final",
+ "updated": "2026-12-28 04:56"
+}

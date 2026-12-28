@@ -1,0 +1,270 @@
+{
+ "id": "exit-door-panic-bar-latch",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "This Exit Door Is Locked. So Why Does It Open?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "LOCKED?",
+    "JUST PUSH"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "This exit door is locked. Bump it from inside, and it opens."
+   },
+   "claims": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "picture": "Close view of a dark petrol hallway door with a wide vermilion bar at waist height. A calm big-headed vinyl figure bumps it with a hip. The bar dips, the door swings outward and warm amber light spills in."
+  },
+  {
+   "id": "fire",
+   "pad": 0.35,
+   "estimate": 8.28,
+   "vo": {
+    "en": "In nineteen oh three, Chicago's Iroquois Theatre burned, and hundreds died. Some people found exits but couldn't open the unfamiliar latches."
+   },
+   "claims": [
+    "c11",
+    "c14",
+    "c15"
+   ],
+   "picture": "A quiet, unlit miniature theatre front under one amber lamp, with no flames. The view moves inside to a plain shut door with a small odd lever latch. A few calm vinyl figures stand near it, one puzzling over the lever, never touching or falling. The shot cuts before any crush."
+  },
+  {
+   "id": "inventors",
+   "pad": 0.35,
+   "estimate": 6.8,
+   "vo": {
+    "en": "Afterward, Carl Prinzler and Henry DuPont designed a way out nobody had to figure out: just push."
+   },
+   "claims": [
+    "c11",
+    "c12",
+    "c13",
+    "c6",
+    "c14"
+   ],
+   "picture": "A workbench in warm amber light where two big-headed vinyl inventors fit a vermilion crossbar onto a small model door. One taps the bar lightly and the little door pops open."
+  },
+  {
+   "id": "press",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Press it, and hidden levers pull the latch back."
+   },
+   "claims": [
+    "c2",
+    "c16",
+    "c17"
+   ],
+   "picture": "Macro doll's-house cutaway of the door. A round toy hand presses the vermilion bar. Vermilion bent levers pivot inside a small open case and draw the vermilion latch bolt back out of the frame, compressing a metal spring."
+  },
+  {
+   "id": "rods",
+   "pad": 0.35,
+   "estimate": 6.43,
+   "vo": {
+    "en": "On some doors, that same push moves long rods, freeing latches at the top and bottom."
+   },
+   "claims": [
+    "c8",
+    "c9",
+    "c18"
+   ],
+   "picture": "Full-height cutaway of the door, starting close on the vermilion bar as a toy hand pushes it in. The camera follows that motion from the bar's linkage into the long vermilion rods: up one rod as the top latch slips free of the frame, then down the other. The shot ends close on the bottom latch slipping free of the floor."
+  },
+  {
+   "id": "force",
+   "pad": 0.35,
+   "estimate": 6.06,
+   "vo": {
+    "en": "Freeing that latch can't take more than fifteen pounds of push, under model building codes."
+   },
+   "claims": [
+    "c19"
+   ],
+   "picture": "Close side view of the door. A small vinyl figure rests one hand on the vermilion bar beside a toy spring scale whose needle climbs only a little way to a marked line. The bar dips and the latch clicks back."
+  },
+  {
+   "id": "close",
+   "pad": 1.6,
+   "estimate": 5.31,
+   "vo": {
+    "en": "So the door that keeps strangers out never needs to keep you in."
+   },
+   "claims": [
+    "c2",
+    "c3",
+    "c5"
+   ],
+   "picture": "Wide cutaway of the whole doorway, seen side-on with the door in the middle so both sides are clearly visible side by side. On the outside, one figure stands stopped at the shut door. On the inside, another figure presses the vermilion bar, the door swings open and that figure walks out into amber light."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "A crash bar is a spring-loaded horizontal metal bar fixed to a door.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crash_bar"
+   ],
+   "quote": "The device consists of a spring-loaded metal bar which is fixed horizontally to a door",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "Pressing the bar unlatches the door so occupants can leave.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crash_bar"
+   ],
+   "quote": "Depressing the bar unlatches the door, allowing occupants to quickly leave the building.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "A panic bar that locks only from the outside is permitted on exit discharge doors.",
+   "sources": [
+    "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.36"
+   ],
+   "quote": "A device such as a panic bar that locks only from the outside is permitted on exit discharge doors.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "Employees must be able to open an exit route door from inside without keys, tools or special knowledge.",
+   "sources": [
+    "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.36"
+   ],
+   "quote": "Employees must be able to open an exit route door from the inside at all times without keys, tools, or special knowledge.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "The bar is mounted waist high, and light pressure unlatches a locked door.",
+   "sources": [
+    "https://indyencyclopedia.org/panic-bar/"
+   ],
+   "quote": "Mounted waist high from the ground, light pressure to the panic bar would unlatch a bolt and pop open a locked door.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "Latches are connected to an operating unit by vertical rods.",
+   "sources": [
+    "https://patents.google.com/patent/US4295673"
+   ],
+   "quote": "connected to an operating unit by vertically extending rods",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "Such a device includes top and bottom latches.",
+   "sources": [
+    "https://patents.google.com/patent/US4295673"
+   ],
+   "quote": "top and bottom latches mounted near the beveled or free side edge of the door",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "The idea for the panic bar followed the 1903 Iroquois Theatre fire in Chicago, which killed hundreds.",
+   "sources": [
+    "https://indyencyclopedia.org/panic-bar/"
+   ],
+   "quote": "developed the idea for the panic bar after a fire killed 596 people at Chicago's Iroquois Theatre on December 30, 1903.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "The design work was done with Henry DuPont, an architectural engineer.",
+   "sources": [
+    "https://indyencyclopedia.org/panic-bar/"
+   ],
+   "quote": "Working with his neighbor Henry DuPont, an architectural engineer, the two men set out to design",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c13": {
+   "text": "Prinzler and DuPont made and sold the patented exit device with Vonnegut Hardware.",
+   "sources": [
+    "https://indyencyclopedia.org/panic-bar/"
+   ],
+   "quote": "Prinzler and DuPont partnered with Vonnegut Hardware Company to manufacture, market, and distribute the patented device",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c14": {
+   "text": "At the Iroquois Theatre, some people could not open the unfamiliar bascule locks.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iroquois_Theatre_fire"
+   ],
+   "quote": "could not open the unfamiliar bascule locks",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c15": {
+   "text": "Some exit doors used a European latch unfamiliar to many people.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iroquois_Theatre_fire"
+   ],
+   "quote": "others employed a bascule-type European latch unfamiliar to many people",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c16": {
+   "text": "In a patented design, the push bar's inward movement is transmitted through bell cranks, a kind of lever.",
+   "sources": [
+    "https://patents.google.com/patent/US4167280"
+   ],
+   "quote": "inward movement of the push bar 12 is transmitted through bell cranks",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c17": {
+   "text": "That design moves the latch bolt toward its retracted position.",
+   "sources": [
+    "https://patents.google.com/patent/US4167280"
+   ],
+   "quote": "to move the latch bolt toward its retracted position",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c18": {
+   "text": "In a vertical rod design, the top and bottom latches are released by the movement of the rods.",
+   "sources": [
+    "https://patents.google.com/patent/US4295673"
+   ],
+   "quote": "The top and bottom latch units 20 and 22 are released by the upward movement of the rods",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c19": {
+   "text": "Under the model codes, a force of fifteen pounds on the bar must release the latch.",
+   "sources": [
+    "https://idighardware.com/panic-hardware/"
+   ],
+   "quote": "a force of 15 pounds applied to the touch-pad or cross-bar must release the latch.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}
