@@ -1,6 +1,6 @@
 {
  "subject": "Exit door panic bar latch",
- "state": "ready",
+ "state": "held",
  "origin": "auto",
  "created": "2026-12-28 04:09",
  "resumes": 0,
@@ -19,5 +19,6 @@
  "step": "done",
  "updated": "2026-12-28 05:26",
  "ready_at": "2026-12-28T05:26:00Z",
- "film": "52219683186"
+ "film": "52219683186",
+ "reason": "opening to be redone (owner, 2026-12-28)"
 }
