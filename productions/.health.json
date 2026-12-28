@@ -1,4 +1,8 @@
 {
- "failures": 0,
- "events": []
+ "failures": 1,
+ "events": [
+  "2026-12-28T16:31:03Z"
+ ],
+ "last": "2026-12-28T16:31:03Z Vidéos refusées par YouTube: deux refus récents, dernier : exit-door-panic-bar-latch (YouTube kept the video private)",
+ "alerted": "2026-12-28T16:31:04Z"
 }
