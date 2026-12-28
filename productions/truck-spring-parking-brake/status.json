@@ -1,6 +1,6 @@
 {
  "subject": "Truck Spring Parking Brake",
- "state": "ready",
+ "state": "working",
  "origin": "auto",
  "created": "2026-12-27 21:27",
  "resumes": 0,
@@ -15,9 +15,8 @@
    "https://en.wikipedia.org/wiki/Air_brake_(road_vehicle)"
   ]
  },
- "step": "done",
+ "step": "final",
  "updated": "2026-12-27 23:41",
  "reason": "",
- "ready_at": "2026-12-27T23:41:28Z",
- "film": "52181275385"
+ "ready_at": "2026-12-27T23:41:28Z"
 }
