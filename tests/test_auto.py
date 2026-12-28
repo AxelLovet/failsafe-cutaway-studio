@@ -91,6 +91,8 @@ def test_earlier_episodes_pass_no_double_topic():
 def script():
     s = [{"id": i, "vo": " ".join(["plain"] * 11) + " end.", "claims": ["c"], "picture": "", "mood": "tense", "events": [{"name": "go", "word": "end"}], "sfx": [{"sound": "boom", "at": "go", "gain": .5}]} for i in ("hook", "b2", "c3", "d4", "e5", "f6", "close")]
     return {"title": "A title that is long enough", "shots": s, "claims": [{"id": "c", "text": "t", "url": "https://a.org/x", "quote": "q"}, {"id": "d", "text": "t", "url": "https://b.org/x", "quote": "q"}], "description": "d", "hashtags": ["a"], "cover": ["ONE", "TWO"]}
+def test_last_line_must_be_finished(): S = script(); S["shots"][-1]["vo"] = S["shots"][-1]["vo"].replace("end.", "end when"); assert any("complete sentence" in e for e in author.script_errors(S))
+
 def test_script_rules():
     assert author.script_errors(script()) == []
     S = script(); S["shots"][1].update(vo="It weighs forty tons & 3 more.", claims=[]); S["shots"][2]["events"][0]["word"] = "absent"; S["shots"][3]["claims"] = ["ghost"]; S["claims"].pop(); E = " ".join(author.script_errors(S))

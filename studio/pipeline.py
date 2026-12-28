@@ -97,9 +97,9 @@ def produce(pid, draft=False, workers=2):
     return outs
 
 def time_shots(pid):
-    """Shot lengths for the machines that render, if the draft's file was lost with an old cache."""
+    """Shot lengths for the machines that render, always from the current script: a corrected pause must reach them too."""
     f = DATA / "cache" / pid / "timeline.json"; f.parent.mkdir(parents=True, exist_ok=True)
-    if not f.exists(): f.write_text(json.dumps(audio.timeline(pid), indent=1))
+    f.write_text(json.dumps(audio.timeline(pid), indent=1))
 
 def shot_dir(pid, s, tag, pc, smp):
     """Where the frames of a shot live; the name is a fingerprint of everything that shapes the picture, equal on every machine."""
