@@ -1,6 +1,6 @@
 {
  "subject": "Exit door panic bar latch",
- "state": "working",
+ "state": "ready",
  "origin": "auto",
  "created": "2026-12-28 04:09",
  "resumes": 0,
@@ -16,6 +16,8 @@
    "https://idighardware.com/2009/05/how-it-all-began/"
   ]
  },
- "step": "final",
- "updated": "2026-12-28 04:56"
+ "step": "done",
+ "updated": "2026-12-28 05:26",
+ "ready_at": "2026-12-28T05:26:00Z",
+ "film": "52219683186"
 }
