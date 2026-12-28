@@ -1,6 +1,6 @@
 {
  "subject": "Soda bottle cap slits",
- "state": "working",
+ "state": "ready",
  "origin": "auto",
  "created": "2026-12-28 17:01",
  "resumes": 0,
@@ -15,6 +15,8 @@
    "https://patents.google.com/patent/US6202871"
   ]
  },
- "step": "final",
- "updated": "2026-12-28 18:33"
+ "step": "done",
+ "updated": "2026-12-28 19:35",
+ "ready_at": "2026-12-28T19:35:11Z",
+ "film": "52342189346"
 }
