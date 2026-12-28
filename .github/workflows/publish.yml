@@ -19,6 +19,7 @@ jobs:
         with: {ref: main}
       - id: plan
         run: |
+          python3 -m studio.publish pace || true
           p=$(python3 -m studio.publish plan); echo "$p"
           for k in act pid run; do echo "$k=$(echo "$p" | python3 -c "import json,sys; print(json.load(sys.stdin)['$k'])")" >> "$GITHUB_OUTPUT"; done
           echo "day=$(date -u +%F)" >> "$GITHUB_OUTPUT"

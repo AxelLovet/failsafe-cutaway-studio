@@ -36,20 +36,42 @@ def notify(title, text):
     if n: gh("issue", "comment", str(n), "--body", text)
     else: gh("issue", "create", "--title", title, "--body", text)
 
+# ---------------------------------------------------------------- pace: the owner's rule of 2026-12-28, applied without anyone
+PACE = lambda: PROD / ".pace.json"
+def pace():
+    """Films per day now. 4 to start; 5 after two good days; one step down when things break, and no second climb without the owner."""
+    return read(PACE(), {"per_day": RULES["start_per_day"], "ceiling": RULES["max_per_day"], "since": None, "why": "départ"})
+def next_pace(p, E, h):
+    """The new pace, or None. Good: nearly every planned film came out and no lasting trouble. Broken: 3 failures within 24 h, an open alert, or a 5-a-day trial that does not deliver."""
+    n, since = p["per_day"], age_h(p["since"]); recent = [t for t in h.get("events", []) if age_h(t) < min(24, since)]; out = sum(age_h(s["published_at"]) < RULES["trial_h"] for s in E.values() if s.get("published_at")); want = n * RULES["trial_h"] / 24
+    to = lambda k, why, top: {"per_day": k, "ceiling": top, "since": stamp(), "why": why}; alert = bool(h.get("alerted")) and age_h(h["alerted"]) <= since
+    if (len(recent) >= 3 or alert) and n > RULES["min_per_day"]: return to(n - 1, f"{len(recent)} échecs en 24 h" if len(recent) >= 3 else "alerte en cours", n - 1)
+    if since < RULES["trial_h"]: return None
+    if n > RULES["start_per_day"] and out < .8 * want: return to(n - 1, f"{out} vidéos en 48 h pour {want:.0f} prévues", n - 1)
+    if n < p["ceiling"] and not recent and out >= .85 * want: return to(n + 1, f"{out} vidéos en 48 h sans incident", p["ceiling"])
+def adjust():
+    p = pace()
+    if not p["since"]: write(PACE(), {**p, "since": stamp()}); save(); return
+    q = None if paused() else next_pace(p, episodes(), read(HEALTH(), {}))
+    if q: write(PACE(), q); save(); print(f"[pace] {p['per_day']} -> {q['per_day']} a day: {q['why']}", flush=True)
+def produce_now():
+    """Is it time to start another film?"""
+    last = read(PROD / ".last-start.json", {}).get("at"); return not last or age_h(last) >= 24 / pace()["per_day"] - .4
+
 HEALTH = lambda: PROD / ".health.json"
 def trouble(kind, msg, at_once=False):
     """Count failures; tell the owner once when it lasts, not at every attempt."""
-    h = read(HEALTH(), {}); h.update(failures=h.get("failures", 0) + 1, last=f"{stamp()} {kind}: {msg}"[:400])
+    h = read(HEALTH(), {}); h.update(failures=h.get("failures", 0) + 1, events=[*h.get("events", []), stamp()][-20:], last=f"{stamp()} {kind}: {msg}"[:400])
     if (at_once or h["failures"] >= RULES["alert_after_failures"]) and not h.get("alerted"): notify("Alertes du studio", f"le studio a besoin de vous.\n\n**{kind}** : {msg[:500]}\n\nRien d'autre ne sera signalé tant que ce problème dure."); h["alerted"] = stamp()
     write(HEALTH(), h); save()
 def healthy():
-    if read(HEALTH(), {}).get("failures"): write(HEALTH(), {"failures": 0}); save()
+    if read(HEALTH(), {}).get("failures"): write(HEALTH(), {"failures": 0, "events": read(HEALTH(), {}).get("events", [])}); save()
 
 # ---------------------------------------------------------------- what is due
 def due(E, live=None):
     """(action, episode): release an uploaded film when the rhythm allows it, otherwise prepare the next one."""
-    live = RULES["live"] if live is None else live; out = [s["published_at"] for s in E.values() if s.get("published_at")]
-    slot = live and sum(age_h(t) < 23.5 for t in out) < RULES["per_day"] and all(age_h(t) >= RULES["min_gap_h"] for t in out)
+    live = RULES["live"] if live is None else live; n = pace()["per_day"]; out = [s["published_at"] for s in E.values() if s.get("published_at")]
+    slot = live and sum(age_h(t) < 23.5 for t in out) < n and all(age_h(t) >= RULES["gap_h"][str(n)] for t in out)
     up = sorted((s["uploaded_at"], p) for p, s in E.items() if s["state"] == "uploaded"); ready = sorted((s.get("updated", ""), p) for p, s in E.items() if s["state"] == "ready" and s.get("film") and age_h(s.get("retry_after", "2000-01-01T00:00:00Z")) >= 0)
     if up and slot: return "release", up[0][1]
     if ready and not up: return "upload", ready[0][1]      # one private film waits at a time
@@ -161,6 +183,9 @@ if __name__ == "__main__":
         act, pid = (None, None) if paused() else due(episodes()); print(json.dumps({"act": act or "", "pid": pid or "", "run": str(episodes()[pid].get("film", "")) if act == "upload" else ""}))
     elif cmd == "run": run(Path(sys.argv[2]))
     elif cmd == "watchdog": watchdog()
+    elif cmd == "pace": adjust()
+    elif cmd == "time": sys.exit(0 if produce_now() else 1)
+    elif cmd == "started": write(PROD / ".last-start.json", {"at": sys.argv[2]})
     elif cmd == "unfinished": sys.exit(0 if any(s["state"] == "working" and s.get("step") in ("final", "deliver") for s in episodes().values()) else 1)      # only the film is missing: no agent needed
     elif cmd == "enough": sys.exit(0 if sum(s["state"] in ("ready", "uploaded") and bool(s.get("film")) for s in episodes().values()) >= RULES["max_waiting"] else 1)
     elif cmd == "hello": notify("Vidéos publiées", "ceci est un test de notification du studio. Vous recevrez un message comme celui-ci à chaque vidéo publiée.")

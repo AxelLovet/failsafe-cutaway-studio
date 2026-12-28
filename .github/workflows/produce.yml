@@ -3,7 +3,7 @@
 name: produce
 on:
   schedule:
-    - cron: '17,47 * * * *'      # a look every half hour; one production per 8-hour slot (06:00, 14:00, 22:00 UTC)
+    - cron: '17,47 * * * *'      # a look every half hour; studio.publish decides whether it is time
   workflow_dispatch:
     inputs: {auto: {description: 'Réservé au battement : ne produit que si le créneau est libre', type: boolean, default: false}}
   push:
@@ -28,8 +28,7 @@ jobs:
           python3 -m studio.publish watchdog || true
           if python3 -m studio.publish unfinished; then echo "go=yes" >> "$GITHUB_OUTPUT"; exit 0; fi
           if python3 -m studio.publish enough; then echo "enough films are waiting"; exit 0; fi
-          slot=$(( ($(date +%s) - 21600) / 28800 )); last=$(cat productions/.last-slot 2>/dev/null || echo 0)
-          if { [ "${{ github.event_name }}" != schedule ] && [ "${{ inputs.auto }}" != true ]; } || [ "$slot" -gt "$last" ]; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "slot $slot already served"; fi
+          if { [ "${{ github.event_name }}" != schedule ] && [ "${{ inputs.auto }}" != true ]; } || python3 -m studio.publish time; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "not yet time for another film"; fi
   author:
     continue-on-error: true      # GitHub would send an e-mail for every red run; lasting trouble is reported by studio.publish
     needs: gate
@@ -52,9 +51,10 @@ jobs:
         id: run
         env: {CLAUDE_CODE_OAUTH_TOKEN: "${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}"}
         run: |
+          began=$(date -u +%Y-%m-%dT%H:%M:%SZ); only_film=no; if python -m studio.publish unfinished; then only_film=yes; fi
           code=0; python -m studio.auto --stage author || code=$?
-          # a postponed production leaves its slot open, so the next look tries again; a failure does not, to protect the quota
-          [ $code = 4 ] || echo $(( ($(date +%s) - 21600) / 28800 )) > productions/.last-slot
+          # a postponed production is not counted, so the next look tries again; a failure does not, to protect the quota
+          [ $code = 4 ] || [ $only_film = yes ] || python -m studio.publish started "$began"
           case $code in
             0) echo "state=ready" >> "$GITHUB_OUTPUT";;
             4) echo "state=postponed" >> "$GITHUB_OUTPUT"; echo "::notice::Agent quota or sign-in missing: production postponed to the next run";;

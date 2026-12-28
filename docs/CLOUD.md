@@ -1,6 +1,6 @@
 # Production dans le cloud
 
-Dépôt public `AxelLovet/failsafe-cutaway-studio`, workflow `produce`, sans aucun ordinateur personnel : une production par créneau de 8 h (à partir de 06 h, 14 h et 22 h UTC). Un contrôle a lieu toutes les 30 min, car GitHub peut retarder ou sauter un déclenchement ; un créneau n'est jamais produit deux fois.
+Dépôt public `AxelLovet/failsafe-cutaway-studio`, workflow `produce`, sans aucun ordinateur personnel : autant de productions par jour que la cadence. Un contrôle a lieu toutes les 30 min, car GitHub peut retarder ou sauter un déclenchement ; une production n'est jamais lancée deux fois.
 
 ```
 author (1 machine)  sujet, scénario, scènes, brouillon critiqué   -> état dans Git, mémoire en cache
@@ -29,7 +29,9 @@ finish (1 machine)  montage, 15 mesures, dossier ready/           -> artefact «
 Les horaires de GitHub se sont révélés peu fiables (aucun déclenchement en 3 h le 27.12.2026). Le workflow `battement` attend 30 min sur le minuteur de l'environnement `attente`, sans occuper de machine, réveille production et publication, puis se relance. L'horaire GitHub ne sert qu'à le ranimer.
 
 ## Publication (`studio/publish.py`)
-`ready` -> envoi privé (`uploaded`) -> traitement YouTube terminé -> public (`published`), avec la bonne chaîne vérifiée à chaque passage. Chaque étape est enregistrée dans Git avant la suivante ; une étiquette cachée permet de reconnaître une vidéo déjà envoyée si nos notes sont perdues. Réglages : `config/publishing.json` (activée, 3 par jour au plus, 8 h entre deux, 4 films d'avance au plus).
+`ready` -> envoi privé (`uploaded`) -> traitement YouTube terminé -> public (`published`), avec la bonne chaîne vérifiée à chaque passage. Chaque étape est enregistrée dans Git avant la suivante ; une étiquette cachée permet de reconnaître une vidéo déjà envoyée si nos notes sont perdues. Réglages : `config/publishing.json` (activée, 4 films d'avance au plus).
+
+**Cadence automatique** (règle du propriétaire, 28.12.2026 ; état dans `productions/.pace.json`) : 4 par jour. Après 48 h avec au moins 7 vidéos publiées et aucun échec récent : 5. À 5, retour à 4 si le studio échoue 3 fois en 24 h, si une alerte est ouverte ou s'il sort moins de 8 vidéos en 48 h. À 4, mêmes pannes : 3. Pas de nouvelle montée après une descente sans décision du propriétaire.
 
 - Panne réseau : l'envoi reprend où il s'était arrêté. Quota YouTube atteint : reporté sans bruit. Vidéo refusée : laissée de côté, la suivante passe.
 - Notifications : ticket GitHub « Vidéos publiées » (lien à chaque publication) et « Alertes du studio » (connexion perdue tout de suite ; autre panne après 3 échecs ; aucun film depuis 48 h).

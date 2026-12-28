@@ -96,6 +96,16 @@ def test_rhythm(yt, monkeypatch):
     yt.go(); yt.go(); assert [yt.state(p)["state"] for p in ("aaa", "bbb", "ccc")] == ["published", "uploaded", "ready"]      # gap respected, one film waits privately
     publish.update("aaa", published_at="2020-01-01T00:00:00Z"); yt.go(); assert yt.state("bbb")["state"] == "published"
 
+def test_pace_follows_the_owner_rule(yt):
+    from datetime import timedelta
+    ago = lambda h: (publish.now() - timedelta(hours=h)).strftime("%Y-%m-%dT%H:%M:%SZ"); E = lambda k: {str(i): {"state": "published", "published_at": ago(1 + i * 47 / max(1, k))} for i in range(k)}; P = lambda n, top, h: {"per_day": n, "ceiling": top, "since": ago(h)}; f = lambda *a: (lambda q: q and (q["per_day"], q["ceiling"]))(publish.next_pace(*a))
+    assert f(P(4, 5, 47), E(8), {}) is None and f(P(4, 5, 49), E(8), {}) == (5, 5)              # two good days: 5
+    assert f(P(4, 5, 49), E(5), {}) is None                                                   # not enough films: stay
+    assert f(P(5, 5, 49), E(10), {}) is None and f(P(5, 5, 49), E(7), {}) == (4, 4)            # trial kept, or given up
+    bad = {"events": [ago(1), ago(2), ago(3)]}; assert f(P(5, 5, 10), E(3), bad) == (4, 4) and f(P(4, 4, 10), E(3), bad) == (3, 3) and f(P(3, 3, 10), E(3), bad) is None
+    assert f(P(4, 4, 90), E(8), {}) is None                                                   # no second climb
+    assert f(P(4, 4, .5), E(3), bad) is None                                                  # old failures do not count twice
+
 def test_lessons_stay_silent_then_modest(tmp_path):
     v = lambda i, w: dict(subject=f"s{i}", views=1000, engagedViews=700, averageViewPercentage=w, keep_10pct=.9, keep_50pct=None, keep_95pct=.4, subscribersGained=3, likes=20, comments=1, shares=2); f = tmp_path / "s.json"
     f.write_text(json.dumps({"videos": [v(1, 50), v(2, 60)]})); assert publish.lessons(f) == ""; f.write_text(json.dumps({"videos": [v(1, 50), v(2, 90), v(3, 60)]})); t = publish.lessons(f); assert "weak hint" in t and t.index("s2") < t.index("s3") < t.index("s1")
