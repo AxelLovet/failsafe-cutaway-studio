@@ -1,6 +1,6 @@
 {
  "subject": "gas stove flame safety valve",
- "state": "working",
+ "state": "ready",
  "origin": "auto",
  "created": "2026-12-28 21:12",
  "resumes": 0,
@@ -16,6 +16,8 @@
    "https://www.miele.co.uk/support/customer-assistance/hob-1232/all/flame_is_extinguished-92667160203"
   ]
  },
- "step": "final",
- "updated": "2026-12-28 22:32"
+ "step": "done",
+ "updated": "2026-12-28 23:19",
+ "ready_at": "2026-12-28T23:19:34Z",
+ "film": "52389676662"
 }
