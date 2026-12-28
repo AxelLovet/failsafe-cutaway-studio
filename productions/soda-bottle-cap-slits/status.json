@@ -1,6 +1,6 @@
 {
  "subject": "Soda bottle cap slits",
- "state": "uploaded",
+ "state": "published",
  "origin": "auto",
  "created": "2026-12-28 17:01",
  "resumes": 0,
@@ -21,5 +21,6 @@
  "film": "52342189346",
  "youtube_id": "2crA4U8bzQ4",
  "uploaded_at": "2026-12-28T20:00:01Z",
- "fingerprint": "b566692b025cea15"
+ "fingerprint": "b566692b025cea15",
+ "published_at": "2026-12-28T20:30:02Z"
 }
