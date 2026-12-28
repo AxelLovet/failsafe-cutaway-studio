@@ -1,6 +1,6 @@
 {
  "subject": "Earthquake gas valve ball",
- "state": "ready",
+ "state": "uploaded",
  "origin": "auto",
  "created": "2026-12-27 22:14",
  "resumes": 0,
@@ -19,5 +19,8 @@
  "step": "done",
  "updated": "2026-12-28 03:24",
  "ready_at": "2026-12-28T03:24:36Z",
- "film": "52195092559"
+ "film": "52195092559",
+ "youtube_id": "RA3EoJ6SqPY",
+ "uploaded_at": "2026-12-28T03:50:01Z",
+ "fingerprint": "97c4b154bef8bb0c"
 }
