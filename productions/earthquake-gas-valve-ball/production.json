@@ -102,7 +102,7 @@
   },
   {
    "id": "close",
-   "pad": 0.35,
+   "pad": 1.6,
    "estimate": 8.28,
    "vo": {
     "en": "A pro checks every pipe for leaks, then nudges the ball back to wait for the next time the floor shakes."

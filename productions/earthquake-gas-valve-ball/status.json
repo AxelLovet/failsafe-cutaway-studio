@@ -1,6 +1,6 @@
 {
  "subject": "Earthquake gas valve ball",
- "state": "working",
+ "state": "ready",
  "origin": "auto",
  "created": "2026-12-27 22:14",
  "resumes": 0,
@@ -16,6 +16,8 @@
    "https://www.osti.gov/biblio/403466"
   ]
  },
- "step": "final",
- "updated": "2026-12-28 01:18"
+ "step": "done",
+ "updated": "2026-12-28 03:24",
+ "ready_at": "2026-12-28T03:24:36Z",
+ "film": "52195092559"
 }
