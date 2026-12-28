@@ -1,0 +1,231 @@
+{
+ "id": "soda-bottle-cap-slits",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Why does your soda bottle's thread have gaps?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "WHY THE",
+    "GAPS?"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "The gaps in your soda's thread protect your face."
+   },
+   "claims": [
+    "c1",
+    "c2"
+   ],
+   "picture": "Extreme macro of a toy-like bottle neck filling the frame, its cap already twisting. The ridged thread ring is cut by vertical slits glowing vermilion, and pale puffs of gas are shooting out of them from the first frame. The cap is cream, not red. Dark petrol background with warm amber rim light."
+  },
+  {
+   "id": "twist",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Start turning, and gas rushes out through those slits."
+   },
+   "claims": [
+    "c2",
+    "c3"
+   ],
+   "picture": "The cap splits open like a doll's house to show a section. A big-headed vinyl hand turns it a little. Streams of pale gas beads race down the vermilion slit channels from the bottle mouth and out below the cap."
+  },
+  {
+   "id": "hold",
+   "pad": 0.35,
+   "estimate": 2.72,
+   "vo": {
+    "en": "The remaining thread still holds on."
+   },
+   "claims": [
+    "c2",
+    "c3"
+   ],
+   "picture": "The camera pushes in on the same section to the cap's inner ridge, still hooked under the neck's cream thread segments. A soft amber light marks the contact while pale gas beads keep streaming past through the vermilion slits."
+  },
+  {
+   "id": "warm",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Leave soda in a sunny car, and pressure can pass six bar."
+   },
+   "claims": [
+    "c12"
+   ],
+   "picture": "A toy car seat seen close, with a soda bottle lying in a bright amber sunbeam through the window. The bottle's sides swell and tighten and bubbles crowd upward as the cream cap creaks on its neck. The neck is cut away just enough that the vermilion slits stay visible under the cap. Dark petrol car interior around it."
+  },
+  {
+   "id": "missile",
+   "pad": 0.35,
+   "estimate": 10.87,
+   "vo": {
+    "en": "On some nineteen seventies metal caps, one quarter twist could leave only about one turn holding. If it let go early, pressure could fire it like a missile."
+   },
+   "claims": [
+    "c6",
+    "c11",
+    "c13",
+    "c4",
+    "c5"
+   ],
+   "picture": "Large cutaway of an older plain silver metal twist cap with no slits, on a bottle neck. A hand gives it a quarter twist and the stacked turns of thread slide free, leaving a single turn catching, lit bright amber. That last turn slips, and the same silver cap lifts off in slow motion toward a big-headed vinyl figure. The shot freezes well short of the face as the figure leans back. No impact."
+  },
+  {
+   "id": "walker",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "In nineteen seventy-five, Rocco David Walker filed a patent for caps that vent early."
+   },
+   "claims": [
+    "c7",
+    "c13",
+    "c9",
+    "c10"
+   ],
+   "picture": "Warm lamp-lit drafting table. A big-headed vinyl inventor figure sets a filing folder beside an oversized silver cap model with small openings edged in vermilion. The figure turns the model gently and thin puffs of gas slip out of the openings while the cap stays seated."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.94,
+   "vo": {
+    "en": "So when you hear that hiss, thank the pieces that are missing."
+   },
+   "claims": [
+    "c2",
+    "c3"
+   ],
+   "picture": "Back to the macro of the bottle neck in a big-headed figure's hands. The cap turns and gas slips out of the vermilion slits. The camera pushes into the gaps in the thread until the frame matches the opening shot."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "Without venting, a bottle cap under pressure is a danger to the user and bystanders.",
+   "sources": [
+    "https://patents.google.com/patent/US4007848A/en"
+   ],
+   "quote": "The potential danger to the user and to bystanders is self-evident.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "Vent slots break the thread so gas escapes before the cap comes off the threads.",
+   "sources": [
+    "https://github.com/BelfrySCAD/BOSL2/wiki/bottlecaps.scad"
+   ],
+   "quote": "Vent slots interrupt the threads to allow gas to escape before the cap disengages from the threads.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "Vertical slots cut through the thread let gas out before the cap comes off.",
+   "sources": [
+    "https://kapycad.com/en/academy/standards/pet-bottle-thread"
+   ],
+   "quote": "cut by vertical vent slots through which the gas escapes before the cap comes off.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "A cap that lets go under rising pressure becomes a projectile.",
+   "sources": [
+    "https://kapycad.com/en/academy/standards/pet-bottle-thread"
+   ],
+   "quote": "The pressure keeps rising, and a cap that lets go becomes a projectile.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "Pressure can fire a cap into the air like a missile.",
+   "sources": [
+    "https://patents.google.com/patent/US4007848A/en"
+   ],
+   "quote": "fire the cap into the air like a missile",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "On the roll-on twist-off closures discussed, a quarter turn can leave only about one turn of thread holding the cap.",
+   "sources": [
+    "https://patents.google.com/patent/US4007851"
+   ],
+   "quote": "90° of twisting is sufficient to leave only about one turn of thread retaining the cap on the bottle.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "Rocco David Walker is the inventor named on US patent 4,007,851.",
+   "sources": [
+    "https://patents.google.com/patent/US4007851A/en"
+   ],
+   "quote": "Inventor Rocco David Walker Current Assignee",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "The patent provides pressure relief openings in twist-off beverage bottle closures.",
+   "sources": [
+    "https://patents.google.com/patent/US4007851"
+   ],
+   "quote": "Pressure relief openings are provided in roll-on (twist-off) closures for beverage bottles.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "The openings release gas pressure before the cap can be launched.",
+   "sources": [
+    "https://patents.google.com/patent/US4007851"
+   ],
+   "quote": "before missiling can occur the gas pressure within the cap is released to the atmosphere",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "Roll-on closures are formed from aluminum or aluminum alloy.",
+   "sources": [
+    "https://patents.google.com/patent/US4007851"
+   ],
+   "quote": "the cups are punched and formed from sheets of decorated aluminum or aluminum alloy (for roll-on closures)",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "A fizzy drink's pressure rises when it warms, and in a car in the sun it can pass 6 bar.",
+   "sources": [
+    "https://kapycad.com/en/academy/standards/pet-bottle-thread"
+   ],
+   "quote": "and the pressure rises when it warms up: in a car in the sun it can pass 6 bar.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c13": {
+   "text": "The application for this patent was filed on 9 May 1975.",
+   "sources": [
+    "https://patents.google.com/patent/US4007851A/en"
+   ],
+   "quote": "1975-05-09 Application filed by Zapata Industries Inc",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

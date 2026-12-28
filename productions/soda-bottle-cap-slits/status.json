@@ -1,0 +1,20 @@
+{
+ "subject": "Soda bottle cap slits",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-28 17:01",
+ "resumes": 0,
+ "topic": {
+  "subject": "Soda bottle cap slits",
+  "mechanism": "Vertical slits cut through the screw thread. As the cap starts to turn, gas escapes through the slits while the remaining thread still holds the cap on. Build it as a cylinder neck, a ridged thread ring, a cap and vermilion slit channels.",
+  "danger": "A fizzy bottle's cap can fire off like a small missile at someone's face.",
+  "true_story": "Rocco David Walker's 'anti-missiling bottle closure', US patent 4,007,851 (filed 1975, granted 1977), describes vents that release gas early in the turn. It is one of several venting designs, so don't call Walker the first.",
+  "why_it_works_on_screen": "Close-up: the little gaps in the threads on a bottle neck or cap, which look like a moulding flaw. Twist: the thread is broken on purpose. Cut the cap open and show gas rushing down the slits while the thread still holds. Recognised instantly worldwide. Red: in the cutaway, only the slits are vermilion, and the cap is not red.",
+  "source_urls": [
+   "https://patents.google.com/patent/US4007851",
+   "https://patents.google.com/patent/US6202871"
+  ]
+ },
+ "step": "final",
+ "updated": "2026-12-28 18:33"
+}

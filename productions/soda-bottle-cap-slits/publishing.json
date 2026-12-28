@@ -1,0 +1,16 @@
+{
+ "ai_disclosure": {
+  "en": "Original 3D animation made with AI-assisted code. Synthetic narration and music."
+ },
+ "youtube_ai_use": "Yes",
+ "en": {
+  "description": "Many fizzy-drink bottles have vertical slots cut through the screw thread, so gas can escape while the cap is still held. Designs vary: some vent through the cap instead, and Rocco David Walker's patent, which covers roll-on twist-off closures with openings in the cap, is one of several venting designs. A vented cap can still be dangerous if damaged or overpressurised, so keep it pointed away from faces.\n\nScenes are simplified illustrations, not safety advice.\n\nSources\nhttps://patents.google.com/patent/US4007848A/en\nhttps://github.com/BelfrySCAD/BOSL2/wiki/bottlecaps.scad\nhttps://kapycad.com/en/academy/standards/pet-bottle-thread\nhttps://patents.google.com/patent/US4007851\nhttps://patents.google.com/patent/US4007851A/en",
+  "hashtags": [
+   "#HowItWorks",
+   "#Engineering",
+   "#SodaBottle",
+   "#HiddenDesign",
+   "#Shorts"
+  ]
+ }
+}
