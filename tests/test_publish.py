@@ -1,4 +1,5 @@
 """Publishing against a pretend YouTube that speaks the real protocol: cuts, crashes, quota, refusals, duplicates."""
+from datetime import datetime, timedelta, timezone
 import io, json, re, urllib.error, urllib.parse
 from email.message import Message
 import pytest
@@ -40,6 +41,7 @@ def yt(tmp_path, monkeypatch):
     def add(pid, at="1"):
         (prod / pid).mkdir(); publish.write(prod / pid / "status.json", {"subject": pid, "state": "ready", "film": "9", "updated": at}); d = f.films / pid; d.mkdir(parents=True); (d / "video.mp4").write_bytes(pid.encode() * 3_000_000); (d / "cover.jpg").write_bytes(b"j"); (d / "captions.srt").write_text("s")
         publish.write(d / "metadata.json", {"id": pid, "fingerprint": pid, "title": f"Title {pid}", "description": "d", "tags": ["x"], "category": "27"})
+    f.clock = datetime(2027, 1, 10, 6, 5, tzinfo=timezone.utc); monkeypatch.setattr(publish, "now", lambda: f.clock)      # 07:05 in Switzerland
     f.add = add; f.state = lambda pid: publish.episodes()[pid]; f.go = lambda: publish.run(f.films); return f
 
 def test_uploads_privately_then_releases_and_tells_once(yt):
@@ -122,3 +124,19 @@ def test_a_film_being_redone_is_neither_released_nor_mistaken_for_the_new_cut(mo
         def recent(s, u): return [{"id": i, "snippet": {"title": "Same title", "tags": [publish.tag("p")]}} for i in s.ids]
     assert publish.already(Y("OLD"), {"uploads": "u"}, "p", "Same title") is None and publish.already(Y("OLD", "NEW"), {"uploads": "u"}, "p", "Same title") == "NEW"
     assert publish.due({"p": {"state": "held", "uploaded_at": "2020-01-01T00:00:00Z", "film": "1"}}, live=True) == (None, None)
+
+def test_swiss_clock():
+    U = lambda *a: datetime(*a, tzinfo=timezone.utc)
+    assert publish.swiss(U(2027, 1, 10, 6)).hour == 7 and publish.swiss(U(2027, 7, 10, 5)).hour == 7
+    assert publish.swiss(U(2027, 3, 28, 0, 59)).hour == 1 and publish.swiss(U(2027, 3, 28, 1)).hour == 3 and publish.swiss(U(2027, 10, 31, 0, 59)).hour == 2 and publish.swiss(U(2027, 10, 31, 1)).hour == 2
+
+def test_fixed_hours(yt):
+    def at(h, m, out=()): yt.clock = datetime(2027, 1, 10, h - 1, m, tzinfo=timezone.utc); return publish.slot(list(out))
+    assert at(5, 54) is None and at(5, 55) == 35 * 60 and at(6, 30) == 0 and at(8, 0) == 0 and at(8, 1) is None and at(3, 0) is None and at(12, 20) == 600 and at(23, 10) is None
+    assert at(7, 0, ["2027-01-10T05:30:00Z"]) is None and at(7, 0, ["2027-01-09T20:30:00Z"]) == 0 and at(12, 10, ["2027-01-10T06:55:00Z"]) == 1200
+
+def test_a_full_day_brings_out_four_films_at_their_hours(yt, monkeypatch):
+    def nap(s): yt.clock += timedelta(seconds=s)
+    monkeypatch.setattr(publish.time, "sleep", nap); [yt.add(f"e{i}", str(i)) for i in range(6)]; yt.clock = datetime(2027, 1, 9, 23, 10, tzinfo=timezone.utc); end = yt.clock + timedelta(days=1)
+    while yt.clock < end: yt.go(); yt.clock += timedelta(minutes=29)
+    assert sorted(s["published_at"][11:16] for s in publish.episodes().values() if s.get("published_at")) == ["05:30", "11:30", "16:30", "20:30"]

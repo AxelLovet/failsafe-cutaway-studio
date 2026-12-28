@@ -10,7 +10,7 @@ jobs:
   publish:
     if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 100      # a visit may wait up to 35 minutes for the exact hour
     environment: production
     continue-on-error: true
     env: {STUDIO_PROFILE: cloud, PYTHONUNBUFFERED: '1', GH_TOKEN: "${{ github.token }}"}

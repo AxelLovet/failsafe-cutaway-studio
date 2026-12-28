@@ -67,13 +67,25 @@ def trouble(kind, msg, at_once=False):
 def healthy():
     if read(HEALTH(), {}).get("failures"): write(HEALTH(), {"failures": 0, "events": read(HEALTH(), {}).get("events", [])}); save()
 
+# ---------------------------------------------------------------- fixed hours, Swiss time
+def swiss(t):
+    """UTC to Swiss clock time (European summer time rule; no time zone database needed)."""
+    last = lambda m: (lambda d: d - timedelta(days=(d.weekday() + 1) % 7))(datetime(t.year, m, 31, 1, tzinfo=timezone.utc)); return t + timedelta(hours=2 if last(3) <= t < last(10) else 1)
+def slot(out):
+    """Seconds to wait for the hour being served (0 when it has struck), or None: no hour is near, or it already had its film.
+    A film that is late by more than late_min waits for the next hour, so nothing comes out in the middle of the night."""
+    t = now(); here = swiss(t).replace(tzinfo=None)
+    for h in RULES["hours"][str(pace()["per_day"])]:
+        away = (datetime.combine(here.date(), datetime.strptime(h, "%H:%M").time()) - here).total_seconds()
+        if -60 * RULES["late_min"] <= away <= 60 * RULES["early_min"]:
+            used = any((t - datetime.strptime(o, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)).total_seconds() <= 60 - away for o in out); return None if used else max(0, away)
+
 # ---------------------------------------------------------------- what is due
 def due(E, live=None):
     """(action, episode): release an uploaded film when the rhythm allows it, otherwise prepare the next one."""
-    live = RULES["live"] if live is None else live; n = pace()["per_day"]; out = [s["published_at"] for s in E.values() if s.get("published_at")]
-    slot = live and sum(age_h(t) < 23.5 for t in out) < n and all(age_h(t) >= RULES["gap_h"][str(n)] for t in out)
+    live = RULES["live"] if live is None else live; out = [s["published_at"] for s in E.values() if s.get("published_at")]
     up = sorted((s["uploaded_at"], p) for p, s in E.items() if s["state"] == "uploaded"); ready = sorted((s.get("updated", ""), p) for p, s in E.items() if s["state"] == "ready" and s.get("film") and age_h(s.get("retry_after", "2000-01-01T00:00:00Z")) >= 0)
-    if up and slot: return "release", up[0][1]
+    if up and live and slot(out) is not None: return "release", up[0][1]
     if ready and not up: return "upload", ready[0][1]      # one private film waits at a time
     return None, None
 
@@ -126,6 +138,9 @@ def refused(pid, why):
 def release(y, pid):
     s = episodes()[pid]; vid = s["youtube_id"]
     if not checked(y, vid): print("[publish] YouTube is still processing; next look will do"); return
+    w = slot([x["published_at"] for x in episodes().values() if x.get("published_at")])
+    if w is None: return      # the checks took too long: next hour
+    if w: print(f"[publish] {pid} waits {w / 60:.0f} min for its hour", flush=True); time.sleep(w)
     if paused(): print("[publish] suspended by the owner"); return
     y.set_status(vid, status_of("public")); v = y.video(vid)
     if v["status"]["privacyStatus"] != "public": raise Refused("YouTube kept the video private")
