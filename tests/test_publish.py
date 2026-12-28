@@ -99,3 +99,8 @@ def test_rhythm(yt, monkeypatch):
 def test_lessons_stay_silent_then_modest(tmp_path):
     v = lambda i, w: dict(subject=f"s{i}", views=1000, engagedViews=700, averageViewPercentage=w, keep_10pct=.9, keep_50pct=None, keep_95pct=.4, subscribersGained=3, likes=20, comments=1, shares=2); f = tmp_path / "s.json"
     f.write_text(json.dumps({"videos": [v(1, 50), v(2, 60)]})); assert publish.lessons(f) == ""; f.write_text(json.dumps({"videos": [v(1, 50), v(2, 90), v(3, 60)]})); t = publish.lessons(f); assert "weak hint" in t and t.index("s2") < t.index("s3") < t.index("s1")
+
+def test_release_followed_by_a_film_not_fetched_yet_is_no_failure(yt):
+    import shutil
+    yt.add("aaa"); yt.add("bbb", "2"); shutil.rmtree(yt.films / "bbb"); yt.go(); assert yt.state("aaa")["state"] == "published" and yt.state("bbb")["state"] == "ready" and not (yt.dir / ".health.json").exists()
+    publish.update("aaa", published_at="2020-01-01T00:00:00Z"); yt.go(); assert json.loads((yt.dir / ".health.json").read_text())["failures"] == 1      # really missing: counted

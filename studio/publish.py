@@ -114,9 +114,10 @@ def run(folder):
     if paused(): print("[publish] suspended by the owner"); return
     try:
         y, c = connect()
-        for _ in range(2):      # an upload may be released in the same visit
+        for visit in range(2):      # an upload may be released in the same visit
             act, pid = due(episodes())
             if act == "upload":
+                if visit and not (folder / pid / "metadata.json").exists(): break      # the next film was not fetched for this visit: next look
                 if not (folder / pid / "metadata.json").exists(): raise Network(f"the film of {pid} could not be fetched")
                 try: upload(y, c, pid, folder / pid); checked(y, episodes()[pid].get("youtube_id") or "-") if episodes()[pid]["state"] == "uploaded" else None
                 except Refused as e: refused(pid, str(e))
