@@ -25,57 +25,47 @@
   {
    "id": "hook",
    "pad": 0.35,
-   "estimate": 3.46,
+   "estimate": 4.2,
    "vo": {
-    "en": "Why must you keep holding that stove knob?"
+    "en": "Let go too soon, and this stove cuts the gas."
    },
    "claims": [
-    "c1"
+    "c1",
+    "c6",
+    "c11"
    ],
-   "picture": "Extreme close-up of one gas burner filling the frame, already lit on the first frame. Blue and amber flame tongues flicker against a small bare metal pin beside them, and the pin's tip glows warm. A big vinyl thumb presses a petrol-grey knob at the frame's edge and trembles slightly. Nothing is red."
+   "picture": "Extreme close-up of one gas burner filling the frame, already lit on the first frame. Blue and amber flame tongues flicker against a small bare metal pin beside them, and the pin's tip glows warm. A big vinyl thumb presses a petrol-grey knob at the frame's edge, trembles and starts to ease up, and the flame shivers. Nothing is red."
   },
   {
    "id": "flame",
    "pad": 0.35,
-   "estimate": 4.94,
+   "estimate": 3.83,
    "vo": {
-    "en": "On many stoves, that flame powers a valve. Flame dies, gas stops."
+    "en": "On many stoves, the flame powers its own valve."
    },
    "claims": [
     "c2",
     "c3",
     "c4",
-    "c5",
-    "c11"
+    "c5"
    ],
-   "picture": "The stove splits open like a doll's house. A thin amber pulse runs from the pin in the flame, along a wire, down to a coil beside a big vermilion disc valve with its spring, inside a see-through gas pipe. No plug or battery anywhere. The vermilion valve lifts as the pulse arrives. Then the flame flicks out, the pulse stops, the valve slams down and the gas puffs halt at the disc."
+   "picture": "The stove splits open like a doll's house. A thin amber pulse of light runs from the pin in the flame, along a wire, down to a coil beside a big vermilion disc valve with its spring, inside a see-through gas pipe. No plug or battery anywhere. The vermilion valve gives a small lift as the pulse arrives."
   },
   {
    "id": "push",
    "pad": 0.35,
-   "estimate": 4.57,
+   "estimate": 6.43,
    "vo": {
-    "en": "Until the flame heats this probe, your thumb holds the valve."
+    "en": "Hold the knob until the flame heats this probe enough for its magnet to take over."
    },
    "claims": [
     "c1",
-    "c6",
-    "c7"
-   ],
-   "picture": "Side cutaway: the burner has just been lit. The knob's rod, under the big vinyl thumb, pushes down on the vermilion disc, squashing its spring and holding the pipe open. Soft gas puffs flow past to the burner. Above, the flame licks the probe rod, which slowly turns from dull grey to warm amber."
-  },
-  {
-   "id": "magnet",
-   "pad": 0.35,
-   "estimate": 3.83,
-   "vo": {
-    "en": "Then a tiny current lets a magnet take over."
-   },
-   "claims": [
+    "c3",
     "c4",
+    "c6",
     "c8"
    ],
-   "picture": "Macro of the coil: small amber beads of current travel into it, and its iron core grips a metal plate on the stem of the vermilion valve. The vinyl thumb lifts off the knob above, and the valve stays open."
+   "picture": "Side cutaway: the knob's rod pushes down on the vermilion disc, squashing its spring and opening the pipe, and soft gas puffs flow to the burner. The flame licks the probe rod, which turns from dull grey to warm amber, small amber beads of current travel into the coil, and its iron core grips a metal plate on the valve stem. The vinyl thumb lifts off the knob and the valve stays open."
   },
   {
    "id": "boil",
@@ -106,43 +96,44 @@
   {
    "id": "story",
    "pad": 0.35,
-   "estimate": 4.57,
+   "estimate": 6.06,
    "vo": {
-    "en": "Ronald Burford, eighty-eight, died after gas built up at his cooker."
+    "en": "Not every cooker has this. Ronald Burford's didn't. He was eighty-eight, and gas built up."
    },
    "claims": [
+    "c2",
     "c13",
     "c15",
-    "c17"
+    "c16"
    ],
-   "picture": "Quiet view of a small toy-like house at dawn, petrol blue, one kitchen window glowing amber. Through it, an older big-headed vinyl figure stands by a cooker while a pale haze thickens from the cooker and fills the window. The amber light then fades out, leaving the window dark and the house still. No fire, no blast, no body."
+   "picture": "Starts on a top-down cutaway of one burner pipe where the valve would sit: an empty gap outlined faintly in pale light. The camera pulls back to a small toy-like house at dawn, petrol blue, one amber-lit kitchen, where an older big-headed vinyl figure stands calmly by that old-style cooker. A faint pale haze slowly gathers near the ceiling. No fire, no blast."
   },
   {
    "id": "coroner",
    "pad": 0.35,
-   "estimate": 4.94,
+   "estimate": 4.57,
    "vo": {
-    "en": "It had no flame-powered valve. A coroner said one could've saved him."
+    "en": "He died. The coroner said this sensor could have saved him."
    },
    "claims": [
-    "c16",
+    "c17",
     "c18"
    ],
-   "picture": "Cutaway of an old-style burner and pipe with an empty space where the valve would sit, outlined faintly in pale light. It slides beside a newer stove cutaway with the vermilion spring valve in place, which closes gently. The background stays still and dim."
+   "picture": "Opens directly on a close-up of a newer stove's cutaway: its metal probe beside the burner flame and, below it, the vermilion spring valve in place in the pipe, against a still, dim background. The flame goes out, the probe fades to grey and the vermilion valve closes gently."
   },
   {
    "id": "close",
    "pad": 1.0,
-   "estimate": 4.2,
+   "estimate": 3.83,
    "vo": {
-    "en": "Not every burner has one. See which makes you wait."
+    "en": "That wait is the stove checking for a flame."
    },
    "claims": [
-    "c2",
     "c6",
-    "c7"
+    "c7",
+    "c19"
    ],
-   "picture": "A wide top view of a toy-like hob with several burners, its front panel cut open: under some knobs sits a vermilion spring valve, under one there is only an empty pipe. The camera glides to one knob held by the big vinyl thumb, the thumb waiting while the probe turns amber, and ends on the framing of the first shot."
+   "picture": "Back to a close view of the knob held still and steady by the big vinyl thumb, still pressing. The camera glides past the knob to the lit burner, where the probe is just turning amber and the vermilion valve shows below in cutaway, ending on the framing of the first shot."
   }
  ],
  "claims": {
@@ -246,11 +237,11 @@
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
   "c12": {
-   "text": "When the current stops, the magnet releases and a spring shuts the gas valve.",
+   "text": "In a thermoelectric safety valve, a spring is provided to close the valve.",
    "sources": [
-    "https://heatingandplumbingworld.co.uk/blog/flame-failure-devices-in-gas-fires-how-they-work"
+    "https://patents.google.com/patent/US2126587A/en"
    ],
-   "quote": "The current stops, the magnet releases, and a spring snaps the gas valve shut.",
+   "quote": "spring means are provided for closing the valve",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
@@ -296,6 +287,15 @@
     "https://newarkadvertiser.co.uk/news/mans-death-could-have-been-prevented-coroner-9082127"
    ],
    "quote": "death could have been prevented, in my view, if he had a more modern cooker fitted with a thermocouple.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c19": {
+   "text": "A flame supervision device stops gas going to the burner if the flame is extinguished.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flame_supervision_device"
+   ],
+   "quote": "stop flammable gas going to the burner of a gas appliance if the flame is extinguished",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   }
