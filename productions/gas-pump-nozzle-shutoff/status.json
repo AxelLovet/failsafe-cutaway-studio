@@ -1,6 +1,6 @@
 {
  "subject": "Gas Pump Nozzle Shutoff",
- "state": "uploaded",
+ "state": "published",
  "origin": "auto",
  "created": "2026-12-27 18:25",
  "resumes": 0,
@@ -22,5 +22,6 @@
  "ready_at": "2026-12-27T20:59:00Z",
  "youtube_id": "CzvVQz2ISeE",
  "uploaded_at": "2026-12-27T23:33:20Z",
- "fingerprint": "a3318e4df9f67b6e"
+ "fingerprint": "a3318e4df9f67b6e",
+ "published_at": "2026-12-28T00:28:25Z"
 }
