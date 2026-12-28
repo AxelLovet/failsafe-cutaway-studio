@@ -114,7 +114,7 @@ def test_each_step_is_skipped_after_a_crash(lab, monkeypatch):
     def film(p):
         log.append("film")
         if crash.pop() if crash else False: raise OSError("power cut")
-    monkeypatch.setattr(author, "draft_film", lambda p: log.append("draft")); monkeypatch.setattr(author, "final_film", film); monkeypatch.setattr(auto, "deliver", lambda p: lab / "ready")
+    monkeypatch.setattr(author, "draft_film", lambda p: log.append("draft")); monkeypatch.setattr(author, "final_film", film); monkeypatch.setattr(auto, "deliver", lambda p: lab / "ready"); monkeypatch.setattr(pipeline, "soften_ending", lambda p: None)
     assert auto.one() == lab / "ready" and log == ["script", "scenes", "draft", "film", "film"]; s = author.statuses()["ep"]; assert s["state"] == "ready" and s["resumes"] == 1
 
 def test_rejected_topic_moves_on_but_not_forever(lab, monkeypatch):
@@ -181,6 +181,6 @@ def test_generated_code_never_sees_a_key(lab, monkeypatch):
 def test_cloud_finish_never_starts_a_new_topic(lab, monkeypatch):
     monkeypatch.setattr(author, "pick_topic", lambda w=None: pytest.fail("new topic")); episode(lab, "ep", step="final")
     def no(p): raise author.Rejected("bad")
-    monkeypatch.setattr(author, "final_film", no)
+    monkeypatch.setattr(author, "final_film", no); monkeypatch.setattr(pipeline, "soften_ending", lambda p: None)
     with pytest.raises(RuntimeError, match="rejected"): auto.finish()
     assert author.statuses()["ep"]["state"] == "rejected" and auto.waiting() is None

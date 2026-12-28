@@ -96,6 +96,11 @@ def produce(pid, draft=False, workers=2):
         pk = O / "package.json"; step(pid, "package", "all", [P, pdir / "publishing.json", [digest(v) for v in outs.values()], src("edit.py")], pk, lambda: edit.package(pid, tl, outs, pk))
     return outs
 
+def soften_ending(pid):
+    """Films written before the longer ending was the rule get it too; only their last shot is rendered again."""
+    f = ROOT / "productions" / pid / "production.json"; P = json.loads(f.read_text(encoding="utf-8"))
+    if P["shots"][-1]["pad"] < 1.6: P["shots"][-1]["pad"] = 1.6; f.write_text(json.dumps(P, ensure_ascii=False, indent=1), encoding="utf-8"); print("[timekeeper] longer ending", flush=True)
+
 def time_shots(pid):
     """Shot lengths for the machines that render, always from the current script: a corrected pause must reach them too."""
     f = DATA / "cache" / pid / "timeline.json"; f.parent.mkdir(parents=True, exist_ok=True)

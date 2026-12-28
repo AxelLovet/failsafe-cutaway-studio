@@ -54,8 +54,8 @@ def episode(pid, stage=None):
     if s.get("step") not in ("scenes", "film", "final", "deliver"): author.make_script(pid, s); s = update(pid, step="scenes")
     if s["step"] == "scenes": author.build_scenes(pid); s = update(pid, step="film")
     if s["step"] == "film": author.draft_film(pid); s = update(pid, step="final")
-    if stage == "author": pipeline.time_shots(pid); return pid      # other machines render, then stage "finish" takes over
-    if s["step"] == "final": author.final_film(pid); s = update(pid, step="deliver")
+    if stage == "author": pipeline.soften_ending(pid); pipeline.time_shots(pid); return pid      # other machines render, then stage "finish" takes over
+    if s["step"] == "final": pipeline.soften_ending(pid); author.final_film(pid); s = update(pid, step="deliver")
     d = deliver(pid); update(pid, state="ready", step="done", ready_at=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), film=os.environ.get("GITHUB_RUN_ID", "")); clean(pid); return d
 
 def next_episode(wish=None):
