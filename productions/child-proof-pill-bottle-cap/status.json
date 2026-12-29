@@ -1,6 +1,6 @@
 {
  "subject": "Child-proof pill bottle cap",
- "state": "ready",
+ "state": "uploaded",
  "origin": "auto",
  "created": "2026-12-29 20:51",
  "resumes": 0,
@@ -19,5 +19,8 @@
  "step": "done",
  "updated": "2026-12-29 22:34",
  "ready_at": "2026-12-29T22:34:27Z",
- "film": "52610052310"
+ "film": "52610052310",
+ "youtube_id": "uMP5LDFqxwM",
+ "uploaded_at": "2026-12-29T22:46:18Z",
+ "fingerprint": "c0d0a78fdd41c1e6"
 }
