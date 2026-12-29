@@ -1,0 +1,238 @@
+{
+ "id": "roller-coaster-anti-rollback-dog",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "That Roller Coaster Clicking Isn't What You Think"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "THAT CLICK?",
+    "NOT CHAIN"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "That roller coaster clicking isn't the chain pulling you."
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "Extreme macro filling the frame, already moving on the first frame: a chunky vermilion hinged dog hops over a steel saw tooth and slaps down behind it, then over the next. Warm amber rim light on dark petrol. The grey chain on its gear slides past, blurred behind."
+  },
+  {
+   "id": "ride",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "It's a dog, a safety catch under your train, dropping behind every tooth."
+   },
+   "claims": [
+    "c2",
+    "c4"
+   ],
+   "picture": "Doll's-house cutaway side view, pulled back from the macro: the floor of a toy coaster car is sliced open under two big-headed riders, showing the vermilion dog on its pivot pin. As the car climbs, the dog slides up the gentle slope of a grey wedge tooth, swings on its pin, clears the tip and drops behind the steep face, then does it again on the next tooth."
+  },
+  {
+   "id": "catch",
+   "pad": 0.35,
+   "estimate": 6.8,
+   "vo": {
+    "en": "If the chain snaps, you slip back, until the dog slams into a tooth and holds you."
+   },
+   "claims": [
+    "c5",
+    "c4"
+   ],
+   "picture": "Opens close on a chain link parting beside the cutaway car, with the two big-headed riders clearly visible above. The chain goes slack, the car eases backward a short way, and the vermilion dog meets the steep face of a tooth and holds firm. The car settles calmly; the riders' heads bob once and stay still. No crash."
+  },
+  {
+   "id": "six",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Millennium Force has no lift chain, yet every train carries six dogs."
+   },
+   "claims": [
+    "c12",
+    "c13"
+   ],
+   "picture": "A long toy train on a steep lift, seen from a low side angle. No chain: a small grey catch car on a taut cable hooks the front and hauls the train up. The floor panels swing open one after another like doll's-house doors, and six vermilion dogs appear in a row underneath, each dropping into its own slot in a grey toothed strip."
+  },
+  {
+   "id": "quiet",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Some rides pad their dogs with nylon, muffling the click."
+   },
+   "claims": [
+    "c15"
+   ],
+   "picture": "Macro cutaway of one vermilion dog on its pivot above grey teeth. A thick cream pad slides onto its tip like a little shoe. The dog drops behind a tooth again, now with a soft squash of the pad and only a small ripple where there had been a sharp flash."
+  },
+  {
+   "id": "track",
+   "pad": 0.35,
+   "estimate": 6.8,
+   "vo": {
+    "en": "In nineteen ten, John Miller patented dogs that caught the chain itself, with your car clamped on."
+   },
+   "claims": [
+    "c7",
+    "c8",
+    "c9",
+    "c10",
+    "c11",
+    "c14"
+   ],
+   "picture": "Warm cutaway of a wooden model track on a workshop table, with a small big-headed inventor figure standing beside it. A large, clearly readable grey clamp grips the toy car to a chain with cross pins. The chain parts and drags back; one vermilion dog on the track drops at its rear, its hooked front rises and catches one pin. The chain stops, and the clamped car stops with it."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.57,
+   "vo": {
+    "en": "So next climb, listen. That click is waiting to catch you."
+   },
+   "claims": [
+    "c4",
+    "c5"
+   ],
+   "picture": "Back on the train: a rider figure tilts their big head to listen, then the camera dives down through the cut-open floor to an extreme macro of the vermilion dog dropping behind a tooth beside the sliding chain, matching the opening frame."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "The climbing click-clack is not caused by the chain itself.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lift_hill"
+   ],
+   "quote": "sound that occurs as a roller coaster train ascends the lift hill is not caused by the chain itself.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "The noise comes from the anti-rollback safety device.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lift_hill"
+   ],
+   "quote": "The cause for this noise is actually a safety device used on lift hills—the anti-rollback device.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "Metal dogs on the train fall into each groove of the device as it climbs.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lift_hill"
+   ],
+   "quote": "essentially heavy-duty pieces of metal that fall and rest in each groove of the anti-rollback device on the track",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "The device stops the train rolling back after a power failure or broken chain.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lift_hill"
+   ],
+   "quote": "effectively preventing the train from rolling back down the hill should it ever encounter a power failure or broken chain.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "John A. Miller was of Homewood, Illinois.",
+   "sources": [
+    "https://patents.google.com/patent/US979984A/en"
+   ],
+   "quote": "Be it known that I, JOHN A. MILLER, of Homewood, in the county of Cook, State of Illinois,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "The patent was granted on December 27, 1910.",
+   "sources": [
+    "https://patents.google.com/patent/US979984A/en"
+   ],
+   "quote": "Specification of Letters Patent. Application filed April 19, 1910. Patented Dec. 27, 1910.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "The patent's device acts if the chain breaks and drags backward.",
+   "sources": [
+    "https://patents.google.com/patent/US979984A/en"
+   ],
+   "quote": "Should the chain break, or slacken from any cause, the weight of the car will tend to drag the lower broken end backward,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "The dog engages a cross pin of the chain.",
+   "sources": [
+    "https://patents.google.com/patent/US979984A/en"
+   ],
+   "quote": "the concaved portion 13 to engage one of the cross pins of the chain",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "Several dogs are placed at intervals along the chain's course.",
+   "sources": [
+    "https://patents.google.com/patent/US979984A/en"
+   ],
+   "quote": "a plurality of dogs 12 are located at suitable intervals along the course",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c14": {
+   "text": "In the patent, the car is gripped or secured to the chain.",
+   "sources": [
+    "https://patents.google.com/patent/US979984A/en"
+   ],
+   "quote": "a car or other vehicle is gripped or otherwise secured to the chain",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "Millennium Force at Cedar Point uses a catch car instead of a chain.",
+   "sources": [
+    "https://themeparkdispatch.com/articles/why-roller-coasters-click/"
+   ],
+   "quote": "Millennium Force at Cedar Point — the first coaster built with one — swaps the chain for a catch car",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c13": {
+   "text": "Each of its trains carries six anti-rollback dogs.",
+   "sources": [
+    "https://themeparkdispatch.com/articles/why-roller-coasters-click/"
+   ],
+   "quote": "each train carries six anti-rollback dogs",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c15": {
+   "text": "B&M caps its anti-rollback dogs with nylon, muffling the click.",
+   "sources": [
+    "https://themeparkdispatch.com/articles/why-roller-coasters-click/"
+   ],
+   "quote": "B&M cap their anti-rollback dogs with nylon, so the steel-on-steel click becomes a padded knock.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

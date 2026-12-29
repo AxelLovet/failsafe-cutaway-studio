@@ -1,0 +1,21 @@
+{
+ "subject": "Roller coaster anti-rollback dog",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-29 11:42",
+ "resumes": 0,
+ "topic": {
+  "subject": "Roller coaster anti-rollback dog",
+  "mechanism": "A hinged steel dog under the train rides up and over a saw-toothed strip beside the lift chain, then drops behind each tooth. It lets the train climb but blocks it from moving backward. Build: a row of wedge teeth, one pivoting VERMILION dog and a chain on gears.",
+  "danger": "The chain snaps or the power fails halfway up, and a full train starts rolling backward down the hill.",
+  "true_story": "John A. Miller of Homewood, Illinois, was granted US patent 979,984, 'Safety Device for Pleasure-Railways', on December 27, 1910. Its track-mounted dogs catch the chain if it breaks, so the car cannot run back. This is an earlier arrangement than the train-mounted dog shown in the animation.",
+  "why_it_works_on_screen": "Recognised at once, and the clack-clack is a sound people know. Counter-intuitive fact: that clicking is not the chain pulling you up but a safety device getting ready to catch you. One part, one motion and a perfect audio hook. Show it with a calm stop and no crash.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Lift_hill",
+   "https://www.emsd.gov.hk/safepark/en/trivia/trivia2.html",
+   "https://patents.google.com/patent/US979984A/en"
+  ]
+ },
+ "step": "final",
+ "updated": "2026-12-29 12:41"
+}
