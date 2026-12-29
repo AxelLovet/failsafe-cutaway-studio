@@ -1,6 +1,6 @@
 {
  "subject": "Roller coaster anti-rollback dog",
- "state": "ready",
+ "state": "uploaded",
  "origin": "auto",
  "created": "2026-12-29 11:42",
  "resumes": 0,
@@ -19,5 +19,8 @@
  "step": "done",
  "updated": "2026-12-29 13:04",
  "ready_at": "2026-12-29T13:04:27Z",
- "film": "52512630523"
+ "film": "52512630523",
+ "youtube_id": "6STuJTKQ_d8",
+ "uploaded_at": "2026-12-29T16:42:49Z",
+ "fingerprint": "cdf12099bc7be936"
 }
