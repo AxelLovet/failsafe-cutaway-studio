@@ -1,6 +1,6 @@
 {
  "subject": "Roller coaster anti-rollback dog",
- "state": "working",
+ "state": "ready",
  "origin": "auto",
  "created": "2026-12-29 11:42",
  "resumes": 0,
@@ -16,6 +16,8 @@
    "https://patents.google.com/patent/US979984A/en"
   ]
  },
- "step": "final",
- "updated": "2026-12-29 12:41"
+ "step": "done",
+ "updated": "2026-12-29 13:04",
+ "ready_at": "2026-12-29T13:04:27Z",
+ "film": "52512630523"
 }
