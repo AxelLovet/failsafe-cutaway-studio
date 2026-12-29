@@ -1,0 +1,263 @@
+{
+ "id": "circuit-breaker-trip-latch",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "This Breaker Switched Off and Nobody Touched It"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "NOBODY",
+    "TOUCHED IT"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "This breaker just switched off. Nobody touched it."
+   },
+   "claims": [
+    "c1",
+    "c2"
+   ],
+   "picture": "Extreme close-up of one chunky charcoal breaker lever filling the frame, already swinging downward on the first frame. It lands with a bounce that jolts the edges of the neighbouring grey levers. Dark petrol around it, warm amber light raking across the plastic. No red visible."
+  },
+  {
+   "id": "latch",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "A red latch let go, and a spring snapped the circuit open."
+   },
+   "claims": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "picture": "The breaker's front swings open like a doll's house. Macro cutaway: a small vermilion hook-shaped latch holds a sprung arm with a round contact pressed against a second contact. The latch tips away, the fat coil spring recoils, and the contacts jump wide apart."
+  },
+  {
+   "id": "spark",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "But opening the circuit draws a fierce spark. Metal plates chop and cool it."
+   },
+   "claims": [
+    "c15",
+    "c9",
+    "c10"
+   ],
+   "picture": "Extreme macro, continuing from the contacts jumping apart: a small amber-white spark stretches across the widening gap between them. It slides into a comb of parallel metal plates, splits into tiny short pieces that shrink and vanish."
+  },
+  {
+   "id": "wall",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Overloaded wires can start a fire, even inside your wall."
+   },
+   "claims": [
+    "c4",
+    "c5"
+   ],
+   "picture": "Wide doll's-house view of a cosy room: a big-headed vinyl figure reads calmly beside a power strip crowded with plugs. The camera slides past the wall's cut edge to show the cable inside glowing hotter amber, with a thin grey wisp rising. The room stays undisturbed, with no flames."
+  },
+  {
+   "id": "slow",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "In the breaker, a strip of two metals heats, bends, and shoves that latch."
+   },
+   "claims": [
+    "c7",
+    "c1"
+   ],
+   "picture": "Macro cutaway: an upright strip made of two bonded layers, one brass and one steel grey, warms to amber and slowly curls sideways. Its tip pushes the vermilion latch until the latch tips off its ledge."
+  },
+  {
+   "id": "fast",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "A short circuit? An electromagnet yanks the latch instantly."
+   },
+   "claims": [
+    "c8",
+    "c3"
+   ],
+   "picture": "Close cutaway from the other side: a copper coil wound like a thread spool flashes amber. Its metal plunger shoots out and pulls a little link that whips the vermilion latch aside at once."
+  },
+  {
+   "id": "hold",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Hold the lever on, and most breakers can still trip."
+   },
+   "claims": [
+    "c11"
+   ],
+   "picture": "Cutaway side view at medium scale: a vinyl figure's rounded mitten hand rests on the raised lever. Inside, the vermilion latch still tips away and the contacts spring apart below while the lever stays up, showing the two are unlinked. The hand lifts and the lever drops."
+  },
+  {
+   "id": "help",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "Keeps tripping? Something's wrong. Call a licensed electrician."
+   },
+   "claims": [
+    "c12",
+    "c13"
+   ],
+   "picture": "Medium view in the doll's-house hallway, opening on a big-headed vinyl figure who steps back from the breaker panel, hands off it, and lifts a chunky phone to their ear. The camera pans to the front door, which swings open to a second figure with a tool bag, lit warm amber."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.57,
+   "vo": {
+    "en": "Maybe a fire in your wall never started, because this happened."
+   },
+   "claims": [
+    "c4",
+    "c5"
+   ],
+   "picture": "The same extreme close-up as the first shot: the chunky charcoal lever, now resting down, fills the frame among its grey neighbours. The camera eases in very slightly as the amber light behind it softens and dims."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "A breaker's contacts are held closed by a latch.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_breaker"
+   ],
+   "quote": "The circuit breaker contacts are held closed by a latch.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "Mechanically stored energy such as a spring can separate the contacts.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_breaker"
+   ],
+   "quote": "mechanically stored energy contained within the breaker, such as a spring",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "The solenoid's pull releases the latch and spring action opens the contacts.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_breaker"
+   ],
+   "quote": "the solenoid's pull releases the latch, which lets the contacts open by spring action.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "Too many devices on a circuit heat the wires enough to cause a fire.",
+   "sources": [
+    "https://www.oshacademy.com/courses/training/615-electrical-safety-hazards-and-controls/615-2-4.php"
+   ],
+   "quote": "The temperature of the wires can be high enough to cause a fire.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "Arcing from an overload can cause a fire even inside a wall.",
+   "sources": [
+    "https://www.oshacademy.com/courses/training/615-electrical-safety-hazards-and-controls/615-2-4.php"
+   ],
+   "quote": "Arcing can cause a fire in the area where the overload exists, even inside a wall.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "The bimetal's free end deflects when overload current heats it.",
+   "sources": [
+    "https://patents.google.com/patent/US4837545"
+   ],
+   "quote": "has a free end which deflects upon being subjected to increasing temperature caused by overload current",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "The electromagnet responds instantly to large current surges.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_breaker"
+   ],
+   "quote": "incorporates both techniques with the electromagnet responding instantaneously to large surges in current",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "Arc chutes are stacks of insulated metal plates.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_breaker"
+   ],
+   "quote": "contain so-called arc chutes, a stack of mutually insulated parallel metal plates",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "Splitting the arc into smaller arcs cools it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_breaker"
+   ],
+   "quote": "Splitting the arc into smaller arcs makes the arc cooler",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "Most breakers can still trip with the lever held on.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_breaker"
+   ],
+   "quote": "they can still trip even if the lever is held or locked",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "Guidance says to call a licensed electrician or your landlord for certain warning signs.",
+   "sources": [
+    "https://doi.idaho.gov/psa/electrical-safety"
+   ],
+   "quote": "Call a licensed electrician or your landlord if you have",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c13": {
+   "text": "Frequently tripping circuit breakers are one of those warning signs.",
+   "sources": [
+    "https://doi.idaho.gov/psa/electrical-safety"
+   ],
+   "quote": "Frequent problems with blowing fuses or tripping circuit breakers.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c15": {
+   "text": "Interrupting a high current creates an arc.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_breaker"
+   ],
+   "quote": "When a high current or voltage is interrupted, an arc is generated",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

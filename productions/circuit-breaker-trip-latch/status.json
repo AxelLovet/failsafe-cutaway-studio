@@ -1,0 +1,20 @@
+{
+ "subject": "Circuit breaker trip latch",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-29 22:37",
+ "resumes": 0,
+ "topic": {
+  "subject": "Circuit breaker trip latch",
+  "mechanism": "A spring-loaded pair of contacts is held shut by a small latch (the VERMILION part). A slow overload heats a two-metal strip that bends and nudges the latch. A sudden short circuit makes an electromagnet yank it at once. The spring then snaps the contacts apart, and a stack of metal plates splits up the spark.",
+  "danger": "Overloaded wiring heats up inside the wall and can start a house fire while the room looks normal.",
+  "true_story": "Thomas Edison described an early circuit breaker in an 1879 patent application, although Edison's commercial system used fuses. Hugo Stotz is credited on the German patent behind the thermal-magnetic household breaker.",
+  "why_it_works_on_screen": "Close-up: one switch in a row that has jumped down on its own. Counter-intuitive fact: there are two separate triggers inside, a slow one and an instant one, and most breakers still trip when the lever is held ON. Parts are a strip, a coil, a latch, a spring and plates, all easy to build. Show it opening and protecting, with no detail on how to stop it.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Circuit_breaker",
+   "https://patents.google.com/patent/US2425983"
+  ]
+ },
+ "step": "final",
+ "updated": "2026-12-29 23:27"
+}
