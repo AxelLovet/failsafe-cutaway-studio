@@ -1,0 +1,249 @@
+{
+ "id": "escalator-comb-plate-switch",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "The Escalator \"Floor\" That Can Move and Stop the Stairs"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "THIS FLOOR",
+    "CAN MOVE"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Your shoe can catch where this escalator floor shifts."
+   },
+   "claims": [
+    "soft",
+    "child",
+    "push"
+   ],
+   "picture": "Extreme close-up filling the frame: yellow-edged metal comb teeth with grooved steps already gliding in beneath them on the first frame. A small hard grey chip rides in on a step and wedges under the teeth, and the vermilion plate carrying them jerks backward a short way, opening a visible seam against the fixed petrol-dark floor."
+  },
+  {
+   "id": "shoe",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Soft ones are likeliest to get stuck, especially on children."
+   },
+   "claims": [
+    "soft",
+    "child",
+    "mesh",
+    "gap"
+   ],
+   "picture": "Macro side cutaway: a toy child's soft rounded shoe rides a moving step toward the vermilion plate, whose teeth sit down inside the step's grooves. The toe dips into the narrow line under the teeth and the soft tip begins to squash. The plate stays still. The shot holds there, calm and restrained."
+  },
+  {
+   "id": "spring",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "If something jams hard enough, one design shoves the plate into a spring."
+   },
+   "claims": [
+    "push",
+    "moves",
+    "spring"
+   ],
+   "picture": "Macro cutaway under the landing floor, a fresh example: a large hard grey block wedges between a step and the teeth and pushes the vermilion plate back. Behind the plate a chunky coil spring squeezes tight and a vermilion plunger fixed to the plate travels toward a small switch box."
+  },
+  {
+   "id": "switch",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "A switch trips, and the motor's power cuts."
+   },
+   "claims": [
+    "switch",
+    "power"
+   ],
+   "picture": "Close side view of the machinery: the vermilion plunger presses the switch button, and the amber glow running along a cable to a chunky toy motor goes dark from one end to the other."
+  },
+  {
+   "id": "brake",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "Then the brake clamps, and the stairs stop."
+   },
+   "claims": [
+    "brake",
+    "devb"
+   ],
+   "picture": "Pull back to a wide cutaway of the whole toy escalator opened like a doll's house: a vermilion brake shoe clamps onto the drive wheel, the wheel stops turning, and every step halts while a big-headed vinyl rider holds the handrail."
+  },
+  {
+   "id": "button",
+   "pad": 0.35,
+   "estimate": 6.43,
+   "vo": {
+    "en": "If someone's caught and the stairs keep going, hit the stop button, usually at either end."
+   },
+   "claims": [
+    "usebutton",
+    "ends"
+   ],
+   "picture": "Room view of a toy escalator still running, a small big-headed figure stuck by one soft shoe at the comb. A grown-up figure reaches to a large vermilion stop button at the landing and presses it, and the steps halt. The view widens to show a matching button at the other end."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 5.31,
+   "vo": {
+    "en": "Step over those teeth, because shoes and loose items can get caught there."
+   },
+   "claims": [
+    "combcatch",
+    "devb"
+   ],
+   "picture": "Close view from above: the vinyl figure's shoes step cleanly over the yellow-edged comb onto the landing, with the vermilion plate just beneath the teeth. A small grey toy trinket rides a step toward the line where the steps slide under, and the camera dives toward the teeth and matches the opening frame."
+  }
+ ],
+ "claims": {
+  "push": {
+   "text": "Depending on the brand, the comb assembly pushes back and/or up on impact and activates limit switches.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Escalator"
+   ],
+   "quote": "will push back and/or up and activate limit switches in the event of an impact",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "mesh": {
+   "text": "Steps have comb-like protrusions that mesh with the comb plates.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Escalator"
+   ],
+   "quote": "comb-like protrusions that mesh with the comb plates on the top and bottom platforms",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "gap": {
+   "text": "Comb plates help minimize the gap, preventing objects from being caught.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Escalator"
+   ],
+   "quote": "help to minimize the gap between the stairs and landing, preventing objects or persons from becoming caught",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "soft": {
+   "text": "Soft-sided shoes are the most likely to get stuck.",
+   "sources": [
+    "https://ohsonline.com/articles/2008/05/cpsc-11000-escalatorrelated-injuries-in-2007.aspx"
+   ],
+   "quote": "Soft-sided shoes are the most likely to get stuck and pose the possibility of injury.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "child": {
+   "text": "Children in footwear such as Crocs and flip-flops are especially at risk of being caught.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Escalator"
+   ],
+   "quote": "Children wearing footwear such as Crocs and flip-flops are especially at risk of being caught in escalator mechanisms",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "moves": {
+   "text": "In one patented design, the combplate is on a fixed frame and moves relative to it in response to an obstruction.",
+   "sources": [
+    "https://patents.google.com/patent/US5255771A/show.php"
+   ],
+   "quote": "a combplate mounted on a fixed frame and movable relative to the frame in response to the obstruction",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "spring": {
+   "text": "In one patented design, a coil spring biases the movable comb plate assembly.",
+   "sources": [
+    "https://patents.google.com/patent/US5255771A/show.php"
+   ],
+   "quote": "a coil spring 74 is interposed between leg 70 and pressure plate 64",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "switch": {
+   "text": "In one patented design, opening the switch shuts the escalator off.",
+   "sources": [
+    "https://patents.google.com/patent/US5307918"
+   ],
+   "quote": "when the switch 24 is opened, the escalator or walkway is shut off",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "power": {
+   "text": "In that design, the switch interrupts power to the escalator.",
+   "sources": [
+    "https://patents.google.com/patent/US5307918"
+   ],
+   "quote": "the switch 24 to interrupt power to the escalator",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "brake": {
+   "text": "Under California rules, the escalator brake applies automatically if electrical power is interrupted.",
+   "sources": [
+    "https://dir.ca.gov/Title8/3090.html"
+   ],
+   "quote": "The brake shall be applied automatically if the electrical power supply is interrupted.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "devb": {
+   "text": "If the space where steps enter the comb plates jams with foreign objects, the comb plate safety device acts to stop the escalator.",
+   "sources": [
+    "https://www.devb.gov.hk/filemanager/en/content_844/09082015_07.html"
+   ],
+   "quote": "If the space where the steps, pallets or belts enter the comb plates becomes jammed with foreign objects",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "usebutton": {
+   "text": "Use the emergency shutoff button if needed.",
+   "sources": [
+    "https://www.labor.nc.gov/node/685"
+   ],
+   "quote": "Use the emergency shutoff button if needed.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "ends": {
+   "text": "Emergency stop buttons are usually at the entrances and exits of escalators.",
+   "sources": [
+    "https://www.labor.nc.gov/node/685"
+   ],
+   "quote": "The buttons are usually located at the entrances and exits of escalators.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "combcatch": {
+   "text": "Stepping over the comb plate helps prevent falls and shoes being caught.",
+   "sources": [
+    "https://www.fujitsuelevator.com/news/riding-escalators-moving-walks/"
+   ],
+   "quote": "step over the comb plate to land on the front plate to prevent falling over or shoes from being caught",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "subject": "Escalator comb plate switch",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-29 03:36",
+ "resumes": 0,
+ "topic": {
+  "subject": "Escalator comb plate switch",
+  "mechanism": "The toothed plate at the landing meshes with the grooves in the steps. If something wedges there, the jam pushes the plate or its carrier back or up against a spring. That trips a switch, which cuts the drive and lets the brake stop the steps.",
+  "danger": "A soft shoe or a small toe is carried into the point where the moving steps slide under the floor.",
+  "true_story": "Otto Hohnecker of Toledo filed an escalator safety switch patent in 1949 (US 2,637,432). In it, a foreign object jamming a step at the comb plate pushes the step into a contact that stops the motor.",
+  "why_it_works_on_screen": "Close-up: yellow-edged metal teeth slotting into grooved steps, which everyone has stepped over. Counter-intuitive fact: the fixed 'floor' at the end of an escalator can move, and moving it stops the stairs. Make the sliding plate vermilion and build it with a spring, a plunger and a toy shoe. Designs differ by maker, and Hohnecker's contact layout is not the modern plate switch, so don't animate it as one.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Escalator",
+   "https://www.devb.gov.hk/filemanager/en/content_844/09082015_07.html",
+   "https://patents.google.com/patent/US5255771A/show.php",
+   "https://patents.google.com/patent/US2637432"
+  ]
+ },
+ "step": "final",
+ "updated": "2026-12-29 04:36"
+}
