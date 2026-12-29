@@ -1,0 +1,322 @@
+{
+ "id": "child-proof-pill-bottle-cap",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Why this pill cap can spin and still stay shut"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "CLICK CLICK",
+    "STILL SHUT"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "This pill cap spins uselessly, to keep small children out."
+   },
+   "claims": [
+    "c2",
+    "c19"
+   ],
+   "picture": "Extreme close-up: an orange pill bottle's white cap fills the frame, already spinning under small vinyl fingers. A toddler figure's huge eye looms beside it. The cap circles again and again while the bottle neck stays still. Small click marks pop with each notch. Dark petrol background, amber rim light."
+  },
+  {
+   "id": "slip",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "It's two caps. Twist, red teeth skate over ramps. The inner cap stays."
+   },
+   "claims": [
+    "c2",
+    "c3",
+    "c20"
+   ],
+   "picture": "Macro cutaway, already in motion on its first frame: the spinning cap is sliced open like a doll's house. A white outer shell turns around a cream inner cap that stays frozen on the bottle neck. A ring of vermilion drive teeth under the shell's roof rides up little cream ramps on top of the inner cap, hops over each one and drops to the next. Each ramp has a small slot in the inner cap's top beside it. Thin amber leaf springs under the shell's roof flex gently and hold the two caps apart."
+  },
+  {
+   "id": "push",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "Push down. Springs give, teeth drop into slots."
+   },
+   "claims": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "picture": "Tighter side view of the same parts: a big-headed adult figure's palm presses the white outer shell down. The same amber leaf springs flatten, and the same vermilion teeth sink past the ramps and seat deep in the slots in the inner cap's top with a small bump."
+  },
+  {
+   "id": "turn",
+   "pad": 0.35,
+   "estimate": 3.09,
+   "vo": {
+    "en": "Now the inner cap turns. It opens."
+   },
+   "claims": [
+    "c6"
+   ],
+   "picture": "Pull back slightly: with the palm still pressing and the vermilion teeth locked in their slots, outer shell and inner cap rotate as one, matching stripes travelling side by side. The joined caps climb the bottle's thread and lift clear of the neck, leaving the open rim in warm light."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "Windsor, Ontario, once pumped the stomachs of two or three children a day."
+   },
+   "claims": [
+    "c7",
+    "c8",
+    "c16"
+   ],
+   "picture": "Wide view: a toy-like small Ontario town at dusk with a hospital, its front wall open like a doll's house. A long row of small beds holds resting big-headed child figures under blankets, a nurse figure walking between them. On a side table stand plain closed bottles and household containers. Slow push in."
+  },
+  {
+   "id": "doctor",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "In the sixties, Doctor Henri Breault pushed for a new cap."
+   },
+   "claims": [
+    "c8",
+    "c9",
+    "c10",
+    "c17",
+    "c18"
+   ],
+   "picture": "Medium view in the same ward, the filled small beds still in frame: a big-headed doctor figure in a white coat strides between them to a desk in the foreground, picks up a bottle with a plain white push-and-turn cap, presses it with a palm to show the motion, and sets it down firmly before a small group of pharmacist figures who nod."
+  },
+  {
+   "id": "result",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Local child poisonings then fell a reported ninety-one percent."
+   },
+   "claims": [
+    "c11",
+    "c12"
+   ],
+   "picture": "The same ward: one by one the small beds empty, their child figures hop up and walk off to waiting parents, and the empty beds fold away until only a few remain, while warm amber light grows."
+  },
+  {
+   "id": "limit",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "But no cap is child-proof. Close it fully, store it high."
+   },
+   "claims": [
+    "c13",
+    "c14",
+    "c15"
+   ],
+   "picture": "Room view in warm lamp light: an adult figure twists the cap shut until it seats, then lifts the bottle to a high cupboard and closes the door. Below, a tiny toddler figure with a big head plays with blocks and looks elsewhere."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.57,
+   "vo": {
+    "en": "If small fingers find it anyway, you're counting on one thing."
+   },
+   "claims": [
+    "c2",
+    "c13"
+   ],
+   "picture": "Return toward the opening: small vinyl fingers reach into frame and grip the white cap. The toddler's big eye arrives beside it. The cap starts to spin, a ghosted cutaway shows the vermilion teeth hopping over the ramps, clear of the slots, and the frame ends as a tight close-up matching the first shot."
+  }
+ ],
+ "claims": {
+  "c2": {
+   "text": "In one child-resistant cap design, the drive lugs slide over slanted ramps when turned to loosen.",
+   "sources": [
+    "https://patents.google.com/patent/US4433789A/en"
+   ],
+   "quote": "allowing said drive lugs to slide readily over the slanted ramp surface",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c19": {
+   "text": "Child-resistant packaging is used to reduce the risk of children ingesting hazards.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Child-resistant_packaging"
+   ],
+   "quote": "special packaging used to reduce the risk of children ingesting",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c20": {
+   "text": "Turning this way puts no loosening force on the inner cap.",
+   "sources": [
+    "https://patents.google.com/patent/US4433789A/en"
+   ],
+   "quote": "without imparting any rotational loosening force to said inner cap member",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "Leaf springs provide a force that separates the inner and outer caps.",
+   "sources": [
+    "https://patents.google.com/patent/US4433789A/en"
+   ],
+   "quote": "which provide a biasing force separating the inner and outer caps",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "The outer cap is pressed down onto the inner cap.",
+   "sources": [
+    "https://patents.google.com/patent/US4433789A/en"
+   ],
+   "quote": "with outer cap pressed down onto inner cap",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "The drive lugs engage depressions when the two caps are in the engaged position.",
+   "sources": [
+    "https://patents.google.com/patent/US4433789A/en"
+   ],
+   "quote": "These depressions and drive lugs are engaged when outer and inner caps are in axial position one",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "Engagement makes the inner cap rotate together with the outer cap in the loosening direction.",
+   "sources": [
+    "https://patents.google.com/patent/US4433789A/en"
+   ],
+   "quote": "causes the inner cap to rotate in unison with said outer cap in an unloosening direction",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "At the time, two to three children a day were brought in to have their stomachs pumped after ingesting medications and other products.",
+   "sources": [
+    "https://www.tecumseh.ca/town-government/community-awards/"
+   ],
+   "quote": "two to three children a day were brought in to have their stomachs pumped after ingesting",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c16": {
+   "text": "The story of the cap began in 1957 with the founding of the Windsor Poison Control Centre.",
+   "sources": [
+    "https://www.tecumseh.ca/town-government/community-awards/"
+   ],
+   "quote": "began in 1957 with the founding of the Windsor Poison Control Centre",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "Breault practised medicine in Windsor, Ontario.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henri_Breault"
+   ],
+   "quote": "practiced medicine in Windsor, Ontario for over 40 years",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "Breault's work enabled the 1967 adoption of the Palm N Turn cap.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henri_Breault"
+   ],
+   "quote": "enabled the 1967 adoption of a cap design known as the",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "Peter Hedgewick made the winning design.",
+   "sources": [
+    "https://cdnmedhall.ca/laureates/henribreault"
+   ],
+   "quote": "the winning design was by Peter Hedgewick, president of International Tool Limited",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c17": {
+   "text": "In the 1960s, Dr. Henri J. Breault conceived an idea against accidental child poisonings.",
+   "sources": [
+    "https://cdnmedhall.ca/laureates/henribreault"
+   ],
+   "quote": "In the 1960s, Dr. Henri J. Breault conceived an idea that would solve a global epidemic",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c18": {
+   "text": "Breault launched a competition to invent a child-resistant medication container.",
+   "sources": [
+    "https://cdnmedhall.ca/laureates/henribreault"
+   ],
+   "quote": "launched several public safety awareness campaigns, as well as a competition to invent a child-resistant container",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "The Canadian Medical Hall of Fame says child poisoning quickly dropped 91% after a child safety cap.",
+   "sources": [
+    "https://cdnmedhall.ca/laureates/henribreault"
+   ],
+   "quote": "Following the implementation of a child safety cap, the incidence of child poisoning quickly dropped by 91%",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "In the Windsor-Essex area, local child poisonings were reportedly reduced by 91 percent.",
+   "sources": [
+    "https://thedrivemagazine.com/posts/henri-breault/"
+   ],
+   "quote": "in the Windsor-Essex area made an immediate impact, reducing the incidents of local child poisonings by 91 percent",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c13": {
+   "text": "No packaging is child-proof.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Child-resistant_packaging"
+   ],
+   "quote": "There is no such thing as child-proof packaging.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c14": {
+   "text": "Containers should be securely closed after every use.",
+   "sources": [
+    "https://archive.cdc.gov/www_cdc_gov/media/releases/2020/p0212-dangerous-pills.html"
+   ],
+   "quote": "Securely re-close the container after every use.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c15": {
+   "text": "Containers should be put up and out of a child's reach and sight.",
+   "sources": [
+    "https://archive.cdc.gov/www_cdc_gov/media/releases/2020/p0212-dangerous-pills.html"
+   ],
+   "quote": "Put the container up and away and out of a child's reach and sight",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

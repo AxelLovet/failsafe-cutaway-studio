@@ -1,0 +1,21 @@
+{
+ "subject": "Child-proof pill bottle cap",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-29 20:51",
+ "resumes": 0,
+ "topic": {
+  "subject": "Child-proof pill bottle cap",
+  "mechanism": "A cap inside a cap. Twisting alone lets the outer shell's ramped teeth ride up and slip over the inner cap, so it only clicks. Pushing down compresses a spring and seats the teeth, and both caps turn together. In the film, the vermilion part is the set of drive teeth. Show only what the printed 'push down and turn' label already says.",
+  "danger": "A small child opens a bottle of pills that look like sweets.",
+  "true_story": "Dr. Henri Breault, who ran the poison control centre in Windsor, Ontario, championed the Palm-N-Turn cap in the 1960s; the Canadian Medical Hall of Fame says childhood poisoning dropped 91% after it was introduced. Some sources credit Peter Hedgewick with the cap design, so call Breault its champion rather than its sole inventor.",
+  "why_it_works_on_screen": "Close-up: a big-headed toddler's eye beside an orange bottle cap that clicks and clicks. Counter-intuitive fact: twisting harder does nothing, because the outer cap isn't holding the inner one until you push. Ramps, teeth and a spring read clearly in cutaway. Risk: it involves children and medicine, so keep it calm, never show swallowing, and give no medical advice.",
+  "source_urls": [
+   "https://cdnmedhall.ca/laureates/henribreault",
+   "https://en.wikipedia.org/wiki/Child-resistant_packaging",
+   "https://en.wikipedia.org/wiki/Henri_Breault"
+  ]
+ },
+ "step": "final",
+ "updated": "2026-12-29 21:43"
+}
