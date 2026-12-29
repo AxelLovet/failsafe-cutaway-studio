@@ -1,6 +1,6 @@
 {
  "subject": "Fire hydrant breakaway valve",
- "state": "working",
+ "state": "ready",
  "origin": "auto",
  "created": "2026-12-29 06:09",
  "resumes": 0,
@@ -16,6 +16,8 @@
    "https://kordfire.com/how-do-fire-hydrants-work-main-valve-and-drainage/"
   ]
  },
- "step": "final",
- "updated": "2026-12-29 07:12"
+ "step": "done",
+ "updated": "2026-12-29 08:02",
+ "ready_at": "2026-12-29T08:02:05Z",
+ "film": "52461508338"
 }
