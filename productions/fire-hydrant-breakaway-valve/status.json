@@ -1,6 +1,6 @@
 {
  "subject": "Fire hydrant breakaway valve",
- "state": "ready",
+ "state": "uploaded",
  "origin": "auto",
  "created": "2026-12-29 06:09",
  "resumes": 0,
@@ -19,5 +19,8 @@
  "step": "done",
  "updated": "2026-12-29 08:02",
  "ready_at": "2026-12-29T08:02:05Z",
- "film": "52461508338"
+ "film": "52461508338",
+ "youtube_id": "feEuT2StbtM",
+ "uploaded_at": "2026-12-29T11:39:33Z",
+ "fingerprint": "7f3bd924062de26d"
 }
