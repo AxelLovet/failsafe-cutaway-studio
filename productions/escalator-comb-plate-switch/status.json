@@ -1,6 +1,6 @@
 {
  "subject": "Escalator comb plate switch",
- "state": "working",
+ "state": "ready",
  "origin": "auto",
  "created": "2026-12-29 03:36",
  "resumes": 0,
@@ -17,6 +17,8 @@
    "https://patents.google.com/patent/US2637432"
   ]
  },
- "step": "final",
- "updated": "2026-12-29 04:36"
+ "step": "done",
+ "updated": "2026-12-29 05:26",
+ "ready_at": "2026-12-29T05:26:17Z",
+ "film": "52441990088"
 }
