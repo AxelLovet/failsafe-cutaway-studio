@@ -1,0 +1,20 @@
+{
+ "subject": "Power socket safety shutters",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-29 16:46",
+ "resumes": 0,
+ "topic": {
+  "subject": "Power socket safety shutters",
+  "mechanism": "Spring-loaded plastic shutters sit behind the slots. In the two-blade US type, both blades must push in together with similar force for the shutters to slide aside. When the plug comes out, the springs close them again. Other countries' sockets use different triggers, such as an earth pin, so the episode should show one named type.",
+  "danger": "A small child pushing a single metal object into a live slot, which can cause shocks and burns.",
+  "true_story": "US data cited by IAEI Magazine: more than 24,000 children under 10 were treated in emergency rooms for receptacle incidents over 10 years, about seven a day.",
+  "why_it_works_on_screen": "Close-up: two tiny slots with a coloured plate just behind them. Counter-intuitive fact: the socket stays shut to one object and opens to two at once. Inside is a doll's house of two ramps, a sliding shutter and a spring, with the shutter in vermilion. Caution: show only that a single object is blocked, never any way of opening the shutters without a plug.",
+  "source_urls": [
+   "https://iaeimagazine.org/2013/novemberdecember-2013/tamper-resistant-receptacles/",
+   "https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets"
+  ]
+ },
+ "step": "scenes",
+ "updated": "2026-12-29 16:54"
+}

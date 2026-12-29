@@ -1,0 +1,236 @@
+{
+ "id": "power-socket-safety-shutters",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "One blade can't open this outlet. So how does a plug?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "ONE? NO.",
+    "TWO? YES."
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "Something metal pokes one outlet slot. A hidden door blocks it."
+   },
+   "claims": [
+    "c3",
+    "c2"
+   ],
+   "picture": "Extreme close-up of a cream two-slot wall outlet face filling the frame, cut away at one slot, with small molded letters TR between the slots. On the first frame a single blunt toy-like metal blade is already sliding into that slot. It bumps a vermilion shutter and stops, with a small recoil. Warm amber rim light on dark petrol."
+  },
+  {
+   "id": "shutter",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "In one spring-loaded design, a one-sided push only jams the door."
+   },
+   "claims": [
+    "c2",
+    "c14",
+    "c15"
+   ],
+   "picture": "Starts already in side view, the outlet open like a doll's house, with the lone blade touching one ramp of the vermilion shutter and the shutter already tilting. A coiled spring holds the shutter across both slot paths. The tipping side drops a small vermilion tooth onto a step in the housing, where it catches and locks. Far behind, the metal contacts glow hot amber and pulse with tiny flickering arcs, and a clear dark gap stays between the blade tip and the glowing metal."
+  },
+  {
+   "id": "plug",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "A plug's blades hit both ramps together, and the door slides aside."
+   },
+   "claims": [
+    "c4",
+    "c5"
+   ],
+   "picture": "One continuous macro cutaway from above: a chunky two-blade plug appears for the first time and advances, and both blades touch the two vermilion ramps in the same instant, marked by two small amber flashes. Without a cut, the camera pushes closer as the ramps turn the forward push into a sideways glide, the coil spring squashes, the vermilion shutter slides fully clear and both blades seat in the glowing contacts. A small lamp beside the doll's house lights up."
+  },
+  {
+   "id": "snap",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Pull the plug out, and it instantly snaps closed."
+   },
+   "claims": [
+    "c6"
+   ],
+   "picture": "A big vinyl hand pulls the plug straight out. The moment the blades clear, the coil spring expands and the vermilion shutter darts back across both openings. The camera pushes in on the covered slots."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 6.43,
+   "vo": {
+    "en": "Why hide it? In one ten-year American count, outlets hurt seven children a day, on average."
+   },
+   "claims": [
+    "c12",
+    "c9"
+   ],
+   "picture": "Wide, restrained view of a quiet toy hospital waiting room. Small big-headed figures walk in with their grown-ups and take seats on a long bench one by one, until seven sit in a row, a soft amber lamp lighting above each. The camera drifts slowly back into the petrol dark. No injuries shown."
+  },
+  {
+   "id": "caps",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Toddlers can remove plastic caps, a choking hazard. This guard stays inside."
+   },
+   "claims": [
+    "c7",
+    "c2"
+   ],
+   "picture": "Room scale: a big-headed toy toddler sits on a petrol floor beside an outlet and tugs a small cream plastic cap free. A grown-up vinyl figure's hand calmly reaches in and takes the cap away. Then a large cutaway circle, filling half the frame, opens beside the outlet and shows the vermilion shutter fixed inside its face, closed over both slots and gently flexing on its spring."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 6.8,
+   "vo": {
+    "en": "Look for the letters T R on yours, and you'll know what's waiting if something pokes in."
+   },
+   "claims": [
+    "c13",
+    "c3"
+   ],
+   "picture": "A cosy amber-lit wall with one outlet. The camera glides in to the small molded letters TR on its face, which catch the amber light. The wall turns see-through to show the little vermilion shutter and its spring resting behind the slots, then the view settles into the same extreme close-up as the opening, with a single blunt blade just entering frame."
+  }
+ ],
+ "claims": {
+  "c2": {
+   "text": "A tamper-resistant receptacle has a spring-loaded plastic safety shutter inside its face.",
+   "sources": [
+    "https://www.ecmweb.com/content/article/20889596/tamper-resistant-receptacles-the-rules-have-changed"
+   ],
+   "quote": "Inside the face of the receptacle is a spring-loaded thermoplastic safety shutter.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "An object inserted into only one opening is not allowed access to the live contact.",
+   "sources": [
+    "https://www.ecmweb.com/content/article/20889596/tamper-resistant-receptacles-the-rules-have-changed"
+   ],
+   "quote": "is inserted into only one of the openings, the safety shutter will not allow access to the live contact.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "The plug's blades compress the shutters against the spring at the same time.",
+   "sources": [
+    "https://www.ecmweb.com/content/article/20889596/tamper-resistant-receptacles-the-rules-have-changed"
+   ],
+   "quote": "the blades of the plug simultaneously compress the shutters against the spring.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "The simultaneous force lets the shutters slide and opens access to the contacts.",
+   "sources": [
+    "https://www.ecmweb.com/content/article/20889596/tamper-resistant-receptacles-the-rules-have-changed"
+   ],
+   "quote": "The simultaneous force allows the shutters to slide and open up access to the receptacle contacts.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "When the plug is removed, the shutters close instantly.",
+   "sources": [
+    "https://www.ecmweb.com/content/article/20889596/tamper-resistant-receptacles-the-rules-have-changed"
+   ],
+   "quote": "When the plug is removed, the shutters instantly close, covering the contact openings.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "Plastic outlet caps can be removed by toddlers and are a choking hazard.",
+   "sources": [
+    "https://www.ishn.com/articles/104184-do-you-know-how-to-keep-your-children-safe-with-trrs"
+   ],
+   "quote": "Unlike plastic outlet caps that can be removed by toddlers and are a choking hazard",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "The figures come from US Consumer Product Safety Commission data over ten years.",
+   "sources": [
+    "https://iaeimagazine.org/2013/novemberdecember-2013/tamper-resistant-receptacles/"
+   ],
+   "quote": "U. S. Consumer Product Safety Commission (CPSC) data over a 10-year period",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "An average of seven children a day suffered some type of injury from electrical receptacles.",
+   "sources": [
+    "https://iaeimagazine.org/2013/novemberdecember-2013/tamper-resistant-receptacles/"
+   ],
+   "quote": "An average of seven children a day suffered from some type of injury from electrical receptacles.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c13": {
+   "text": "Tamper-resistant outlets can be identified by the letters TR.",
+   "sources": [
+    "https://nachi.org/tamper-resistant-receptacles.htm"
+   ],
+   "quote": "identify these outlets by looking for the letters “TR”",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c14": {
+   "text": "In one patented design, a push on one side tips a toggle body toward that side.",
+   "sources": [
+    "https://patents.google.com/patent/US9647376"
+   ],
+   "quote": "causes the toggle body 40 to tip downwardly to that one side.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c15": {
+   "text": "In that design, the shutter door is then stopped and cannot sweep past the blade opening.",
+   "sources": [
+    "https://patents.google.com/patent/US9647376"
+   ],
+   "quote": "Thus, the shutter door 20 cannot descend any further and will not be able to sweep past the blade opening 42A.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "These devices resist tampering but are not impervious to it.",
+   "sources": [
+    "https://iaeimagazine.org/2013/novemberdecember-2013/tamper-resistant-receptacles/"
+   ],
+   "quote": "These devices are resistant to tampering, not impervious to the act.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c1": {
+   "text": "Sockets may have automatic shutters that stop foreign objects reaching energized contacts.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets"
+   ],
+   "quote": "Sockets may have automatic shutters to stop foreign objects from being inserted into energized contacts.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}
