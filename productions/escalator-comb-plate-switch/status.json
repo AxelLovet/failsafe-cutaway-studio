@@ -1,6 +1,6 @@
 {
  "subject": "Escalator comb plate switch",
- "state": "ready",
+ "state": "uploaded",
  "origin": "auto",
  "created": "2026-12-29 03:36",
  "resumes": 0,
@@ -20,5 +20,8 @@
  "step": "done",
  "updated": "2026-12-29 05:26",
  "ready_at": "2026-12-29T05:26:17Z",
- "film": "52441990088"
+ "film": "52441990088",
+ "youtube_id": "RHUfC23ijpU",
+ "uploaded_at": "2026-12-29T06:06:02Z",
+ "fingerprint": "5020dc2256f386f9"
 }
