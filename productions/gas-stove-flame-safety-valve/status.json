@@ -1,6 +1,6 @@
 {
  "subject": "gas stove flame safety valve",
- "state": "uploaded",
+ "state": "published",
  "origin": "auto",
  "created": "2026-12-28 21:12",
  "resumes": 0,
@@ -22,5 +22,6 @@
  "film": "52389676662",
  "youtube_id": "lwd0aGoLMa4",
  "uploaded_at": "2026-12-29T05:35:42Z",
- "fingerprint": "8c97bf5ab68bace7"
+ "fingerprint": "8c97bf5ab68bace7",
+ "published_at": "2026-12-29T05:36:20Z"
 }
