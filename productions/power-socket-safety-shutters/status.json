@@ -1,6 +1,6 @@
 {
  "subject": "Power socket safety shutters",
- "state": "ready",
+ "state": "uploaded",
  "origin": "auto",
  "created": "2026-12-29 16:46",
  "resumes": 0,
@@ -18,5 +18,8 @@
  "step": "done",
  "updated": "2026-12-29 18:30",
  "ready_at": "2026-12-29T18:30:37Z",
- "film": "52572126771"
+ "film": "52572126771",
+ "youtube_id": "ZlZWH55NmlQ",
+ "uploaded_at": "2026-12-29T20:44:58Z",
+ "fingerprint": "dfbaa1ac1439b6e7"
 }
