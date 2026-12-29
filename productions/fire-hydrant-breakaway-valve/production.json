@@ -1,0 +1,249 @@
+{
+ "id": "fire-hydrant-breakaway-valve",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Hit a fire hydrant. Where's the geyser?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "NO GEYSER?",
+    "LOOK DOWN"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Hit this fire hydrant, and it may stay dry."
+   },
+   "claims": [
+    "c1",
+    "c2"
+   ],
+   "picture": "Extreme macro of the ring of bolts at the base of a mustard-yellow toy hydrant, filling the frame. On the first frame a dark rounded bumper is already pressing in from the side: the ring jolts, the bolts stretch and pop, and a thin gap opens. No water comes out. Petrol darkness, warm amber rim light."
+  },
+  {
+   "id": "flange",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "That's on purpose: many have a ring at ground level made to snap."
+   },
+   "claims": [
+    "c5",
+    "c6",
+    "c7",
+    "c15",
+    "c16"
+   ],
+   "picture": "No car. A giant doll's-house slice straight through the base, seen side-on: the grey flange ring in cross-section has a thin pre-cut waist, and thin bolts pass through it. In slow motion the waist and bolts give way and the heavy yellow barrel lifts off cleanly. Inside, a small collar joining two lengths of the central stem breaks too, while the lower stem and the pipe below stay still and unharmed."
+  },
+  {
+   "id": "valve",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "The top can topple, but deep underground, the valve usually stays shut."
+   },
+   "claims": [
+    "c2",
+    "c3"
+   ],
+   "picture": "The yellow top tips over while the camera plunges through a doll's-house cutaway of the ground: an empty barrel and a long stem, past a pale frost layer, to a fat vermilion valve disc at the very bottom. The disc sits just under its grey seat ring and stays clamped up against it, with blue water pushing from below."
+  },
+  {
+   "id": "stakes",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "That matters: an open hydrant can sap the pressure firefighters need."
+   },
+   "claims": [
+    "c17",
+    "c18"
+   ],
+   "picture": "Wide toy-street view with a see-through water main running under the road. One hydrant stands open, water pouring steadily from its side outlet. Down the same main, a big-headed vinyl firefighter holds a hose whose strong blue stream sags and shrinks to a dribble, while a small amber fire glows in a window."
+  },
+  {
+   "id": "lift",
+   "pad": 0.35,
+   "estimate": 6.8,
+   "vo": {
+    "en": "In a fire, a nut on top turns a long rod that opens the valve far below."
+   },
+   "claims": [
+    "c8",
+    "c14",
+    "c3"
+   ],
+   "picture": "An upright, intact hydrant in tall cutaway, with a warm amber glow of fire off to one side. A big-headed vinyl firefighter heaves a wrench around on the top nut. The camera races down the turning stem to the vermilion disc, which drops down away from its seat, and blue water rushes up the barrel."
+  },
+  {
+   "id": "drain",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Afterward, it drains itself, so it won't freeze and block the water."
+   },
+   "claims": [
+    "c9"
+   ],
+   "picture": "Macro at the base of the barrel: the vermilion disc rises shut against its seat, a tiny side hole uncovers, and the blue water column sinks and trickles out into round toy gravel. Small snowflakes fall on the street far above."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.2,
+   "vo": {
+    "en": "So that missing geyser? Thank a valve you'll never see."
+   },
+   "claims": [
+    "c2",
+    "c4",
+    "c7"
+   ],
+   "picture": "Start deep underground on the closed vermilion disc glowing in amber light, then rise up the stem to street level and end tight on the hydrant's ring of bolts, whole again, matching the first frame as the bumper edges into view."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "A hit on a dry-barrel hydrant with breakaway parts need not flood the street as in films.",
+   "sources": [
+    "https://kordfire.com/how-do-fire-hydrants-work-main-valve-and-drainage/"
+   ],
+   "quote": "Water does not flood the street like a movie scene from a summer blockbuster.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "The dry-barrel design usually lets the base valve stay seated on impact, preventing uncontrolled water release.",
+   "sources": [
+    "https://www.firehouse.com/careers-education/article/11289507/lessons-about-rural-firefighting"
+   ],
+   "quote": "Its design usually lets the base hydrant water valve stay seated on impact, preventing uncontrolled water release.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "The valve is below the frost line.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fire_hydrant"
+   ],
+   "quote": "The valve is located below the frost line and connected by a riser to the above-ground portion.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "Dry-barrel hydrants keep water below ground until used, protecting them in cold climates.",
+   "sources": [
+    "https://kordfire.com/how-do-fire-hydrants-work-main-valve-and-drainage/"
+   ],
+   "quote": "Dry barrel hydrants keep water below ground until activated, which protects them from freezing in cold climates.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "Many hydrants have a breakaway flange near ground level.",
+   "sources": [
+    "https://kordfire.com/how-do-fire-hydrants-work-main-valve-and-drainage/"
+   ],
+   "quote": "Many hydrants include a breakaway flange near ground level.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "The flange snaps in a controlled way when a vehicle strikes.",
+   "sources": [
+    "https://kordfire.com/how-do-fire-hydrants-work-main-valve-and-drainage/"
+   ],
+   "quote": "If a vehicle strikes the hydrant, this flange snaps in a controlled way.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "The traffic model is designed to break at ground level on vehicle impact.",
+   "sources": [
+    "https://www.firehouse.com/careers-education/article/11289507/lessons-about-rural-firefighting"
+   ],
+   "quote": "The traffic model of dry-barrel hydrant is designed to shear, or break in half at ground level, in case of vehicle impact.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "Firefighters turn the operating nut, which rotates a threaded stem.",
+   "sources": [
+    "https://kordfire.com/how-do-fire-hydrants-work-main-valve-and-drainage/"
+   ],
+   "quote": "When firefighters turn the operating nut, they rotate a threaded stem.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "The dry barrel drains automatically when not in use so it will not freeze and block water flow.",
+   "sources": [
+    "https://www.firehouse.com/careers-education/article/11289507/lessons-about-rural-firefighting"
+   ],
+   "quote": "when the dry-barrel hydrant is not in use, it has a barrel that automatically drains so it will not freeze and block water flow.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c14": {
+   "text": "The main valve seals water below ground and opens to let it into the barrel during use.",
+   "sources": [
+    "https://kordfire.com/how-do-fire-hydrants-work-main-valve-and-drainage/"
+   ],
+   "quote": "The main valve seals water below ground and opens to allow pressurized flow into the barrel during use.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c15": {
+   "text": "Hydrants can have sacrificial parts designed to break when a vehicle hits.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fire_hydrant"
+   ],
+   "quote": "sacrificial parts designed to break when hit by a vehicle",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c16": {
+   "text": "There is a breakaway connection between the hydrant sections and a breakaway coupling in the stem.",
+   "sources": [
+    "https://www.fireengineering.com/firefighting/the-fire-hydrant/"
+   ],
+   "quote": "a breakaway connection and a breakaway coupling in the stem",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c17": {
+   "text": "Illegally opened hydrants release large flows, which can drastically reduce water pressure.",
+   "sources": [
+    "https://www.nyc.gov/site/dep/news/25-025/dep-warns-against-illegally-opened-fire-hydrants-record-breaking-heatwave"
+   ],
+   "quote": "Illegally opened hydrants release more than 1,000 gallons of water per minute, which can drastically reduce water pressure.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c18": {
+   "text": "This compromises firefighting operations.",
+   "sources": [
+    "https://www.nyc.gov/site/dep/news/25-025/dep-warns-against-illegally-opened-fire-hydrants-record-breaking-heatwave"
+   ],
+   "quote": "This puts lives at risk by compromising firefighting operations",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

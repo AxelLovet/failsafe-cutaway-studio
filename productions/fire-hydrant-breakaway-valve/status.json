@@ -1,0 +1,21 @@
+{
+ "subject": "Fire hydrant breakaway valve",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-29 06:09",
+ "resumes": 0,
+ "topic": {
+  "subject": "Fire hydrant breakaway valve",
+  "mechanism": "Dry-barrel design, used where water could freeze. The main valve sits deep below ground at the bottom of a long stem, so the barrel above is normally empty. A breakable flange and a stem coupling at ground level snap when a car hits, and the valve below stays shut.",
+  "danger": "A car knocks the hydrant over. A broken water main outlet could flood the street and drain pressure that firefighters need.",
+  "true_story": "Birdsill Holly received US patent 94,749 for a fire hydrant on 14 September 1869. It is not documented here as the origin of the breakaway design.",
+  "why_it_works_on_screen": "One close-up of the ring of bolts at the base asks what it is for. The twist: a knocked-over dry-barrel hydrant is designed not to spout the movie geyser, because its valve is far underground. It is all cylinders, a stem and a disc. VERMILION goes on the buried valve, so paint the hydrant body another colour. Say 'designed to': one source says the valve 'usually' stays seated, and wet-barrel hydrants in warm regions behave differently.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Fire_hydrant",
+   "https://www.firehouse.com/careers-education/article/11289507/lessons-about-rural-firefighting",
+   "https://kordfire.com/how-do-fire-hydrants-work-main-valve-and-drainage/"
+  ]
+ },
+ "step": "final",
+ "updated": "2026-12-29 07:12"
+}
