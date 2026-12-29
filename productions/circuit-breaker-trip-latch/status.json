@@ -1,6 +1,6 @@
 {
  "subject": "Circuit breaker trip latch",
- "state": "working",
+ "state": "ready",
  "origin": "auto",
  "created": "2026-12-29 22:37",
  "resumes": 0,
@@ -15,6 +15,8 @@
    "https://patents.google.com/patent/US2425983"
   ]
  },
- "step": "final",
- "updated": "2026-12-29 23:27"
+ "step": "done",
+ "updated": "2026-12-29 23:54",
+ "ready_at": "2026-12-29T23:54:40Z",
+ "film": "52625511526"
 }
