@@ -1,6 +1,6 @@
 {
  "subject": "Airplane door plug seal",
- "state": "ready",
+ "state": "uploaded",
  "origin": "auto",
  "created": "2026-12-30 09:55",
  "resumes": 0,
@@ -19,5 +19,8 @@
  "step": "done",
  "updated": "2026-12-30 13:20",
  "ready_at": "2026-12-30T13:20:03Z",
- "film": "52744485170"
+ "film": "52744485170",
+ "youtube_id": "1PI0xoPoTEg",
+ "uploaded_at": "2026-12-30T13:55:21Z",
+ "fingerprint": "d99a90c078808fab"
 }
