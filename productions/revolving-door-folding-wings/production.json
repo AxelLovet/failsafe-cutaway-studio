@@ -25,12 +25,13 @@
   {
    "id": "hook",
    "pad": 0.35,
-   "estimate": 3.46,
+   "estimate": 3.83,
    "vo": {
-    "en": "This revolving door is built to fold apart."
+    "en": "In a panic, this revolving door can fold apart."
    },
    "claims": [
     "c4",
+    "c5",
     "c6"
    ],
    "picture": "Extreme macro cutaway of one revolving door wing where it meets the central post, filling the frame. A glossy vermilion ball sits in a notch in the post collar. On the very first frame the wing strains, the spring behind the ball squeezes, and the ball rides halfway out of the notch. Dark petrol behind, warm amber rim light."
@@ -60,7 +61,7 @@
     "c4",
     "c5"
    ],
-   "picture": "Same top view, closer. Vinyl figures press on two opposite wings from opposing sides, so the door stalls and shudders. Cut-in circle at the post: the spring compresses and the vermilion ball is squeezed out of its notch."
+   "picture": "Low side view at the figures' eye level: two tight groups of vinyl figures face each other through the glass, leaning hard on opposite wings, feet sliding, big heads pressed forward, while the stalled door shudders. On the release, snap cut to a full-frame macro of the post: the spring compresses and the vermilion ball jumps clear of its notch."
   },
   {
    "id": "fold",
@@ -78,40 +79,42 @@
   {
    "id": "story",
    "pad": 0.35,
-   "estimate": 8.65,
+   "estimate": 9.76,
    "vo": {
-    "en": "In nineteen forty-two, fire tore through Boston's Cocoanut Grove, killing four hundred ninety-two. Crowds piling against both sides jammed its revolving door."
+    "en": "In nineteen forty-two, fire swept Boston's Cocoanut Grove nightclub. Crowds pushing from both sides jammed its revolving door. The fire killed four hundred ninety-two people."
    },
    "claims": [
     "c8",
     "c9",
-    "c12"
+    "c13",
+    "c14"
    ],
    "picture": "A quiet, still doorway seen from the pavement at night: a closed, motionless revolving door in a plain toy-like facade, no people, no flames, no smoke. The camera drifts in very slowly while the dim amber lamp above fades to a low glow, then holds on the unmoving wings. Nothing is red."
   },
   {
    "id": "law",
    "pad": 0.35,
-   "estimate": 4.57,
+   "estimate": 5.31,
    "vo": {
-    "en": "Massachusetts then demanded folding wings, or a swinging door beside them."
+    "en": "Massachusetts then required a normal door beside it, or wings that fold flat."
    },
    "claims": [
     "c10",
     "c11"
    ],
-   "picture": "Bright cutaway entrance model. A revolving door's wings fold flat, then an ordinary hinged door beside it swings outward, spilling warm light. A vinyl figure steps through it. A small vermilion ball shows in the opened post."
+   "picture": "Two bright cutaway entrance models side by side on a petrol tabletop, clearly two alternatives. In the left one, an ordinary hinged door next to a revolving door swings outward, spilling warm light, and a vinyl figure steps through. Then in the right one, a lone revolving door's wings fold flat and another figure walks through. A small vermilion ball shows in its opened post."
   },
   {
    "id": "close",
    "pad": 1.0,
-   "estimate": 4.57,
+   "estimate": 4.94,
    "vo": {
-    "en": "So that door you push? Sometimes it saves you by breaking."
+    "en": "Next time you push one, remember: it may be built to fold."
    },
    "claims": [
     "c4",
-    "c5"
+    "c6",
+    "c7"
    ],
    "picture": "A vinyl figure pushes a wing in a gently turning door. The camera dives through the doll's-house top down to the post, ending in the same extreme close-up as the first frame, with the vermilion ball seated in its notch and the wing starting to strain."
   }
@@ -216,12 +219,21 @@
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
-  "c12": {
-   "text": "Bodies piled up on both sides of the revolving door and jammed it until it broke.",
+  "c13": {
+   "text": "Many people died trying to get out through the Cocoanut Grove revolving door.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Cocoanut_Grove_fire"
+    "https://www.celebrateboston.com/disasters/cocoanut-grove-fire.htm"
    ],
-   "quote": "Bodies piled up behind both sides of the revolving door, jamming it until it broke.",
+   "quote": "Many people died trying to exit through the revolving door",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c14": {
+   "text": "People pushed from both sides of that door, preventing escape.",
+   "sources": [
+    "https://www.celebrateboston.com/disasters/cocoanut-grove-fire.htm"
+   ],
+   "quote": "pushing from both sides and preventing escape.",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   }
