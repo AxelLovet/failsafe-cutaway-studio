@@ -1,0 +1,229 @@
+{
+ "id": "airplane-door-plug-seal",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "The Air Around You Is Holding This Plane Door Shut"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "AIR HOLDS",
+    "THIS DOOR"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "In flight, the air you breathe holds this door shut."
+   },
+   "claims": [
+    "c1",
+    "c2"
+   ],
+   "picture": "Extreme close-up of a big chunky aircraft door handle filling the frame, with a small oval window beside it showing clouds sliding past from the very first frame. A toy vinyl hand is already tugging the handle, which strains but does not budge. Soft pale arrows of air stream past the hand and press flat against the door skin. Warm amber light, dark petrol edges. Nothing red yet."
+  },
+  {
+   "id": "meet",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "It pushes the door, like a bath plug, onto red blocks."
+   },
+   "claims": [
+    "c2",
+    "c3"
+   ],
+   "picture": "Macro doll's-house cutaway through the door edge. The door's tapered, wedge-shaped edge is clearly visible as it drops into the matching sloped frame, like a plug into a socket. Pale air arrows shove the curved box door outward, and its grey stop pads land squarely on chunky vermilion stop blocks fixed in the frame. The blocks glow and the door settles with a tiny squash."
+  },
+  {
+   "id": "fly",
+   "pad": 0.35,
+   "estimate": 6.06,
+   "vo": {
+    "en": "At cruise, air leans on an A three twenty-one's front door with nearly eight tonnes."
+   },
+   "claims": [
+    "c10"
+   ],
+   "picture": "Wide doll's-house view of a toy airliner's front door high above clouds. Inside, chunky grey toy weight blocks drop one after another onto a big pale air arrow, eight in all with the last one slightly smaller, and the arrow leans their whole load flat against the door, which presses hard onto its vermilion blocks. Beside it, a vinyl passenger's hand tugs the handle again and again and gets nowhere."
+  },
+  {
+   "id": "handle",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "On a plug door like this, the handle first pulls it inward."
+   },
+   "claims": [
+    "c4"
+   ],
+   "picture": "Medium view inside a toy cabin with the plane parked at a gate. A big-headed vinyl flight attendant turns the large handle. Cutaway levers rotate and draw the whole door a short step into the cabin, leaving a visible gap behind the vermilion blocks."
+  },
+  {
+   "id": "clear",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "It also shifts forward, past the blocks, then swings out."
+   },
+   "claims": [
+    "c11",
+    "c5",
+    "c6"
+   ],
+   "picture": "Top-down cutaway with an arrow-clear view of the door edge. The door makes a distinct sideways step toward the nose, so each grey pad lines up with an open gap beside its vermilion block and visibly misses it. Only then does the two-stage hinge arm carry the door outward and forward through the frame in one smooth arc, staying parallel to the toy fuselage."
+  },
+  {
+   "id": "lock",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "A door without that plug fit has to trust its lock."
+   },
+   "claims": [
+    "c7"
+   ],
+   "picture": "Side-by-side tabletop models in front of a painted cloud sky. The shot opens with the right-hand plug door's tapered edge dropping into its sloped frame onto vermilion blocks. On the left, a flat straight-edged door with no blocks is held by one small grey latch that trembles as air arrows lean on it, while a big-headed vinyl engineer watches and frowns. Nothing breaks. On the right, the vermilion blocks take the whole load of the arrows while its own small latch sits slack and loose."
+  },
+  {
+   "id": "many",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Sitting by an emergency exit? On most airliners, it wedges shut too."
+   },
+   "claims": [
+    "c2",
+    "c8"
+   ],
+   "picture": "Close doll's-house view of a big-headed vinyl passenger in a window seat, their shoulder right against the small emergency exit. They turn their big head to look at it. The wall panel beside the shoulder opens like a little house front to show the curved plug door's tapered edge wedged onto its own vermilion stop blocks, with pale air arrows pressing it home."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 5.69,
+   "vo": {
+    "en": "So if the handle isn't holding it, take a breath and guess what is."
+   },
+   "claims": [
+    "c1",
+    "c2"
+   ],
+   "picture": "In flight, with clouds in the oval window. A seated vinyl passenger with a big head glances at the large handle and takes a visible breath. The view pushes in past them as pale air arrows lean the door onto the vermilion blocks, seen through a small cutaway, until the handle and window fill the frame, matching the first frame."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "At cruise the cabin is pressurized, and that air pressure pushes firmly against the door, sealing it to the frame.",
+   "sources": [
+    "https://www.airlineratings.com/articles/can-you-open-an-aircraft-door-mid-flight"
+   ],
+   "quote": "This air pressure pushes firmly against the door, sealing it to the fuselage frame.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "Higher pressure on one side forces a plug door into its socket.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Plug_door"
+   ],
+   "quote": "The higher pressure on one side forces the usually wedge-shaped door into its socket",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "Stops on the door contact matching stops on the fuselage.",
+   "sources": [
+    "https://patents.google.com/patent/US11691710"
+   ],
+   "quote": "The plurality of door pressure stops 122 contact a corresponding plurality of fuselage pressure stops 124",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "Turning the handle first moves the door inward.",
+   "sources": [
+    "https://patents.google.com/patent/US11691710"
+   ],
+   "quote": "a rotation of the handle 128 causes a first translation of the aircraft door 110 in an inward direction",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "The door stops then no longer touch the fuselage stops.",
+   "sources": [
+    "https://patents.google.com/patent/US11691710"
+   ],
+   "quote": "the plurality of door pressure stops no longer contact the corresponding plurality of fuselage pressure stops",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "The door then moves outward and forward.",
+   "sources": [
+    "https://patents.google.com/patent/US11691710"
+   ],
+   "quote": "causes a second translation of the aircraft door in an outward direction and a forward direction",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "A non-plug door depends on its locking mechanism to stay shut.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Plug_door"
+   ],
+   "quote": "A non-plug door relies on the strength of the locking mechanism to keep the door shut.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "Plug doors are used on most pressurized airliners, particularly for emergency exits and smaller passenger doors.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Plug_door"
+   ],
+   "quote": "Plug doors are used on most pressurized airliners, particularly for emergency exits and smaller passenger doors.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "Semi-plug doors are commonly used for main passenger doors.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Plug_door"
+   ],
+   "quote": "Semi-plug doors are therefore commonly used for main passenger doors.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "The cruise force is about 17,300 pounds on an A321 forward passenger door at flight level 350.",
+   "sources": [
+    "https://migflug.com/afterburner/can-you-open-a-plane-door-in-flight-asiana-8124-faa-2-psi/"
+   ],
+   "quote": "About 17,300 lbf (7.8 tonnes-force) on an A321 forward passenger door at FL350",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "Turning the handle moves the door both inward and forward.",
+   "sources": [
+    "https://patents.google.com/patent/US11691710"
+   ],
+   "quote": "causes a first translation of the aircraft door in an inward direction and a forward direction",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

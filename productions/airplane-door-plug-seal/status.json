@@ -1,0 +1,19 @@
+{
+ "subject": "Airplane door plug seal",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-30 09:55",
+ "resumes": 0,
+ "topic": {
+  "subject": "Airplane door plug seal",
+  "mechanism": "The door is a plug, larger at its stop pads than the opening. To open, the handle must first pull it inward and shift it off the frame stops before it can swing out. In flight, cabin air pushes the door against those stops. Build: a curved box door, a matching frame with stop blocks, handle, levers and a two-stage hinge arm. The stop blocks are the only VERMILION parts. One idea per shot: handle, inward step, stops meet, air pushes, door stays.",
+  "danger": "A door opening high in the sky, with a cabin full of people behind it.",
+  "true_story": "",
+  "why_it_works_on_screen": "Known everywhere and read instantly from a close shot of the big handle. Counter-intuitive fact: the air inside the cabin is what holds the door shut. Arrows of air can press toy figures' door into its frame, with no accident needed. Your plane window film got good views, though its watch-through was modest, so keep the explanation short. Accuracy note: many main doors are semi-plug or translating designs, so show a generic plug door and say 'many airliner doors', not 'all'. This is not the 'door plug' panel of Alaska Airlines 1282, so don't link the two.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Plug_door",
+   "https://patents.google.com/patent/US3004303",
+   "https://patents.google.com/patent/US11691710"
+  ]
+ }
+}
