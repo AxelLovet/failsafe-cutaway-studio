@@ -1,0 +1,208 @@
+{
+ "id": "car-gear-p-lock",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "One small finger can hold your parked car"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "WHAT P",
+    "REALLY DOES"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Behind this P, one finger stops your car rolling away."
+   },
+   "claims": [
+    "c1",
+    "c2"
+   ],
+   "picture": "Extreme close-up: a glossy letter P on a toy shift knob fills the frame. A thumb already slides the lever into place. A cutaway beneath shows a vermilion finger-shaped pawl swinging toward a big toothed wheel."
+  },
+  {
+   "id": "catch",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "It jams between two teeth, and the driven wheels stop turning."
+   },
+   "claims": [
+    "c2"
+   ],
+   "picture": "Macro cutaway: the vermilion pawl drops into a gap between two chunky teeth. The wheel jerks still. A shaft line runs to two toy car wheels, which stop with it."
+  },
+  {
+   "id": "linkage",
+   "pad": 0.35,
+   "estimate": 8.65,
+   "vo": {
+    "en": "Your hand doesn't force it in. It loads a spring. Tooth in the way? The car creeps, and the finger snaps in."
+   },
+   "claims": [
+    "c3",
+    "c4",
+    "c5",
+    "c8"
+   ],
+   "picture": "One continuous side view of the opened gearbox like a doll's house: a toy hand tips the lever, a steel rod slides, a coil spring squeezes behind a rounded cam, and the cam lifts the vermilion pawl until its tip lands on top of a tooth and waits, the spring quivering. The camera pulls back just enough to show one toy car wheel beside a fixed kerb mark. The car drifts only a tiny way past the mark, a gap arrives under the pawl, the pawl snaps in and everything stops."
+  },
+  {
+   "id": "fast",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "Still rolling fast? Usually it just clicks over the teeth, refusing to bite."
+   },
+   "claims": [
+    "c6"
+   ],
+   "picture": "Macro: the toothed wheel spins quickly. The vermilion pawl is knocked away again and again, hopping over the tooth tips without entering a gap."
+  },
+  {
+   "id": "brake",
+   "pad": 0.35,
+   "estimate": 6.43,
+   "vo": {
+    "en": "On a hill, your car's weight can overload that finger. Set the parking brake before P."
+   },
+   "claims": [
+    "c9",
+    "c10"
+   ],
+   "picture": "Wide view: a toy car on a sloping street under amber lamps. In a large cutaway window the car's weight twists the toothed wheel hard against the vermilion pawl, which strains and trembles. A big-headed figure pulls the parking brake lever, a steel pad clamps a rear wheel, and the pawl relaxes in its gap. The figure then slides the shift lever to P."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Since nineteen sixty-five, cars sold in America put Park first."
+   },
+   "claims": [
+    "c11"
+   ],
+   "picture": "Room with a figure: a toy showroom with a wall calendar made of blank flip cards turning. A big-headed driver sits at an open toy dashboard while shift position blocks slide into a row, the block with the letter P clicking into the first place. A small cutaway under it shows the vermilion pawl."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.94,
+   "vo": {
+    "en": "So every time you park, something small is waiting behind one letter."
+   },
+   "claims": [
+    "c1",
+    "c2"
+   ],
+   "picture": "Return to the extreme close-up of the letter P on the shift knob; the thumb arrives and begins sliding the lever, the vermilion pawl glowing and poised below, matching the first frame."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "A parking pawl locks up the automatic transmission when the shift lever is placed in park.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Parking_pawl"
+   ],
+   "quote": "that locks up the transmission when the transmission shift lever selector is placed in the park position.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "The pawl engages a notched wheel on the shaft, stopping it and the driven wheels.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Parking_pawl"
+   ],
+   "quote": "that engages in a notched wheel on the shaft, stopping it (and thus the driven wheels) from rotating.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "The mechanism includes a parking gear, pawl and actuator rod.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Parking_pawl"
+   ],
+   "quote": "The main components of a parking pawl mechanism are the parking gear, parking pawl, actuator rod,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "Linkages use a cam to move the pawl toward the toothed parking gear.",
+   "sources": [
+    "https://patents.google.com/patent/US4518066"
+   ],
+   "quote": "operate a mechanical linkage system including some form of cam means for effecting movement of a pawl",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "The vehicle drifts a short way to line up a gap with the pawl.",
+   "sources": [
+    "https://patents.google.com/patent/US4518066"
+   ],
+   "quote": "After the vehicle has drifted a short distance sufficient to align an inter-tooth space with the pawl,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "The mechanism is designed so the pawl tooth ratchets over the gear teeth until a safe engagement speed is reached.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Parking_pawl"
+   ],
+   "quote": "The mechanism assembly is designed so that the parking pawl tooth collides and overrides the parking gear teeth",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "A resilient (spring) member drives the pawl into its park position.",
+   "sources": [
+    "https://patents.google.com/patent/US4518066"
+   ],
+   "quote": "the resilient means acts to drive the pawl into its park position",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "On a hill, without proper parking, the vehicle's weight may put too much force on the parking pawl.",
+   "sources": [
+    "https://auto.manualsonline.com/manuals/mfg/chevrolet_1/2009_corvette.html?p=98"
+   ],
+   "quote": "the weight of the vehicle may put too much force on the parking pawl in the transmission.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "To prevent this, set the parking brake and then shift into Park.",
+   "sources": [
+    "https://auto.manualsonline.com/manuals/mfg/chevrolet_1/2009_corvette.html?p=98"
+   ],
+   "quote": "To prevent torque lock, set the parking brake and then shift into P (Park) properly",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "Park is the first lever position in all cars sold in the United States since 1965.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Parking_pawl"
+   ],
+   "quote": "is the first position of the lever (topmost on a column shift, frontmost on a floor shift) in all cars sold in the United States since 1965",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

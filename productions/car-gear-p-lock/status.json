@@ -1,0 +1,21 @@
+{
+ "subject": "Car gear P lock",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-30 04:10",
+ "resumes": 0,
+ "topic": {
+  "subject": "Car gear P lock",
+  "mechanism": "A toothed wheel sits on the gearbox output shaft. Moving the lever to P, through a rod and cam, presses a sprung lever (the pawl, in vermilion) into a gap between two teeth, which locks the shaft and the driven wheels. If a tooth is in the way, a spring holds the pawl ready until the wheel creeps to the next gap. Build: lever, rod, cam, spring, pawl, gear. Opening close-up: the letter P on the shift lever.",
+  "danger": "A parked car rolling away down a slope toward a toy figure, stopped short.",
+  "true_story": "In 1965 the Society of Automotive Engineers standard SAE J915 made Park the first position of the shift lever on cars sold in the US.",
+  "why_it_works_on_screen": "Best first: the P is read instantly, and one small red finger holding a whole car makes a clear one-idea shot. Counter-intuitive fact: if the car is still rolling fast enough, the pawl does not lock; it is knocked off the teeth and clicks over them until the car slows. State this as protective design, not as something to try. Many newer cars also use software or an electric actuator, so show it as the classic automatic gearbox.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Parking_pawl",
+   "https://patents.google.com/patent/US4200002",
+   "https://patents.google.com/patent/US4518066"
+  ]
+ },
+ "step": "scenes",
+ "updated": "2026-12-30 04:17"
+}

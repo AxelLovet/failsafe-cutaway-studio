@@ -1,0 +1,21 @@
+{
+ "subject": "Car hood safety catch",
+ "state": "rejected",
+ "origin": "auto",
+ "created": "2026-12-30 03:22",
+ "resumes": 0,
+ "topic": {
+  "subject": "Car hood safety catch",
+  "mechanism": "A sprung hook under the front of the hood. When the main latch lets go, the hood pops up only a few centimetres and the hook catches the striker. A person must move a small lever to free it. It builds from a striker bar, two hooks, a spring and a cable.",
+  "danger": "A hood that flies open at speed covers the windshield and the driver suddenly cannot see the road.",
+  "true_story": "",
+  "why_it_works_on_screen": "Almost everyone has fumbled for that hidden lever, which makes it a strong opening close-up: fingers-wide gap, a small vermilion hook holding the hood. The twist is that the annoying second step is the protection. US rule 49 CFR 571.113 requires a second latch position or a second latch on front-opening hoods that could block the driver's view. A toy car and a gust of wind show the danger with no crash.",
+  "source_urls": [
+   "https://www.law.cornell.edu/cfr/text/49/571.113",
+   "https://patents.google.com/patent/US6547291"
+  ]
+ },
+ "step": "film",
+ "updated": "2026-12-30 04:09",
+ "reason": "measurements failed: colour fidelity vs rendered frames 10.1/255 (hook)"
+}

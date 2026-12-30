@@ -1,0 +1,280 @@
+{
+ "id": "car-hood-safety-catch",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Why Your Car Hood Won't Open on the First Pull"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "HOOD STUCK?",
+    "ON PURPOSE"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.09,
+   "vo": {
+    "en": "Your car hood won't open. On purpose."
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "Extreme close-up of the front edge of a toy-like car hood filling the frame, with a gap one finger wide. On the first frame two big vinyl fingers are already tugging the edge upward. The hood jerks and stops against a small vermilion hook glowing in amber light inside the gap."
+  },
+  {
+   "id": "cable",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Your pull tugs a cable that frees the main latch."
+   },
+   "claims": [
+    "c3",
+    "c4"
+   ],
+   "picture": "Wider cutaway of a petrol-dark toy car with a big-headed vinyl driver pulling a handle under the dashboard. A grey cable slides forward through its sleeve to the front, where a grey main latch hook pivots and lets go of its striker bar."
+  },
+  {
+   "id": "pop",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "The hood jumps an inch or two, straight into a second hook."
+   },
+   "claims": [
+    "c1",
+    "c2",
+    "c5",
+    "c6"
+   ],
+   "picture": "Macro doll's-house cutaway of the hood's front edge seen from the side. The hood springs up off two squashed rubber bumpers. The dark metal striker bar hanging under it rises and slams into the curled top of the vermilion hook. The hood bounces once and stays held, a couple of finger widths open."
+  },
+  {
+   "id": "wind",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "If the main latch slips while driving, this stops your hood flying up."
+   },
+   "claims": [
+    "c1",
+    "c9"
+   ],
+   "picture": "A tiny toy car rolls along a tabletop road in dark petrol surroundings while a desk fan blows pale ribbons of wind at it. Its nose is cut away: the grey main latch visibly slips off its striker first, the hood jumps a little, and the vermilion hook catches it and holds it low. A faint ghost outline of the hood swings up over the windshield, showing what would have happened, then fades. The big-headed driver still sees the road and slows gently."
+  },
+  {
+   "id": "spring",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "It's spring-loaded, so reach under the hood and move its lever."
+   },
+   "claims": [
+    "c7",
+    "c8",
+    "c13",
+    "c14"
+   ],
+   "picture": "Very close cutaway of the vermilion hook on its pivot, with a coiled steel spring pressing it over the striker bar and its small vermilion lever sticking out below. The car is parked. A vinyl hand slides into the gap under the hood, finds the lever and pushes it sideways. The spring squeezes, the hook swings clear and the hood lifts."
+  },
+  {
+   "id": "rule",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "Even US law demands a backup on hoods that could block your view."
+   },
+   "claims": [
+    "c10"
+   ],
+   "picture": "A big-headed vinyl inspector at a desk unrolls a large side-view drawing of a car. A paper flap shaped like the hood flips up and completely covers the drawn windshield and the little drawn driver's eyes. The inspector folds it back down, slides a vermilion second-catch cutout under its front edge, and brings a dark rubber stamp down on the drawing with a firm nod."
+  },
+  {
+   "id": "recall",
+   "pad": 0.35,
+   "estimate": 6.06,
+   "vo": {
+    "en": "In twenty twenty, Nissan recalled some Altimas: a rusted hook could let hoods open mid-drive."
+   },
+   "claims": [
+    "c11",
+    "c12",
+    "c15",
+    "c16"
+   ],
+   "picture": "A toy sedan on a workshop lift in a cutaway garage. A vinyl mechanic leans over an enlarged view of the vermilion hook, which gathers a dull brown crust and binds, tipped open. The striker bar slides past it without being caught. Beside it, a small model of the same sedan shows its hood starting to lift as the mechanic's eyes widen."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.57,
+   "vo": {
+    "en": "So next time your hood refuses, thank that little second hook."
+   },
+   "claims": [
+    "c1",
+    "c9"
+   ],
+   "picture": "A vinyl figure's fingers tug at the narrow gap under the hood while the camera pushes in past them to the small clean vermilion hook holding the striker. The figure's big head tips in a small grateful nod. It ends on the same extreme close-up as the opening frame, fingers tugging."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "A secondary latch holds the hood partly open after the primary latch releases it.",
+   "sources": [
+    "https://patents.google.com/patent/US6547291"
+   ],
+   "quote": "a secondary latch for holding the hood in a partially open position after it is initially released by the primary latch",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "The striker moves up until the hook end of the secondary latch stops and holds it.",
+   "sources": [
+    "https://patents.google.com/patent/US6547291"
+   ],
+   "quote": "until it is stopped and held by the upper hook end 92 of the secondary latch member",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "The release pull travels through the cable to the primary latch.",
+   "sources": [
+    "https://engineerfix.com/how-does-a-hood-latch-work/"
+   ],
+   "quote": "travels through the protective cable housing to the primary latch assembly",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "An internal hook pivots and releases the striker.",
+   "sources": [
+    "https://engineerfix.com/how-does-a-hood-latch-work/"
+   ],
+   "quote": "internal hook mechanism to pivot and release the striker",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "The released hood rises, leaving a gap of an inch or two.",
+   "sources": [
+    "https://engineerfix.com/how-does-a-hood-latch-work/"
+   ],
+   "quote": "often due to compressed rubber bumpers, creating a gap of an inch or two",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "The secondary latch hook stops and holds the rising striker.",
+   "sources": [
+    "https://patents.google.com/patent/US6547291"
+   ],
+   "quote": "until it is stopped and held by the upper hook end 92 of the secondary latch member",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "A spring pushes the secondary latch member toward its latched position.",
+   "sources": [
+    "https://patents.google.com/patent/US6547291"
+   ],
+   "quote": "of the secondary latch member 90 to bias the secondary latch member to its latched position",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "The secondary latch is moved by hand to unlatch it.",
+   "sources": [
+    "https://patents.google.com/patent/US6547291"
+   ],
+   "quote": "The secondary latch member 90 can then be manually moved to its unlatched position",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "The secondary latch prevents the hood from opening inadvertently during travel.",
+   "sources": [
+    "https://patents.google.com/patent/US6547291"
+   ],
+   "quote": "The operation of the secondary latch thus prevent inadvertent opening of the hood during vehicle travel",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "US rules require a second latch position or second latch system for front-opening hoods that can obstruct the driver's view.",
+   "sources": [
+    "https://www.law.cornell.edu/cfr/text/49/571.113"
+   ],
+   "quote": "through the windshield must be provided with a second latch position on the hood latch system or with a second hood latch system",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "Nissan recalled certain Altima vehicles from model years 2013 to 2018.",
+   "sources": [
+    "http://auto-recalls.justia.com/nissan/altima/2013/20v315000/"
+   ],
+   "quote": "is recalling certain model year 2013-2018 Nissan Altima vehicles",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "Corrosion may make the secondary latch bind and stay unlatched.",
+   "sources": [
+    "http://auto-recalls.justia.com/nissan/altima/2013/20v315000/"
+   ],
+   "quote": "Corrosion to the secondary latch may cause it to bind and remain in the unlatched position",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c13": {
+   "text": "The secondary safety latch is a spring-loaded lever.",
+   "sources": [
+    "https://engineerfix.com/how-does-a-hood-latch-work/"
+   ],
+   "quote": "the secondary safety latch, a smaller, spring-loaded lever",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c14": {
+   "text": "The secondary lever is pushed or pulled to move it out of the striker's path.",
+   "sources": [
+    "https://engineerfix.com/how-does-a-hood-latch-work/"
+   ],
+   "quote": "push or pull the secondary lever to pivot it out of the striker's path",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c15": {
+   "text": "The hood could unexpectedly open while driving, raising the risk of a crash.",
+   "sources": [
+    "http://auto-recalls.justia.com/nissan/altima/2013/20v315000/"
+   ],
+   "quote": "the hood could unexpectedly open while driving, increasing the risk of a vehicle crash",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c16": {
+   "text": "The Nissan recall affecting 1.8 million car owners was in 2020.",
+   "sources": [
+    "https://ibtimes.com/nissan-recall-2020-18-million-car-owners-are-affected-recall-2988769"
+   ],
+   "quote": "Nissan Recall 2020: 1.8 Million Car Owners Are Affected By This Recall",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}
