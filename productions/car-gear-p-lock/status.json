@@ -1,6 +1,6 @@
 {
  "subject": "Car gear P lock",
- "state": "working",
+ "state": "ready",
  "origin": "auto",
  "created": "2026-12-30 04:10",
  "resumes": 0,
@@ -16,6 +16,8 @@
    "https://patents.google.com/patent/US4518066"
   ]
  },
- "step": "final",
- "updated": "2026-12-30 06:43"
+ "step": "done",
+ "updated": "2026-12-30 07:32",
+ "ready_at": "2026-12-30T07:32:54Z",
+ "film": "52693807165"
 }
