@@ -1,0 +1,218 @@
+{
+ "id": "lawn-mower-handle-bar",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Why You Have to Hold That Bar on Your Lawn Mower"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "LET GO.",
+    "BLADE STOPS"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Let go of this mower bar, and the blade stops."
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "Extreme close-up: a big-headed toy hand's vinyl fingers squeeze a chunky black control bar against the mower handle, large in the foreground. Directly below the hand, the same frame looks down through a cutaway window in the deck at the blade, spinning fast in a bright amber-lit blur. On the first frame the fingers are already opening. The bar springs away, its cable jerks, and the blade visibly slows until its shape stands still as the buzzing handle goes quiet. Dark petrol backdrop, warm amber rim light."
+  },
+  {
+   "id": "clear",
+   "pad": 0.35,
+   "estimate": 3.09,
+   "vo": {
+    "en": "That blade mostly catches feet and hands."
+   },
+   "claims": [
+    "c6"
+   ],
+   "picture": "High wide view on a dusk toy lawn: a big-headed vinyl figure lets go of the handle, and in a see-through patch in the deck the small vermilion pad snaps onto the flywheel and the blade stops. The figure then walks round to the front of the mower, kneeling toward a clump of grass by the deck. A soft amber light picks out the figure's shoe and reaching hand beside the deck edge. The figure is unharmed."
+  },
+  {
+   "id": "snap",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "A spring snaps this red pad onto the flywheel, stopping the blade."
+   },
+   "claims": [
+    "c3",
+    "c4",
+    "c10"
+   ],
+   "picture": "Macro doll's-house cutaway of the whole engine and deck in one view: a large finned flywheel spins on top, with one straight shaft running down to the blade under the deck. A fat coil spring pulls and swings a vermilion brake arm with a curved vermilion pad hard against the flywheel rim. The camera starts tight on the contact, then tilts down the shaft as flywheel, shaft and blade slow together until the blade is clear and still."
+  },
+  {
+   "id": "spark",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "The same red arm kills the spark, so the engine quits."
+   },
+   "claims": [
+    "c5"
+   ],
+   "picture": "Macro cutaway beside the flywheel: as the vermilion arm swings in, its heel touches a small brass contact. A glowing amber bead travelling along a wire toward a toy spark plug is diverted down into the metal engine block, and the plug's tiny flash goes dark."
+  },
+  {
+   "id": "pull",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Squeeze the bar, and a cable drags the pad away."
+   },
+   "claims": [
+    "c2"
+   ],
+   "picture": "Wide cutaway showing the whole chain in one view: toy hand squeezes the bar to the handle, a thick cable inside its clear sleeve slides upward along the handle, tugs the vermilion arm, and the vermilion pad lifts off the flywheel while the spring stretches."
+  },
+  {
+   "id": "careful",
+   "pad": 0.35,
+   "estimate": 8.28,
+   "vo": {
+    "en": "Why isn't being careful enough? Some people get hurt doing a job they wrongly think keeps their hands and feet clear."
+   },
+   "claims": [
+    "c11"
+   ],
+   "picture": "Medium side cutaway of the mower on the dusk lawn: a big-headed vinyl figure crouches at the front, confidently reaching to pull a grass clump by the deck edge. The deck turns see-through, showing that the hidden blade's circular path, drawn as a soft amber ring, lies very close to the fingers and shoe. Up at the handle the released bar stands open, the vermilion pad is clamped on the flywheel, and the blade is still. The figure is unharmed."
+  },
+  {
+   "id": "rule",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "American rules give the blade just three seconds to stop."
+   },
+   "claims": [
+    "c8",
+    "c9"
+   ],
+   "picture": "One held view: a large three-segment amber dial stands beside a toy mower's cutaway deck. The bar is released and the dial empties segment by segment as the blade spins down, coming to rest before the last segment runs out, with the vermilion pad clamped on the flywheel above. Small on-screen text reads: walk-behind rotary mowers made after June 30, 1982."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.94,
+   "vo": {
+    "en": "That bar you keep squeezing is waiting for you to let go."
+   },
+   "claims": [
+    "c1",
+    "c3"
+   ],
+   "picture": "Medium close view: the toy figure mows, both hands holding the bar. A thin cutaway line follows the cable down to the vermilion arm, its spring stretched and quivering, ready. The camera glides back to the opening composition: an extreme close-up of the fingers on the bar with the blade spinning in the deck cutaway below, and the fingers begin to loosen, matching the first frame."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "Letting go of the mower's safety lever shuts off the engine and stops the blade.",
+   "sources": [
+    "https://www.ifixit.com/News/16824/how-lawn-mowers-work"
+   ],
+   "quote": "The moment you let go of it, the engine will shut off and the blade will stop spinning.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "Pulling the bail against the handle makes a cable pull the brake pad off the flywheel.",
+   "sources": [
+    "https://www.manualslib.com/manual/1062134/Mtd-C-Series.html?page=21"
+   ],
+   "quote": "When the bail is pulled against the handle bar, the engine control cable pulls the engine brake pad away from the flywheel releasing the brake.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "A spring pushes the brake arm toward the braking position.",
+   "sources": [
+    "https://patents.google.com/patent/US4419857A/en"
+   ],
+   "quote": "a spring biasing the brake arm toward the braking position",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "The brake surface presses on the flywheel to stop it turning.",
+   "sources": [
+    "https://patents.google.com/patent/US4419857A/en"
+   ],
+   "quote": "the brake surface 63 engages the peripheral surface 67 on the flywheel 23 to prevent rotary movement thereof",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "The mechanism grounds the ignition, acting as a kill switch.",
+   "sources": [
+    "https://www.ifixit.com/News/16824/how-lawn-mowers-work"
+   ],
+   "quote": "It grounds out the ignition to act as a spark plug kill switch of sorts",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "The US standard aims to reduce injuries from contact with the rotating blade, mainly to foot and hand.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/CFR-2012-title16-vol2/xml/CFR-2012-title16-vol2-part1205.xml"
+   ],
+   "quote": "caused by contact, primarily of the foot and hand, with the rotating blade of the mower.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "The US standard applies to rotary walk-behind mowers made after June 30, 1982.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/CFR-2012-title16-vol2/xml/CFR-2012-title16-vol2-part1205.xml"
+   ],
+   "quote": "all rotary walk behind power lawn mowers manufactured after June 30, 1982",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "The blade must come to a complete stop within three seconds after the control is released.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/CFR-2012-title16-vol2/xml/CFR-2012-title16-vol2-part1205.xml"
+   ],
+   "quote": "to come to a complete stop within 3.0 seconds after release of the control.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "Braking the flywheel stops the engine and the blade.",
+   "sources": [
+    "https://www.ifixit.com/News/16824/how-lawn-mowers-work"
+   ],
+   "quote": "it applies a brake to the flywheel to stop the engine (and the blade) quickly.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "Some blade injuries happen while people do a task they wrongly believe will keep hand or foot out of the blade's path.",
+   "sources": [
+    "https://www.law.cornell.edu/cfr/text/16/1205.8"
+   ],
+   "quote": "performing some task which they erroneously believe will not bring their hand or foot into the path of the blade.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

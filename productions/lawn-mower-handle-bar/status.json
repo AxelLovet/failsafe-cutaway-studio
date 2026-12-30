@@ -1,0 +1,21 @@
+{
+ "subject": "Lawn mower handle bar",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-30 13:57",
+ "resumes": 0,
+ "topic": {
+  "subject": "Lawn mower handle bar",
+  "mechanism": "Holding the bar against the handle pulls a cable that swings a brake pad off the engine's flywheel. Let go and a spring snaps the pad back onto the flywheel and grounds the spark, so the blade stops. Some mowers use a blade clutch and brake instead; show only the flywheel version. Vermilion part: the brake arm and pad.",
+  "danger": "A spinning blade under the deck while someone walks round to the front to clear grass.",
+  "true_story": "A US federal safety standard in force since June 30, 1982 requires walk-behind rotary mowers to stop the blade within three seconds of releasing the control. CPSC linked a later fall in injuries largely to compliance with it.",
+  "why_it_works_on_screen": "Many people have wondered why the second bar must be squeezed the whole time. The opening can be a toy hand letting go and the whole machine falling silent. Bar, cable, spring, arm and flywheel form one visible chain of cause and effect. The only grip needed is a rigid bar held or released.",
+  "source_urls": [
+   "https://www.cpsc.gov/s3fs-public/5126WalkBehindPowerMowerFactSheet.pdf",
+   "https://patents.google.com/patent/CA2038144C/en",
+   "https://www.ifixit.com/News/16824/how-lawn-mowers-work"
+  ]
+ },
+ "step": "scenes",
+ "updated": "2026-12-30 14:04"
+}
