@@ -1,0 +1,19 @@
+{
+ "subject": "Revolving door folding wings",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-30 18:59",
+ "resumes": 0,
+ "topic": {
+  "subject": "Revolving door folding wings",
+  "mechanism": "Each wing is held on the central post by a spring-loaded ball seated in a notch. Normal pushing turns the door. A much harder push from a crowd forces the ball out, and the wings fold flat like a book, opening a way through. The ball catch is the VERMILION part. It comes from an older patent design; many modern doors use other catches, some held by magnets.",
+  "danger": "A crowd pushes from both sides, the door cannot turn, and people are trapped in the only way out.",
+  "true_story": "At the 1942 Cocoanut Grove nightclub fire in Boston, the single revolving door at the entrance jammed, and 492 people died in the fire. Massachusetts then passed a 1943 law requiring revolving doors to be flanked by hinged doors or made collapsible. Show it only as a quiet, still doorway.",
+  "why_it_works_on_screen": "Almost everyone knows this door at a glance. Hook: a close-up of the little ball in its notch at the post, and the question of why a door is built to come apart. The twist is that the door saves you by 'breaking'. A top-down doll's-house view makes the folding clear in one shot.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Revolving_door",
+   "https://patents.google.com/patent/US2043780A/en",
+   "https://en.wikipedia.org/wiki/Cocoanut_Grove_fire"
+  ]
+ }
+}

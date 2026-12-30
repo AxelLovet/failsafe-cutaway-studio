@@ -1,0 +1,229 @@
+{
+ "id": "revolving-door-folding-wings",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Why Is a Revolving Door Built to Fold Apart?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "BUILT TO",
+    "FOLD APART"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "This revolving door is built to fold apart."
+   },
+   "claims": [
+    "c4",
+    "c6"
+   ],
+   "picture": "Extreme macro cutaway of one revolving door wing where it meets the central post, filling the frame. A glossy vermilion ball sits in a notch in the post collar. On the very first frame the wing strains, the spring behind the ball squeezes, and the ball rides halfway out of the notch. Dark petrol behind, warm amber rim light."
+  },
+  {
+   "id": "catch",
+   "pad": 0.35,
+   "estimate": 6.43,
+   "vo": {
+    "en": "Push normally, and a spring keeps this red ball in its notch, so the door turns."
+   },
+   "claims": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "picture": "Top-down doll's-house cutaway of the round door drum with four wings, the post sliced open so the coil spring and vermilion ball are visible. A big-headed vinyl figure pushes one wing and strolls round. The spring holds the ball snugly in its notch while all four wings turn together with the post."
+  },
+  {
+   "id": "crowd",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "But when a panicked crowd shoves opposite wings, the red ball pops out."
+   },
+   "claims": [
+    "c4",
+    "c5"
+   ],
+   "picture": "Same top view, closer. Vinyl figures press on two opposite wings from opposing sides, so the door stalls and shudders. Cut-in circle at the post: the spring compresses and the vermilion ball is squeezed out of its notch."
+  },
+  {
+   "id": "fold",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "The wings fold flat, opening a path on both sides."
+   },
+   "claims": [
+    "c6",
+    "c7"
+   ],
+   "picture": "Straight top-down doll's-house view. The four wings swing like book pages into one flat line, two on each side of the post, and two clear lanes light up amber. Figures walk calmly out through both lanes. The vermilion balls glow at the center."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 8.65,
+   "vo": {
+    "en": "In nineteen forty-two, fire tore through Boston's Cocoanut Grove, killing four hundred ninety-two. Crowds piling against both sides jammed its revolving door."
+   },
+   "claims": [
+    "c8",
+    "c9",
+    "c12"
+   ],
+   "picture": "A quiet, still doorway seen from the pavement at night: a closed, motionless revolving door in a plain toy-like facade, no people, no flames, no smoke. The camera drifts in very slowly while the dim amber lamp above fades to a low glow, then holds on the unmoving wings. Nothing is red."
+  },
+  {
+   "id": "law",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "Massachusetts then demanded folding wings, or a swinging door beside them."
+   },
+   "claims": [
+    "c10",
+    "c11"
+   ],
+   "picture": "Bright cutaway entrance model. A revolving door's wings fold flat, then an ordinary hinged door beside it swings outward, spilling warm light. A vinyl figure steps through it. A small vermilion ball shows in the opened post."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.57,
+   "vo": {
+    "en": "So that door you push? Sometimes it saves you by breaking."
+   },
+   "claims": [
+    "c4",
+    "c5"
+   ],
+   "picture": "A vinyl figure pushes a wing in a gently turning door. The camera dives through the doll's-house top down to the post, ending in the same extreme close-up as the first frame, with the vermilion ball seated in its notch and the wing starting to strain."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "A spring normally holds the detent in the recess.",
+   "sources": [
+    "https://patents.google.com/patent/US2043780A/en"
+   ],
+   "quote": "A spring 23 is provided so as to normally hold the detent in engagement with the recess",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "The detent can be a ball held in a socket in the door wing.",
+   "sources": [
+    "https://patents.google.com/patent/US2043780A/en"
+   ],
+   "quote": "such as a ball detent 2! held in a socket in the door wing",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "The detent holds under the normal pressure of revolving the door.",
+   "sources": [
+    "https://patents.google.com/patent/US2043780A/en"
+   ],
+   "quote": "under the normal pressure exerted upon the door wing in revolving the door",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "Excessive pressure releases the detent from the recess.",
+   "sources": [
+    "https://patents.google.com/patent/US2043780A/en"
+   ],
+   "quote": "permit the detent to release its engagement with the recess under excessive pressure",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "The excessive pressure is on opposing wings, as in a panic.",
+   "sources": [
+    "https://patents.google.com/patent/US2043780A/en"
+   ],
+   "quote": "under excessive pressure exerted upon opposing door wings, as during a panic.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "Collapsed, the wings are folded two on either side of the central shaft.",
+   "sources": [
+    "https://patents.google.com/patent/US2043780A/en"
+   ],
+   "quote": "collapsed or the wings have been folded, two on either side of the central shaft.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "The bookfold design lets all wings break away together.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Revolving_door"
+   ],
+   "quote": "design, which allows all three or four wings to be broken away together.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "At Cocoanut Grove, the single revolving door at the main entrance was rendered useless in the panic.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cocoanut_Grove_fire"
+   ],
+   "quote": "main entrance was a single revolving door, which was rendered useless as the crowd stampeded",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "The fire of November 28, 1942 resulted in 492 deaths.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cocoanut_Grove_fire"
+   ],
+   "quote": "on November 28, 1942, which resulted in the deaths of 492 people",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "New law: revolving doors used for egress must be flanked by an outward-swinging door, or be changed.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cocoanut_Grove_fire"
+   ],
+   "quote": "revolving doors used for egress must either be flanked by at least one normal, outward-swinging door",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "The alternative was retrofitting so the door leaves fold flat.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cocoanut_Grove_fire"
+   ],
+   "quote": "retrofitted to permit the individual door leaves to fold flat to permit free-flowing traffic",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "Bodies piled up on both sides of the revolving door and jammed it until it broke.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cocoanut_Grove_fire"
+   ],
+   "quote": "Bodies piled up behind both sides of the revolving door, jamming it until it broke.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}
