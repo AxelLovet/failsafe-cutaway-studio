@@ -1,6 +1,6 @@
 {
  "subject": "Airplane door plug seal",
- "state": "working",
+ "state": "ready",
  "origin": "auto",
  "created": "2026-12-30 09:55",
  "resumes": 0,
@@ -16,6 +16,8 @@
    "https://patents.google.com/patent/US11691710"
   ]
  },
- "step": "final",
- "updated": "2026-12-30 12:43"
+ "step": "done",
+ "updated": "2026-12-30 13:20",
+ "ready_at": "2026-12-30T13:20:03Z",
+ "film": "52744485170"
 }
