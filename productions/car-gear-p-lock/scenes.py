@@ -314,7 +314,8 @@ def shot_fast(D, E):
 
 # --- on a hill --------------------------------------------------------------------------------
 def fender(x, m, parent):
-    a = [math.radians(8 + 164 * i / 18) for i in range(19)]
+    a0 = 32 if x < 0 else 8                                          # the rear one ends higher: room for the big brake shoe
+    a = [math.radians(a0 + (172 - a0) * i / 18) for i in range(19)]
     prism([(.56 * math.cos(q), .56 * math.sin(q)) for q in a] + [(.485 * math.cos(q), .485 * math.sin(q)) for q in reversed(a)], .34, m, parent, (x, -.60, .42), bevel=.015)
 
 def toycar(parent, turn):
@@ -349,11 +350,17 @@ def shot_brake(D, E):
         box((2.1, 1.4, top + 4), (x, 5.6, (top - 4) / 2), mat("paint", c, .6), None, .02); box((2.24, 1.6, .16), (x, 5.6, top), mat("vinyl", (.80, .70, .52), .6), None, .03)
         for a in (-.5, .5):
             for r in range(3): z = -.30 + r * 1.35 - .15 * x; box((.62, .06, .86), (x + a, 4.88, z), mat("vinyl", (.80, .70, .52), .6), None, .02); box((.48, .06, .72), (x + a, 4.85, z), mat("emit", (1, .66, .30), emit=1.5 if (i + r) % 3 else .35), None, 0); box((.04, .08, .72), (x + a, 4.82, z), DARK(), None, 0)
-    rise = lambda t: .22 + .78 * smooth(st - .25, st + .45, t)
-    load = lambda t: rise(t) * (1 - smooth(se - .08, se + .25, t)); pull = lambda t: smooth(se - .80, se, t)
-    # the opened gearbox hangs between two street lamps behind the car
-    th = lambda t: .012 + .055 * load(t) + .016 * load(t) * wob(t, 3, 9); dl = lambda t: max(0, .105 * load(t) + .055 * load(t) * wob(t, 5, 10))
-    mech(th, lambda t: 1., dl, (1.01, 1.30, 2.17), .92)
+    # the weight arrives in two steps: the tooth meets the finger, then leans on it; the brake takes it away again
+    first = lambda t: .12 * smooth(.05, .9, t) + .88 * smooth(st - .30, st + .30, t); second = lambda t: smooth(st + .62, st + .95, t)
+    free = lambda t: 1 - smooth(se + .50, se + 1.0, t); held = lambda t: smooth(se - .10, se, t)
+    load = lambda t: smooth(st, st + .35, t) * (.45 + .55 * second(t)) * free(t); pull = lambda t: smooth(se - .80, se, t)
+    shiver = lambda t: load(t) * (1 - .75 * held(t))
+    # the opened gearbox hangs between two street lamps behind the car; the finger never leaves its gap
+    th = lambda t: lerp(.0, -.035 + .090 * first(t) + .020 * second(t), free(t)) + .004 * shiver(t) * math.sin(41 * t)
+    M = mech(th, lambda t: 1., lambda t: .004 * load(t), (1.01, 1.30, 2.17), .92)
+    bake(M["pawl"], loc=lambda t: (-.95 + .016 * second(t) * free(t) + .005 * shiver(t) * math.sin(41 * t), 0, 1.15 + .007 * shiver(t) * math.sin(53 * t + 1)),
+         rot=lambda t: (0, -(.010 * load(t) + .024 * shiver(t) * math.sin(47 * t)), 0))
+    for i, s in enumerate((st + .28, st + .90)): sparks((.93, 1.12, 3.0), s, s + .08, 12, direction=(-.3, -.8, .8), speed=1.5, spread=.4, seed=i, size=.009)
     for x in (-1.95, 1.95):
         cyl(.075, 6.2, (x, 2.24, 1.25), DARK(), None, n=20); lathe([(.20, 0), (.16, .25), (.09, .45)], DARK(), None, (x, 2.24, -1.4 - .15 * x), n=20)
         sx = .85 if x < 0 else -.85; tube([(x, 2.24, 4.3), (x + sx * .2, 2.0, 4.6), (x + sx * .7, 1.2, 4.6), (x + sx, .9, 4.38)], .045, DARK())
@@ -361,41 +368,49 @@ def shot_brake(D, E):
         box((.24, .24, .24), (x, 2.16, 1.4), BRASS(), None, .03); box((.24, .24, .24), (x, 2.16, 3.2), BRASS(), None, .03)
     prism([(.35, -.55), (.60, -.55), (2.0, .95), (-2.0, .95)], .02, own("beam", (1, .74, .40), .13, .55), None, (0, 1.05, 0), bevel=0)
     # car and driver: the car sags downhill onto the pawl, then stays where the brake holds it
-    dx = lambda t: -.10 + .13 * rise(t) + .012 * load(t) * wob(t, 8, 7); C = empty((0, 0, 0), S); bake(C, loc=lambda t: (dx(t), 0, 0)); toycar(C, lambda t: dx(t) / .42)
+    dx = lambda t: -.12 + .13 * first(t) + .035 * second(t) + .010 * load(t) * (1 - held(t)) * wob(t, 8, 7); C = empty((0, 0, 0), S); bake(C, loc=lambda t: (dx(t), 0, 0)); toycar(C, lambda t: dx(t) / .42)
     xr = -.28; f = sit(person((xr, 0, .34), parent=C, yaw=HALF, **HERO)); steering((.30, .10, 1.10), (0, -1.0, 0), .20, C)
+    ball(.088, (0, 0, -.335), mat("vinyl", SKIN, .42), f.arm["L"], (1, .9, 1), n=22)            # mitten that closes around the grip
     pb = lambda t: lerp(-.55, .45, pull(t)) - .10 * smooth(se - 1.2, se - .85, t) * (1 - pull(t))
     out = lambda t: math.asin(clamp(.642 / math.cos(pb(t)), 0, .98))
     lean = lambda t: lerp(.08, -.12, pull(t)) * (1 - smooth(se + .15, se + .55, t))
     pa = lambda t: lerp(lerp(pb(t), -1.25, smooth(se + .12, se + .50, t)), -1.78, smooth(se + .50, se + .90, t))
     f.arms(lambda t: {"L": (pa(t), lerp(out(t), .12, smooth(se + .15, se + .60, t))), "R": (-1.15, .05)})
     f.blink([.7, 2.3, 4.4]); f.brow(lambda t: (.02 * load(t), -.35 * load(t))); bake(f.head, rot=lambda t: (.08 + .10 * pull(t), .05 * load(t), -.62 + .22 * smooth(se, se + .4, t))); bake(f.body, rot=lambda t: (lean(t), 0, 0))
-    # big parking brake lever outside the seat: its angle follows the hand until the brake is set
-    px, py, pz = -.22, -.44, .62
+    # thick parking brake lever outside the seat: its angle follows the hand until the brake is set
+    px, py, pz, q0 = -.22, -.46, .62, .26
     def hold(t):
         t = min(t, se); a, p, o = lean(t), pb(t), out(t); sp, cc = math.sin(p), math.cos(p) * math.cos(o)
         x = xr + .4 * math.sin(a) - .335 * (sp * math.cos(a) + cc * math.sin(a)); z = .84 + .4 * math.cos(a) + .335 * (sp * math.sin(a) - cc * math.cos(a))
         return math.atan2(x - px, z - pz)
-    Lb = empty((px, py, pz), C); bake(Lb, rot=lambda t: (0, hold(t), 0))
-    cyl(.027, .40, (0, 0, .18), STEEL(), Lb, n=18); capsule(.046, .046, .20, (0, 0, .52), mat("vinyl", (.95, .88, .70), .35), Lb, n=20); lathe([(.034, 0), (.052, .01), (.052, .035), (.034, .045)], BRASS(), Lb, (0, 0, .245), n=20)
-    pin(.075, .10, (0, 0, 0), BRASS(), Lb); bolt((0, -.05, 0), .035, Lb, DARK()); box((.13, .08, .30), (px, py, pz - .14), DARK(), C, .02)
-    pin(.026, .26, (0, -.11, .20), STEEL(), Lb, 16); pin(.05, .05, (0, -.215, .20), BRASS(), Lb, 20)
-    # push rod and chunky brass shoe that closes on the tread of the rear wheel
-    cx, cz = (lambda t: px + .20 * math.sin(hold(t))), (lambda t: pz + .20 * math.cos(hold(t)))
-    xe = cx(se); off = lambda t: max(0, cx(t) - xe); sh = empty((-1.15, -.62, .42), C); bake(sh, loc=lambda t: (-1.15 + off(t), -.62, .42))
-    an = [math.radians(-38 + 40 * i / 14) for i in range(15)]; arc = lambda r, seq: [(r * math.cos(q), r * math.sin(q)) for q in seq]
-    prism(arc(.468, an) + arc(.421, an[::-1]), .34, mat("vinyl", (.05, .045, .04), .8), sh, bevel=.006); prism(arc(.605, an) + arc(.466, an[::-1]), .38, BRASS(), sh, bevel=.018)
-    for q in (-.10, -.32, -.54): bolt((.535 * math.cos(q), -.19, .535 * math.sin(q)), .026, sh, STEEL())
-    box((.10, .14, .12), (.615, 0, -.03), STEEL(), sh, .02); pin(.045, .20, (.625, 0, -.02), BRASS(), sh, 20)
-    cyl(.034, .48, (.82, 0, -.14), STEEL(), sh, (0, HALF, 0), 18); box((.11, .28, .15), (-.24, -.57, .28), DARK(), C, .02); bolt((-.24, -.71, .28), .03, C)
-    Rd = empty((0, -.62, 0), C); bake(Rd, loc=lambda t: (cx(t), -.62, cz(t)), rot=lambda t: (0, math.atan2(-.525 + off(t) - cx(t), .40 - cz(t)), 0)); cyl(.030, .45, (0, 0, .225), STEEL(), Rd, n=18)
+    BR = mat("metal", (.62, .65, .68), .28); Lb = empty((px, py, pz), C); bake(Lb, rot=lambda t: (0, hold(t), 0))
+    cyl(.050, .42, (0, 0, .19), BR, Lb, n=22); capsule(.064, .064, .30, (0, 0, .67), mat("vinyl", (.95, .88, .70), .35), Lb, n=24)
+    lathe([(.052, 0), (.078, .01), (.078, .045), (.052, .055)], BRASS(), Lb, (0, 0, .285), n=24); lathe([(.036, 0), (.036, .05), (.028, .065), (.001, .07)], BRASS(), Lb, (0, 0, .725), n=20)
+    pin(.105, .11, (0, 0, 0), BRASS(), Lb); bolt((0, -.055, 0), .045, Lb, DARK()); box((.17, .08, .30), (px, py, pz - .14), DARK(), C, .02)
+    pin(.034, .30, (0, -.11, q0), BR, Lb, 18); pin(.066, .06, (0, -.245, q0), BRASS(), Lb, 22)
+    # push rod and a big steel shoe, half as tall as the wheel, that closes on the tyre
+    cx, cz = (lambda t: px + q0 * math.sin(hold(t))), (lambda t: pz + q0 * math.cos(hold(t)))
+    xe = cx(se); off = lambda t: max(0, cx(t) - xe); sh = empty((-1.15, -.66, .42), C); bake(sh, loc=lambda t: (-1.15 + off(t), -.66, .42))
+    an = [math.radians(-36 + 60 * i / 20) for i in range(21)]; arc = lambda r, seq: [(r * math.cos(q), r * math.sin(q)) for q in seq]
+    prism(arc(.464, an) + arc(.421, an[::-1]), .22, mat("vinyl", (.50, .25, .09), .8), sh, bevel=.006); prism(arc(.600, an) + arc(.462, an[::-1]), .24, BR, sh, bevel=.018)
+    for q in (-.50, -.22, .06, .32): bolt((.532 * math.cos(q), -.12, .532 * math.sin(q)), .026, sh)
+    box((.14, .14, .15), (.635, 0, .02), BR, sh, .02); pin(.056, .22, (.66, 0, .02), BRASS(), sh, 22)
+    cyl(.038, .50, (.81, 0, -.14), BR, sh, (0, HALF, 0), 18); box((.12, .30, .17), (-.24, -.60, .28), DARK(), C, .02); bolt((-.24, -.75, .28), .032, C)
+    Rd = empty((0, -.69, 0), C); bake(Rd, loc=lambda t: (cx(t), -.69, cz(t)), rot=lambda t: (0, math.atan2(-.49 + off(t) - cx(t), .44 - cz(t)), 0)); cyl(.038, .44, (0, 0, .22), BR, Rd, n=20)
     # shift lever on the column, moved to P last
-    up = lambda t: smooth(se + .55, se + .95, t); Ls = empty((.40, -.30, 1.24), C); bake(Ls, rot=lambda t: (0, lerp(-.25, .22, up(t)), 0)); cyl(.018, .30, (-.15, 0, 0), STEEL(), Ls, (0, HALF, 0), 12); knob(Ls, (-.33, -.03, 0), .17); pin(.05, .10, (.40, -.30, 1.24), BRASS(), C); tube([(.40, -.28, 1.24), (.46, -.18, 1.16), (.50, -.10, 1.05)], .025, DARK(), C)
-    lit((0, 0, .2), 2.2, .85); area((-3.0, -6.5, 3.6), (0, 1.3, 2.3), 560, (1, .85, .66), 2); area((0, 1.5, 6.5), (0, 5, 0), 420, (1, .66, .34), 3); area((-1.3, -3.8, .5), (-.75, -.7, -.75), 95, (1, .88, .70), .8)
-    l = point((1.0, .35, 3.45), 0, AMBER, .12); bake_energy(l, lambda t: 8 + 26 * load(t)); dust((0, -.5, 1.4), (2.0, 1.0, 2.0), 26, 5, size=.010)
+    up = lambda t: smooth(se + .55, se + .95, t); Ls = empty((.40, -.30, 1.24), C); bake(Ls, rot=lambda t: (0, lerp(-.25, .22, up(t)), 0)); cyl(.020, .30, (-.15, 0, 0), STEEL(), Ls, (0, HALF, 0), 12); knob(Ls, (-.33, -.04, 0), .21); pin(.05, .10, (.40, -.30, 1.24), BRASS(), C); tube([(.40, -.28, 1.24), (.46, -.18, 1.16), (.50, -.10, 1.05)], .025, DARK(), C)
+    lit((0, 0, .2), 2.2, .85); area((-3.0, -6.5, 3.6), (0, 1.3, 2.3), 450, (1, .85, .66), 2); area((0, 1.5, 6.5), (0, 5, 0), 420, (1, .66, .34), 3); area((-1.3, -3.8, .5), (-.75, -.7, -.75), 115, (1, .88, .70), .8)
+    l = point((1.0, .35, 3.45), 0, AMBER, .12); bake_energy(l, lambda t: 8 + 20 * load(t)); dust((0, -.5, 1.4), (2.0, 1.0, 2.0), 26, 5, size=.010)
     w = point((-.45, -1.35, .55), 0, AMBER, .10, S); bake_energy(w, lambda t: 3 + 7 * pull(t) + (30 * math.exp(-5 * (t - se)) if t > se else 0))
-    k = lambda t: smooth(0, se + .5, t); q = lambda t: smooth(0, D + .3, t)
-    camera(lambda t: vlerp(vlerp((-1.3, -9.9, 1.6), (-.5, -8.3, .75), k(t)), (-.1, -8.1, .65), .6 * q(t)), lambda t: vlerp((0, 0, .46), (-.12, 0, .30), k(t)), 45, 4.5, lambda t: vlerp((0, 1.0, 2.2), (-.4, -.6, -.4), smooth(st + .9, se - .7, t)), shake=.006,
-           kick=lambda t: .003 * load(t) + (.016 * math.exp(-8 * (t - se)) if t > se else 0))
+    # one move in three beats: the hill, the squeezed finger, the brake; then back until lever and finger are both in view
+    k1, k2, k3 = (lambda t: smooth(st - .30, st + .65, t)), (lambda t: smooth(st + 1.15, se - .50, t)), (lambda t: smooth(se + .40, D + .10, t))
+    def path(t, hill, finger, brake, end): return vlerp(vlerp(vlerp(hill, finger, k1(t)), brake, k2(t)), end, k3(t))
+    def loc(t):
+        return path(t, vlerp((-1.3, -9.9, 1.6), (-.7, -9.0, 1.2), smooth(0, st, t)), vlerp((1.15, -4.9, 2.45), (.70, -4.4, 2.30), smooth(st, st + 1.6, t)),
+                    vlerp((.25, -5.7, .40), (-.05, -5.3, .25), smooth(se - .9, se + .5, t)), (.10, -6.9, .95))
+    def tgt(t): return path(t, (0, 0, .46), (.66, 1.2, 2.18), (-.50, -.5, -.30), (.22, 0, .80))
+    camera(loc, tgt, 45, 4.5, lambda t: path(t, (0, .4, 1.2), (.95, 1.15, 2.9), (-.6, -.68, -.6), (0, 0, .4)), shake=.005,
+           kick=lambda t: .003 * shiver(t) + (.016 * math.exp(-8 * (t - se)) if t > se else 0))
 
 # --- nineteen sixty-five --------------------------------------------------------------------------
 def shot_story(D, E):
