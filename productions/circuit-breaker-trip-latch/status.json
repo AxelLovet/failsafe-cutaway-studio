@@ -1,6 +1,6 @@
 {
  "subject": "Circuit breaker trip latch",
- "state": "uploaded",
+ "state": "published",
  "origin": "auto",
  "created": "2026-12-29 22:37",
  "resumes": 0,
@@ -21,5 +21,6 @@
  "film": "52625511526",
  "youtube_id": "Y2UDNc8p6eg",
  "uploaded_at": "2026-12-30T05:50:33Z",
- "fingerprint": "0a6599be53968a3d"
+ "fingerprint": "0a6599be53968a3d",
+ "published_at": "2026-12-30T09:30:02Z"
 }
