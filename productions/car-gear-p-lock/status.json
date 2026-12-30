@@ -1,6 +1,6 @@
 {
  "subject": "Car gear P lock",
- "state": "uploaded",
+ "state": "published",
  "origin": "auto",
  "created": "2026-12-30 04:10",
  "resumes": 0,
@@ -22,5 +22,6 @@
  "film": "52693807165",
  "youtube_id": "mR5bF1R2s_0",
  "uploaded_at": "2026-12-30T09:30:28Z",
- "fingerprint": "cde766d4c2aef8c1"
+ "fingerprint": "cde766d4c2aef8c1",
+ "published_at": "2026-12-30T13:30:02Z"
 }
