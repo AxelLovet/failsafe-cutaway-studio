@@ -1,6 +1,6 @@
 {
  "subject": "Railway crossing gate counterweight",
- "state": "working",
+ "state": "rejected",
  "origin": "auto",
  "created": "2026-12-31 17:11",
  "resumes": 0,
@@ -16,6 +16,7 @@
    "https://www.vrsrail.nl/en/products/level-crossing-installations"
   ]
  },
- "step": "scenes",
- "updated": "2026-12-31 17:42"
+ "step": "film",
+ "updated": "2026-12-31 19:42",
+ "reason": "measurements failed: colour fidelity vs rendered frames 12.3/255 (stakes)"
 }

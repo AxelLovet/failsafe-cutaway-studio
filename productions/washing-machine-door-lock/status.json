@@ -1,0 +1,20 @@
+{
+ "subject": "Washing machine door lock",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-31 19:43",
+ "resumes": 0,
+ "topic": {
+  "subject": "Washing machine door lock",
+  "mechanism": "Closing the door and starting the wash powers a small heater beside a two-metal strip. The warming strip bends and pushes a bolt, through a lever, into the lock, and the same movement closes the contact that powers the machine. When power stops, the strip cools, straightens and a spring draws the bolt back. Build it as a heater cylinder, a bending strip shown as a hinged lever, a bolt, a spring, two contacts and the door hook. This is the bimetal type; some machines use other lock designs.",
+  "danger": "A door opened on a fast-spinning drum full of heavy wet laundry, with a child's hand within reach of the porthole.",
+  "true_story": "Konrad Heydner's patent US 4,111,474, granted in 1978, describes a heater-and-bimetal bolt lock of this kind, naming the washing machine spin cycle as a use.",
+  "why_it_works_on_screen": "Close-up: the small hook on the round porthole door and the slot it drops into. Counter-intuitive fact: in this design heat locks the door, so the minute or two of waiting after a wash is a strip of metal cooling down. It is one clear action with a visible before and after. A warm amber glow can carry the heating, with the bolt in vermilion.",
+  "source_urls": [
+   "https://www.whitegoodshelp.co.uk/washing-machine-door-lock/",
+   "https://patents.google.com/patent/US4111474A/en"
+  ]
+ },
+ "step": "scenes",
+ "updated": "2026-12-31 19:50"
+}

@@ -293,12 +293,15 @@ def shot_hook(D, E):
 
 # ---------------------------------------------------------------- balance
 def shot_balance(D, E):
-    world((.52, .70, .82), .95, (.10, .31, .62)); site((.20, .33, .12), (.13, .30, .15), (.24, .42, .44), None, (.28, .27, .25)); g, p = E["level"], E["tip"]
-    a = lambda t: rad(lerp(-19, 1.5, smooth(g, g + .75, t)) + 4.5 * math.sin(2.6 * (t - g - .75)) * math.exp(-.75 * max(0, t - g - .75)) * smooth(g + .7, g + 1.0, t) * (1 - smooth(p - .5, p, t)) - 17 * smooth(p, D + .15, t))
-    B, S, K = teal(), STEEL(), DARK()
+    """Seen from the road side: the long striped arm comes towards the camera, the slabs sit behind the pivot, the figure stands front left below them."""
+    world((.50, .70, .84), .85, (.08, .29, .62)); g, p = E["level"], E["tip"]; land = D - .20; yaw = .60
+    B, S, K = teal(), STEEL(), DARK(); WD = mat("wood", (.32, .17, .07), .6); PK = mat("paint", (.78, .74, .64), .6)
+    def at(u, w, q=yaw): return (u * math.cos(q) - w * math.sin(q), u * math.sin(q) + w * math.cos(q))    # u = right, w = away from the camera
+    fallen = lambda t: clamp((t - p + .12) / (land - p + .12)) ** 1.7
+    a = lambda t: rad(lerp(-19, 0, smooth(g, g + .75, t)) + 4.5 * math.sin(2.6 * (t - g - .75)) * math.exp(-.75 * max(0, t - g - .75)) * smooth(g + .7, g + 1.0, t) * (1 - smooth(p - .5, p - .1, t)) - 19 * fallen(t) + 1.3 * abs(ring(t - land, 1., 2.6, 8.)))
     A = empty((0, 0, 0)); sl = arm_set(A); bake(A, rot=lambda t: (0, -a(t), 0))
     away = lambda t: 1 - smooth(-.40, g + .16, t)
-    off = lambda t: (-1.9 * away(t), 0, .95 * away(t) ** 3); bake(sl, loc=off, rot=lambda t: (0, .35 * away(t), 0))
+    off = lambda t: (-1.9 * away(t), 0, .95 * away(t) ** 3); bake(sl, loc=off, rot=lambda t: (0, .35 * away(t) ** 2, 0))
     # open seesaw stand: two A-frames, bearings, braces, base
     for y in (-.36, .36):
         for sg in (-1, 1): tube([(sg * .05, y, -.02), (sg * .62, y * 1.25, GZ + .12)], .065, B, None, 14); cyl(.12, .05, (sg * .62, y * 1.25, GZ + .13), K, n=24)
@@ -310,20 +313,40 @@ def shot_balance(D, E):
     c = empty((0, 0, 0))
     def hang(t): o, q = off(t), a(t); x, z = o[0] - .80, o[2]; return (x * math.cos(q) - z * math.sin(q), 0, x * math.sin(q) + z * math.cos(q) + .33 + 5 * smooth(g + .55, g + 1.7, t))
     bake(c, loc=hang); rope([line((0, 0, .34), (0, 0, 7), .08)], S, .035, c); lathe([(.03, .16), (.10, .20), (.10, .34), (.04, .40)], BRASS(), c, n=24); tube([(0, 0, .18), (.09, 0, .12), (.07, 0, .02), (-.05, 0, .01), (-.08, 0, .07)], .024, S, c, 10)
-    # rest post waiting under the road end
-    box((.16, .3, .95), (3.05, 0, GZ + .47), mat("wood", (.32, .17, .07), .6), None, .02); box((.30, .36, .07), (3.05, 0, GZ + .97), mat("vinyl", (.03, .03, .035), .6), None, .02)
-    f = person((.95, -1.15, GZ), yaw=-.78, **HERO); f.root.scale = (1.22, 1.22, 1.22); sup = lambda t: smooth(p + .05, p + .45, t)
-    bake(f.head, rot=lambda t: (-.20 + .10 * math.sin(t * 2.6) + .22 * sup(t), 0, lerp(-.45, .45, smooth(p - .1, p + .45, t)) + .10 * wob(t, 3, .8)))
-    bake(f.body, rot=lambda t: (.04 * math.sin(t * 2.4) - .10 * sup(t), .05 * math.sin(t * 1.9), 0)); f.blink([.9, 2.2, 3.1], lambda t: 1 + .22 * sup(t)); f.brow(lambda t: (.015 + .035 * sup(t), .12 * sup(t)))
-    f.arms(lambda t: {"L": (-.45 - .9 * sup(t), .35 + .5 * sup(t) + .12 * math.sin(t * 2.6)), "R": (-1.25 + .35 * math.sin(t * 2.6), .45 + .5 * sup(t))})
-    # signal hut, fence, trees and clouds
-    house(3.4, 7.2, GZ, 1.5, (.72, .56, .32), (.07, .20, .22), False); [box((.12, .05, .75), (-7 + i * .33, 3.6, GZ + .37), mat("paint", (.78, .74, .64), .6), None, .015) for i in range(34)]
-    for z in (.22, .55): box((11.4, .05, .08), (-1.4, 3.66, GZ + z), mat("paint", (.78, .74, .64), .6), None, .01)
-    for x, y, s in ((-2.6, 8, 1.5), (-1.2, 11, 1.9), (.6, 9, 1.3), (6.5, 9, 1.8), (7.6, 6, 1.4)): pine(x, y, GZ, s, (.05, .24, .13))
-    for x, y in ((-1.9, 2.6), (.3, 2.9), (2.6, 2.7)): bush(x, y, GZ, 1.1, (.12, .30, .08))
-    cloud(-1, 34, 9, 1.7); cloud(9, 36, 12, 2.2); cloud(15, 34, 7, 1.6)
-    rig((.3, 0, -.5), 1.7, .95, (1, .92, .80), (.62, .80, 1), (1, .88, .68)); dust((0, -.8, -.4), (2, .8, 1.3), 18, 2, (1, .95, .8), .008)
-    k = lambda t: smooth(0, D, t); camera(lambda t: vlerp((-4.5, -6.5, .75), (-3.3, -7.3, .10), k(t)), lambda t: vlerp((.22, 0, -.72), (.55, 0, -.85), k(t)), 45, 5, lambda t: (-.2, -.3, -.2), shake=.005, seed=2)
+    # rest post on the far side of the road: its tilted pad meets the underside of the arm at 19 degrees
+    box((.17, .30, .83), (3.0, 0, GZ + .415), WD, None, .02); box((.30, .36, .07), (3.0, 0, -1.152), mat("vinyl", (.03, .03, .035), .6), None, .02, (0, rad(19), 0))
+    box((.42, .52, .08), (3.0, 0, GZ + .04), K, None, .015)
+    for z in (-1.35, -1.75): box((.19, .32, .05), (3.0, 0, z), S, None, .01)
+    for y in (-.2, .2): cyl(.03, .04, (3.15, y, GZ + .10), BRASS(), n=6)
+    # ground and the road that the arm closes
+    box((90, 90, .2), (-12, 20, GZ - .1), mat("concrete", (.19, .33, .11), .95, scale=3), None, 0); box((1.5, 60, .03), (2.1, 18, GZ + .012), mat("concrete", (.25, .25, .25), .9, scale=10), None, 0)
+    for x in (1.42, 2.78): box((.06, 60, .02), (x, 18, GZ + .025), cream(), None, 0)
+    for i in range(12): box((.07, .6, .02), (2.1, -6.4 + i * 1.3, GZ + .025), cream(), None, 0)
+    # the figure: front left, head below the slabs and well clear of the arm
+    f = person((1.10, -1.92, GZ), yaw=.75, **HERO); f.root.scale = (1.1, 1.1, 1.1); sup = lambda t: smooth(p, p + .35, t)
+    bake(f.head, rot=lambda t: (-.20 + .06 * math.sin(t * 2.6) + .16 * sup(t), 0, lerp(-.55, .60, smooth(p - .25, p + .30, t)) + .10 * wob(t, 3, .8)))
+    bake(f.body, rot=lambda t: (.04 * math.sin(t * 2.4) - .08 * sup(t), .05 * math.sin(t * 1.9), 0)); f.blink([.9, 2.2, 3.05], lambda t: 1 + .22 * sup(t)); f.brow(lambda t: (.015 + .035 * sup(t), .12 * sup(t)))
+    f.arms(lambda t: {"L": (-.40 - .5 * sup(t), .30 + .25 * sup(t) + .10 * math.sin(t * 2.6)), "R": (-.55 + .20 * math.sin(t * 2.6) - .75 * sup(t), .30 + .20 * sup(t))})
+    # house, fence, trees, poles, hills and clouds, laid out along the line of sight
+    hx, hy = at(2.9, 9.0); pane = house(hx, hy, GZ, 1.5, (.20, .40, .47), (.30, .17, .09), False); pane.parent.rotation_euler = (0, 0, yaw)
+    for i in range(23): x, y = at(-3.2 + i * .33, 4.5); box((.12, .05, .75), (x, y, GZ + .37), PK, None, .015, (0, 0, yaw))
+    fx_, fy_ = at(.43, 4.56)
+    for z in (.22, .55): box((7.6, .05, .08), (fx_, fy_, GZ + z), PK, None, .01, (0, 0, yaw))
+    for u, w, s in ((-3.0, 9, 1.6), (-1.5, 11, 1.9), (.1, 9.5, 1.4), (.9, 13, 1.9), (5.6, 12, 2.0), (-4.2, 13, 2.0), (4.9, 7.5, 1.2)): x, y = at(u, w); pine(x, y, GZ, s, (.045, .23, .12))
+    x, y = at(-1.95, 6.5); telegraph(x, y, GZ, 5.4)
+    for u, w, s in ((-1.7, 3.5, 1.1), (.9, 3.7, 1.), (2.6, 3.4, 1.1), (3.05, -3.7, .8)): x, y = at(u, w); bush(x, y, GZ, s, (.12, .30, .08))
+    for i, (u, w, h) in enumerate(((-11, 28, 4.6), (-3, 31, 5.6), (5, 29, 4.4), (13, 31, 5.8), (20, 28, 4.6))): x, y = at(u, w); ball(1, (x, y, GZ - .4), mat("vinyl", (.13, .31, .15) if i % 2 else (.10, .27, .20), .9), scale=(6.5, 4, h), rot=(0, 0, yaw), n=30)
+    for u, w, z, s in ((-4, 38, 8.2, 1.6), (7.5, 39, 7.2, 1.5), (2.2, 40, 10.4, 1.8)): x, y = at(u, w); cloud(x, y, z, s)
+    rnd = random.Random(12)
+    for i in range(16):
+        x, y = rnd.uniform(3.25, 4.9), rnd.uniform(-4.4, -.7); h = rnd.uniform(.10, .20)
+        cyl(.010, h, (x, y, GZ + h / 2), mat("vinyl", (.10, .28, .08), .8), n=6); ball(.040, (x, y, GZ + h), mat("vinyl", (.90, .84, .66) if i % 3 else (.92, .62, .12), .6), scale=(1, 1, .6), n=10)
+    rig((.6, 0, -.5), 1.7, .95, (1, .92, .80), (.62, .80, 1), (1, .88, .68)); area((5.0, -4.2, 2.6), (2.5, 0, -.6), 170, (1, .92, .80), 1.6); dust((.8, -1.0, -.4), (2, .8, 1.3), 18, 2, (1, .95, .8), .008)
+    # slow orbit on the road side; slabs, whole arm and end cap stay inside the frame
+    k = lambda t: smooth(0, D, t)
+    def eye(t): x, y = at(1.12, -lerp(11.0, 10.2, k(t)), lerp(.52, .66, k(t))); return (x, y, lerp(.75, 1.05, k(t)))
+    def aim(t): x, y = at(1.12, 0, lerp(.52, .66, k(t))); return (x, y, lerp(-.91, -.49, k(t)))
+    camera(eye, aim, 45, 5.6, lambda t: (.8, -.5, -.3), shake=.004, seed=2, kick=lambda t: .005 * math.exp(-8 * (t - land)) if t > land else 0)
 
 
 # ---------------------------------------------------------------- hold
@@ -435,34 +458,67 @@ def wagon(kind):
 
 
 def shot_stakes(D, E):
-    world((.045, .17, .20), .95, (.015, .07, .11)); b, s = E["brakes"], E["slide"]
-    box((90, 90, .2), (0, 34, -.1), mat("concrete", (.05, .15, .13), .95, scale=2), None, 0)
-    # curved track with ballast, sleepers, rails and a long row of markers
-    ys = [-9 + i * .55 for i in range(78)]
-    for y in ys: box((1.35, .62, .05), (bend(y), y, .02), mat("concrete", (.25, .24, .21), .9, scale=12), None, 0, (0, 0, bend_yaw(y))); box((1.02, .17, .06), (bend(y), y, .065), mat("wood", (.28, .15, .07), .7), None, .008, (0, 0, bend_yaw(y)))
-    for sg in (-1, 1): rope([[(bend(y) + sg * .31, y, .115) for y in [-9 + i * .3 for i in range(143)]]], STEEL(), .055, None, strands=1, sides=8)
-    for i in range(17):
-        y = 1.8 + i * 1.35; x = bend(y) + 1.0; box((.10, .10, .55), (x, y, .27), cream(), None, .015); ball(.07, (x, y, .59), mat("emit", (1, .60, .20), emit=3.), n=12)
-    y0 = lambda t: 13.6 - 3.0 * t if t < b else 13.6 - 3.0 * b - 3.0 * (t - b) + .45 * (t - b) ** 2
-    lift = lambda t: .012 * math.sin(t * 60) * smooth(b, b + .1, t)
-    units = []
-    for i, k in enumerate(("loco", "box", "tank", "hopper", "box", "tank")):
-        w = wagon(k); units.append(w); pos = lambda t, i=i: y0(t) + i * 2.02
-        bake(w, loc=lambda t, pos=pos: (bend(pos(t)), pos(t), .125 + lift(t)), rot=lambda t, pos=pos: (.018 * smooth(b, b + .25, t), 0, bend_yaw(pos(t))))
-    for i, n in ((0, 46), (1, 30), (2, 20)):
-        for sg in (-1, 1): sparks((sg * .36, -.55, .05), b, D, n, (1, .52, .12), (sg * .55, -.8, .35), 1.7, .30, 10 * i + sg, units[i], .014)
-    plume((.0, .1, .10), .75, .7, 9, lambda t: .75 * smooth(s - .3, s + .3, t), "steam", .8, 4, units[0]); fl = point((.0, -.7, .25), 0, (1, .50, .14), .15, units[0]); bake_energy(fl, lambda t: smooth(b, b + .1, t) * (36 + 26 * math.sin(t * 47) * math.sin(t * 31)))
-    # the crossing: road along X, lowered arm along Y, cream car well back
-    box((26, 1.35, .03), (0, 0, .015), mat("concrete", (.20, .21, .22), .9, scale=8), None, 0); box((1.2, 1.3, .07), (0, 0, .075), mat("wood", (.32, .18, .08), .7), None, .01); [box((.45, .05, .02), (-5.4 + i * .85, 0, .035), cream(), None, 0) for i in range(5)]
-    gate(always(0.), loc=(-1.02, -.95, 1.0), s=.5, cut=False, yaw=math.pi / 2, lamp=lambda t: 1. if math.sin(t * 9) > 0 else 0.); fl2 = point((-.6, -.5, 1.8), 0, GLOW, .1); bake_energy(fl2, lambda t: 26 if math.sin(t * 9) > 0 else 5)
-    c, f = car((-2.35, .02, .03), False, None, math.pi / 2, .5); bake(c, loc=lambda t: (-2.35 - .10 * smooth(b, b + .5, t), .02, .03 + .008 * math.sin(t * 22)))
-    rnd = random.Random(8)
-    for i in range(24):
-        y = rnd.uniform(3, 26); sg = -1 if i % 3 else 1; pine(bend(y) + sg * rnd.uniform(2.3, 6.5), y, 0, rnd.uniform(.7, 1.3), (.03, .17, .14))
-    for x, y, h in ((-4.6, 8, .9), (3.4, 11, 1.), (-5.6, 14, 1.1), (4.4, 17, 1.2)): house(x, y, 0, h, (.32, .36, .30))
-    for i in range(6): ball(1, (-19 + i * 7.5, 38, -.4), mat("vinyl", (.035, .16, .18), .95), scale=(6.5, 3, 3.6 + (i % 3)), n=28)
-    area((-6, -3, 9), (-.8, 4, 0), 1500, (1, .80, .56), 3); area((7, 2, 8), (-.8, 7, 0), 1200, (.42, .78, 1), 3.5); area((-3, 17, 9), (-.8, 8, 0), 1100, (.55, .85, 1), 3); area((-3.5, -5, 4), (-1.4, 0, .4), 260, (1, .84, .62), 1.5)
-    k = lambda t: smooth(0, D, t); camera(lambda t: vlerp((2.9, -8.6, 5.7), (1.9, -7.7, 4.3), k(t)), lambda t: vlerp((-1.0, 4.2, .5), (-1.15, 2.4, .55), k(t)), 45, 9, lambda t: (bend(y0(t)), y0(t), .5), shake=.006, seed=15, kick=lambda t: .008 * smooth(b, b + .1, t))
+    """Seen from the far side of the track: the lowered arm lies level across the road, the cream car waits behind it, the train comes round the long bend."""
+    world((.09, .29, .33), 1.05, (.02, .11, .17)); b, s = E["brakes"], E["slide"]; TS = 1.4; RX = .31
+    box((90, 90, .2), (0, 30, -.1), mat("concrete", (.07, .20, .16), .95, scale=2), None, 0)
+    # the line as a table of points: skewed over the road in the foreground, round to the right, then winding into the distance
+    turns = [(-8, 12), (-2, 26), (0, 30), (5.2, 90), (10, 115), (15, 115), (24, 78), (50, 70)]
+    def heading(q):
+        for (u, p), (v, r) in zip(turns, turns[1:]):
+            if q <= v: return rad(lerp(p, r, clamp((q - u) / (v - u))))
+        return rad(turns[-1][1])
+    table = [(0., 0.)]
+    for i in range(560):
+        h = heading(-8 + (i + .5) * .1); table.append((table[-1][0] + .1 * math.cos(h), table[-1][1] + .1 * math.sin(h)))
+    ox, oy = RX + .04 - table[80][0], -2.4 - table[80][1]
+    def at(q, side=0.):
+        u = clamp((q + 8) / .1, 0, 558.99); i = int(u); h = heading(q)
+        return (ox + lerp(table[i][0], table[i + 1][0], u - i) + side * math.sin(h), oy + lerp(table[i][1], table[i + 1][1], u - i) - side * math.cos(h))
+    BAL, SLP = mat("concrete", (.33, .31, .27), .9, scale=12), mat("wood", (.32, .17, .08), .7)
+    for i in range(38): q = -7 + i * 1.35; x, y = at(q); box((1.75, 1.55, .05), (x, y, .02 + .0004 * (i % 2)), BAL, None, 0, (0, 0, heading(q) - math.pi / 2))
+    for i in range(74): q = -7 + i * .68; x, y = at(q); box((1.36, .22, .06), (x, y, .065), SLP, None, .008, (0, 0, heading(q) - math.pi / 2))
+    for sg in (-1, 1): rope([[(*at(-7 + i * .3, sg * .434), .115) for i in range(174)]], STEEL(), .065, None, strands=1, sides=8)
+    for i in range(16):
+        x, y = at(6.4 + i * 1.6, 1.25); box((.13, .13, .70), (x, y, .35), cream(), None, .015); ball(.09, (x, y, .75), mat("emit", (1, .60, .20), emit=3.), n=12)
+    # road towards the camera, bending away to the left behind the car
+    RD = mat("concrete", (.24, .25, .26), .9, scale=8); box((1.30, 13.2, .03), (RX, -2.6, .014), RD, None, 0)
+    px, py = RX, 3.9
+    for i in range(20):
+        q = rad(90 + min(75, i * 7.5)); ln = .5 if i < 11 else 1.
+        box((1.30, ln + .22, .03), (px + math.cos(q) * ln / 2, py + math.sin(q) * ln / 2, .0145 + .0003 * i), RD, None, 0, (0, 0, q - math.pi / 2)); px += ln * math.cos(q); py += ln * math.sin(q)
+    for x in (-.60, .60): box((.05, 4.6, .02), (RX + x, 1.7, .026), cream(), None, 0)
+    box((1.10, .16, .02), (RX, .52, .027), cream(), None, 0)
+    dk = empty((*at(0), 0), None, (0, 0, heading(0) - math.pi / 2))
+    for x, w in ((0, .74), (-.70, .40), (.70, .40)): [box((w, .30, .07), (x, -.80 + .32 * j, .09), mat("wood", (.40, .22, .10), .7), dk, .01) for j in range(6)]
+    # freight train, larger than the car, braking all the way round the bend
+    gone = lambda t: 3.4 * t - (.45 * (t - b) ** 2 if t > b else 0)
+    shudder = lambda t: .010 * math.sin(t * 60) * smooth(b, b + .1, t); units = []
+    for i, k in enumerate(("loco", "box", "tank", "hopper", "box")):
+        w = wagon(k); w.scale = (TS, TS, TS); units.append(w); pos = lambda t, i=i: 20.0 - gone(t) + i * 2.02 * TS
+        bake(w, loc=lambda t, pos=pos: (*at(pos(t)), .13 + shudder(t)), rot=lambda t, pos=pos: (.020 * smooth(b, b + .25, t), 0, heading(pos(t)) - math.pi / 2))
+    for i, n in ((0, 40), (1, 22)):
+        for sg in (-1, 1): sparks((sg * .38, -.60, .06), b, D, n, (1, .55, .14), (sg * .75, -.8, .45), 1.8, .30, 10 * i + sg + 1, units[i], .020)
+    fl = point((0, -1.0, .25), 0, (1, .50, .14), .15, units[0]); bake_energy(fl, lambda t: smooth(b, b + .1, t) * (60 + 34 * math.sin(t * 47) * math.sin(t * 31)))
+    # the shut gate: arm level from the post to its rest on the far kerb
+    gx = -1.35; buzz = lambda t: rad(1.0) * abs(ring(t - s, 1., 2.4, 3.))
+    gate(buzz, loc=(gx, 0, 1.4), s=.7, cut=False, lamp=lambda t: 1. if math.sin(t * 9) > 0 else 0.)
+    fl2 = point((gx - .21, -.05, 2.45), 0, GLOW, .1); bake_energy(fl2, lambda t: 24 if math.sin(t * 9) > 0 else 4)
+    box((.10, .11, 1.33), (1.02, 0, .67), STEEL(), None, .012); box((.26, .30, .06), (1.02, 0, .04), DARK(), None, .01); box((.13, .20, .03), (1.02, 0, 1.333), DARK(), None, .008)
+    for y in (-.085, .085): box((.11, .03, .20), (1.02, y, 1.41), STEEL(), None, .008)
+    for z in (.45, .90): box((.115, .125, .10), (1.02, 0, z), cream(), None, .006)
+    # the car and its driver, whole and safe behind the arm
+    c, f = car((RX, 2.05, .03), True, None, 0, .8); bake(c, loc=lambda t: (RX, 2.05 + .10 * smooth(b, b + .5, t), .03 + .005 * math.sin(t * 22)))
+    bake(f.head, rot=lambda t: (-.04 - .08 * smooth(b, b + .3, t), 0, .25 + .55 * smooth(b - .2, b + .25, t) - .45 * smooth(s + .5, s + 1., t))); f.blink([.7, 2.3, 3.5], lambda t: 1 + .2 * smooth(b, b + .2, t)); f.brow(lambda t: (.03 * smooth(b, b + .25, t), .12 * smooth(b, b + .25, t)))
+    # scenery, kept clear of the line and of the road
+    for x, y, q in ((-3.7, 3.2, 1.), (-5.2, 5.8, 1.2), (-7.8, 13, 1.4), (-3.9, 17.5, 1.3), (-5.6, 21, 1.5), (-8.5, 19, 1.5), (4.7, 8.6, 1.1), (2.7, 11.8, 1.), (4.4, 16.5, 1.3), (2.0, 17, 1.2), (6.9, 18, 1.5), (3.4, 22, 1.4), (7.2, 25, 1.6), (5.0, 28, 1.6)): pine(x, y, 0, q, (.05, .24, .19))
+    for x, y, h in ((-5.8, 11.4, 1.1), (-3.7, 13.6, 1.), (4.7, 12.8, 1.1)): house(x, y, 0, h, (.46, .44, .34))
+    bush(-2.7, 1.4, 0, .8, (.08, .26, .15)); bush(-2.5, -.9, 0, .6, (.08, .26, .15)); bush(1.9, -3.9, 0, .7, (.08, .26, .15))
+    for i in range(6): ball(1, (-19 + i * 7.5, 42, -.4), mat("vinyl", (.07, .25, .27), .95), scale=(6.5, 3, 5.2 + 1.1 * (i % 3)), n=28)
+    area((-6, -7, 9), (-.4, 1, .8), 1500, (1, .82, .60), 3); area((7, -2, 9), (.3, 6, 0), 1200, (.50, .80, 1), 3.5); area((-3, 20, 11), (0, 9, 0), 1300, (.60, .86, 1), 3)
+    area((1.6, -5.2, 4.6), (.1, .8, 1.), 280, (1, .88, .70), 1.5); area((4.6, -1.5, 7), (1.4, 8.5, .8), 750, (1, .86, .66), 2); area((0, 24, 14), (0, 42, 3), 1500, (.45, .80, .95), 5)
+    dust((0, -2, 2.2), (2, 1.5, 1.2), 14, 5, (1, .85, .6), .008)
+    k = lambda t: smooth(0, D, t)
+    camera(lambda t: vlerp((.42, -12.0, 6.5), (.12, -11.0, 5.75), k(t)), lambda t: vlerp((.24, 4, 1.2), (.14, 4, .88), k(t)), 45, 9, lambda t: (.2, 1.0, 1.2), shake=.004, seed=15, kick=lambda t: .004 * smooth(b, b + .1, t))
 
 
 # ---------------------------------------------------------------- story

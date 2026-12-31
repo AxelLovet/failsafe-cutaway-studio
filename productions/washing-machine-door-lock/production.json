@@ -1,0 +1,237 @@
+{
+ "id": "washing-machine-door-lock",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Your Washer Door Is Often Locked by Heat"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "LOCKED BY",
+    "HEAT"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "A tiny heater may be locking your washer door."
+   },
+   "claims": [
+    "c1",
+    "c2"
+   ],
+   "picture": "Extreme macro cutaway filling the frame, moving from the first frame: the porthole door's small hook drops into its slot while a tiny ribbed heater cylinder glows warm amber, and the strip beside it leans toward a vermilion bolt, which starts sliding toward the hook. Dark petrol surroundings."
+  },
+  {
+   "id": "bolt",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "That click starts it. The warming strip bends and shoves this red bolt home."
+   },
+   "claims": [
+    "c1",
+    "c2",
+    "c5",
+    "c11"
+   ],
+   "picture": "A big-headed vinyl figure's hand pushes the round door shut, then the lock opens like a doll's house in side view: a wire lights up to the small heater cylinder, which sends soft amber rings into the two-layer strip. The strip, hinged like a lever, swings over and drives the vermilion bolt straight through the eye of the door hook. A spring squeezes behind the bolt."
+  },
+  {
+   "id": "metals",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "Why bend? It's two metals bonded together, and they swell differently."
+   },
+   "claims": [
+    "c17"
+   ],
+   "picture": "Huge macro of the strip alone, its two layers in pale silver and dull brass stuck face to face. As amber warmth rises, small tick marks on one layer spread farther apart than on the other, and the whole strip curls like a finger. The vermilion bolt is visible at its tip, nudged forward."
+  },
+  {
+   "id": "power",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "The same bend lets power reach the rest of the washer."
+   },
+   "claims": [
+    "c3",
+    "c4"
+   ],
+   "picture": "Macro of the lever's other end: it carries a metal contact that swings down and touches a second contact, while the vermilion bolt stays home. An amber pulse runs out along a cable, and the camera pulls back to the whole washer lighting up behind its locked door."
+  },
+  {
+   "id": "danger",
+   "pad": 0.35,
+   "estimate": 2.72,
+   "vo": {
+    "en": "Laundromat washers have seriously hurt children."
+   },
+   "claims": [
+    "c7",
+    "c18"
+   ],
+   "picture": "Quiet wide view of a dim laundromat: a row of big front-loading washers, all still. A grown-up vinyl figure kneels and gently takes a small child's hand, leading it away from a round porthole. No injury is shown."
+  },
+  {
+   "id": "spin",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "In one patented lock, spinning waits for this bolt."
+   },
+   "claims": [
+    "c8"
+   ],
+   "picture": "Split cutaway of one washer: the drum with its heavy wet laundry sits completely still behind the closed glass while a large circle beside it shows the vermilion bolt sliding fully through the hook. Only when it seats does the drum begin to turn, then blur into a fast spin."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 5.69,
+   "vo": {
+    "en": "Door stuck after a wash? Give it a moment. It's still warm in there."
+   },
+   "claims": [
+    "c14",
+    "c15",
+    "c16"
+   ],
+   "picture": "A vinyl figure gently tugs the handle of the stopped washer. The camera pushes in through the door edge to an extreme close-up of the lock: the vermilion bolt still through the hook, the strip glowing faint amber and slowly beginning to straighten, the small heater cylinder beside it, framed like the first shot."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "Closing the door energises an electrical coil inside the lock.",
+   "sources": [
+    "https://www.whitegoodshelp.co.uk/washing-machine-door-lock/"
+   ],
+   "quote": "When the door is closed, an electrical coil inside the lock is energised.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "The coil heats a bi-metal strip, which bends.",
+   "sources": [
+    "https://www.whitegoodshelp.co.uk/washing-machine-door-lock/"
+   ],
+   "quote": "The coil heats up the bi-metal strip, causing it to bend.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "The bending operates the lock and makes an electrical connection.",
+   "sources": [
+    "https://www.whitegoodshelp.co.uk/washing-machine-door-lock/"
+   ],
+   "quote": "This bending physically operates the door lock mechanism and simultaneously makes a new electrical connection,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "That connection passes power to the rest of the machine.",
+   "sources": [
+    "https://www.whitegoodshelp.co.uk/washing-machine-door-lock/"
+   ],
+   "quote": "allowing power to pass on to the rest of the machine.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "The door catch has to click into place before the lock can work.",
+   "sources": [
+    "https://www.whitegoodshelp.co.uk/washing-machine-door-lock/"
+   ],
+   "quote": "The lock cannot activate unless the door catch clicks firmly into place.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "Washer accident injuries have been serious and have involved children.",
+   "sources": [
+    "https://www.cpsc.gov/Newsroom/News-Releases/1983/CPSC-Warns-Of-Accidents-With-Coin-Operated-Self-Service-Washers"
+   ],
+   "quote": "These injuries are serious and at least 21 of the injuries have involved children.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c18": {
+   "text": "Those injuries were associated with coin-operated front-loading washers in commercial laundries.",
+   "sources": [
+    "https://www.cpsc.gov/Newsroom/News-Releases/1983/CPSC-Warns-Of-Accidents-With-Coin-Operated-Self-Service-Washers"
+   ],
+   "quote": "associated with the use and operation of coin operated self service heavy duty front loading washers",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "In the patented design, the spin cycle is blocked until the door is bolted.",
+   "sources": [
+    "https://patents.google.com/patent/US4111474A/en"
+   ],
+   "quote": "the spinning cycle of a washing machine, is blocked until the appliance door is safely locked (bolted)",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "The patented lock has a bolt that moves into locking and unlocking positions.",
+   "sources": [
+    "https://patents.google.com/patent/US4111474A/en"
+   ],
+   "quote": "An electrically operated door lock has a bolt movable into locking and unlocking positions;",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c14": {
+   "text": "When the cycle ends and power is removed, the bi-metal strip cools.",
+   "sources": [
+    "https://www.whitegoodshelp.co.uk/washing-machine-door-lock/"
+   ],
+   "quote": "When the cycle ends and power is removed from the coil, the bi-metal strip cools",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c15": {
+   "text": "The cooled strip straightens back and releases the lock.",
+   "sources": [
+    "https://www.whitegoodshelp.co.uk/washing-machine-door-lock/"
+   ],
+   "quote": "and straightens back, releasing the lock.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c16": {
+   "text": "This cooling is why there is a short wait before the door opens.",
+   "sources": [
+    "https://www.whitegoodshelp.co.uk/washing-machine-door-lock/"
+   ],
+   "quote": "This is why there is a short wait before the door can be opened after a cycle.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c17": {
+   "text": "A bi-metal device is two different metals bonded together that expand differently.",
+   "sources": [
+    "https://www.whitegoodshelp.co.uk/washing-machine-door-lock/"
+   ],
+   "quote": "A bi-metal device consists of two different metals bonded together, each with different expansion properties.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}
