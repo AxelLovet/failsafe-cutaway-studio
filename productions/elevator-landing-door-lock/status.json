@@ -1,0 +1,22 @@
+{
+ "subject": "Elevator landing door lock",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-31 09:38",
+ "resumes": 0,
+ "topic": {
+  "subject": "Elevator landing door lock",
+  "mechanism": "A hooked lock sits above each floor's doors and holds them shut. When the car arrives, a vane on the car door slides between two rollers, lifts the hook and drags the floor door open with it. As the car leaves, the hook drops back under a spring or weight. Build: vane, two rollers, one vermilion hook, two sliding panels.",
+  "danger": "An unlocked floor door with no car behind it opens onto an empty shaft.",
+  "true_story": "Alexander Miles was granted US patent 371,207 on 11 October 1887 for automatic elevator doors that closed off the shaft. It was an earlier design, not today's hook lock, and others patented shaft doors before Miles. The story that Miles's daughter's near-fall inspired it is unconfirmed, so leave it out.",
+  "why_it_works_on_screen": "Close-up: the thin crack between the two floor doors. Counter-intuitive fact: in the usual automatic design, the doors on your floor have no motor of their own; the arriving car unlocks and pulls them. The vane meeting the rollers is a clear one-shot reveal. It is a different part from the published governor brake.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Elevator",
+   "https://en.wikipedia.org/wiki/Alexander_Miles",
+   "https://patents.google.com/patent/US5454447",
+   "https://patents.google.com/patent/US6446759"
+  ]
+ },
+ "step": "final",
+ "updated": "2026-12-31 10:42"
+}

@@ -1,0 +1,16 @@
+{
+ "ai_disclosure": {
+  "en": "Original 3D animation made with AI-assisted code. Synthetic narration and music."
+ },
+ "youtube_ai_use": "Yes",
+ "en": {
+  "description": "In the automatic elevator design shown here, the doors on your floor have no motor: the arriving car unlocks them and moves them with its own doors. A hook lock holds them shut when no car is there. Designs differ between makers, types and ages of elevator, some use a single vane instead of two, and the mechanism shown is simplified.\n\nScenes are simplified illustrations, not safety advice.\n\nSources\nhttps://www.deseret.com/1993/7/4/19054703/don-t-worry-about-elevators-it-s-impossible-to-get-the-shaft/\nhttps://www.sanjinelevator.com/news/the-basic-workings-of-a-lift-85618279.html\nhttps://www.pandaelevatorparts.com/elevator-doors-parts/\nhttps://www.airconelevators.com/elevator-door-interlock/\nhttps://www.elevators.com/how-the-doors-of-commercial-and-residential-elevators-work/\nhttps://github.com/chris-milton/elevatordoors/releases/tag/v0.1.0",
+  "hashtags": [
+   "#Elevator",
+   "#HowItWorks",
+   "#Engineering",
+   "#Safety",
+   "#3DAnimation"
+  ]
+ }
+}

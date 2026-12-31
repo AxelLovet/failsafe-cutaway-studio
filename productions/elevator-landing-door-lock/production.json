@@ -1,0 +1,247 @@
+{
+ "id": "elevator-landing-door-lock",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Automatic Elevator Floor Doors Have No Motor. What Opens Them?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "NO MOTOR?",
+    "RED HOOK"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Your floor's automatic elevator doors hide a drop. They have no motor."
+   },
+   "claims": [
+    "c3",
+    "c18",
+    "c19"
+   ],
+   "picture": "Extreme macro of the thin dark crack between two brushed petrol-teal door panels, filling the frame. From the first frame the panels tug apart a hair and stop with a jolt, and beyond the crack there is only deep empty darkness. At the top edge, the tip of a vermilion hook strains against its catch."
+  },
+  {
+   "id": "lock",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "A hook locks them shut while the car is away."
+   },
+   "claims": [
+    "c2"
+   ],
+   "picture": "Doll's-house cutaway: the camera swings up and to the side of the doors. A small big-headed vinyl figure on the landing leans against the two panels. They give a tiny nudge and stop, because a large vermilion hook sits firmly over a grey catch above them and holds. Behind the doors the wall is sliced away to show a deep, empty petrol shaft with faint guide rails dropping into darkness."
+  },
+  {
+   "id": "arrive",
+   "pad": 0.35,
+   "estimate": 6.8,
+   "vo": {
+    "en": "Then the car arrives, and two blades on its door catch a pair of rollers on yours."
+   },
+   "claims": [
+    "c4"
+   ],
+   "picture": "Side cutaway in the shaft: the toy-like car glides down with amber light inside. Two thin grey blades on its door slide around two round rollers on the floor door, then close against them. The vermilion hook waits above, still latched."
+  },
+  {
+   "id": "lift",
+   "pad": 0.35,
+   "estimate": 2.35,
+   "vo": {
+    "en": "That grip lifts the hook."
+   },
+   "claims": [
+    "c4",
+    "c6",
+    "c5"
+   ],
+   "picture": "Macro of the mechanism: the two gripped rollers turn a small bell crank, a thin grey rod pulls down, and the big vermilion hook swings up clear of its catch in one clean motion."
+  },
+  {
+   "id": "drag",
+   "pad": 0.35,
+   "estimate": 3.09,
+   "vo": {
+    "en": "Now the car's door drags yours open."
+   },
+   "claims": [
+    "c1",
+    "c7"
+   ],
+   "picture": "Top-down cutaway of both door layers. A little motor on the car roof turns, the car door panels slide, and the blades on them drag the floor door panels along in perfect step. Warm amber light spills out onto a waiting vinyl figure."
+  },
+  {
+   "id": "switch",
+   "pad": 0.35,
+   "estimate": 7.54,
+   "vo": {
+    "en": "Doors shut, a spring puts the hook back. If even one hook fails to latch, the car won't move."
+   },
+   "claims": [
+    "c8",
+    "c9",
+    "c10",
+    "c17"
+   ],
+   "picture": "Macro: the two door layers slide shut, and the vermilion hook hangs just above its catch, leaving a gap between two small metal contacts under it. A tiny amber lamp is dark. A coiled spring pulls the hook down, it snaps over the catch, the contacts touch and the lamp glows. Then a replay with a small grey pebble holding the hook up: the contacts stay apart, the lamp stays dark and the lit car waits motionless."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.94,
+   "vo": {
+    "en": "So when you press the button, you're calling for the motor too."
+   },
+   "claims": [
+    "c16",
+    "c1"
+   ],
+   "picture": "A vinyl finger presses a round amber call button, then the camera glides to the shut doors. Through the cutaway the lit car rises toward the floor, its motor on the roof and blades reaching for the rollers under the still-latched vermilion hook. The shot ends pushing into the thin crack between the doors."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "The floor (shaft) doors are opened only by the doors on the elevator car.",
+   "sources": [
+    "https://www.deseret.com/1993/7/4/19054703/don-t-worry-about-elevators-it-s-impossible-to-get-the-shaft/"
+   ],
+   "quote": "The doors to the elevator shaft can only be opened by the doors on the elevator car.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c16": {
+   "text": "The motor that moves both sets of doors sits on top of the car.",
+   "sources": [
+    "https://www.deseret.com/1993/7/4/19054703/don-t-worry-about-elevators-it-s-impossible-to-get-the-shaft/"
+   ],
+   "quote": "The motor that opens and shuts both sets of doors is on top of the elevator car.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c18": {
+   "text": "The car door is powered; the landing doors have no motor of their own.",
+   "sources": [
+    "https://www.sanjinelevator.com/news/the-basic-workings-of-a-lift-85618279.html"
+   ],
+   "quote": "The car door is powered by a mechanism on top of it; the landing doors have no motor of their own,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c19": {
+   "text": "The landing door mechanism has no motor.",
+   "sources": [
+    "https://www.pandaelevatorparts.com/elevator-doors-parts/"
+   ],
+   "quote": "The landing mechanism has no motor.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "A lock keeps the floor door shut when the car is away.",
+   "sources": [
+    "https://www.airconelevators.com/elevator-door-interlock/"
+   ],
+   "quote": "Keeps the landing door mechanically locked when the elevator is away from the floor.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "Keeping floor doors shut until the car arrives prevents falls into the open shaft.",
+   "sources": [
+    "https://www.elevators.com/how-the-doors-of-commercial-and-residential-elevators-work/"
+   ],
+   "quote": "Allowing the landing doors to only open once the car has reached its floor prevents passengers from accidentally falling into the open shaft.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "Two vanes on the car door pick up the floor door's rollers.",
+   "sources": [
+    "https://github.com/chris-milton/elevatordoors/releases/tag/v0.1.0"
+   ],
+   "quote": "Two vanes on the car door pick up the hoistway door's rollers",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "The car door mechanism links up with the floor doors and unlocks them.",
+   "sources": [
+    "https://www.elevators.com/how-the-doors-of-commercial-and-residential-elevators-work/"
+   ],
+   "quote": "the mechanism on the car doors links up with the landing doors, unlocking them",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "A link lifts the lock's hooked beak out of its keeper.",
+   "sources": [
+    "https://github.com/chris-milton/elevatordoors/releases/tag/v0.1.0"
+   ],
+   "quote": "a link lifts the interlock's beak out of its keeper",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "The car door mechanism pulls the floor doors apart along with the car doors.",
+   "sources": [
+    "https://www.elevators.com/how-the-doors-of-commercial-and-residential-elevators-work/"
+   ],
+   "quote": "unlocking them and pulling them apart along with the car doors.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "The floor door and car door close completely.",
+   "sources": [
+    "https://www.airconelevators.com/elevator-door-interlock/"
+   ],
+   "quote": "After the preset waiting time ends, the landing door and cabin door close completely.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "A return spring puts the lock back after the doors close.",
+   "sources": [
+    "https://www.airconelevators.com/elevator-door-interlock/"
+   ],
+   "quote": "Returns the locking mechanism to its original position after the doors close.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "If even one door lock fails to lock properly, the elevator stays still.",
+   "sources": [
+    "https://www.airconelevators.com/elevator-door-interlock/"
+   ],
+   "quote": "If even one interlock fails to lock properly, the elevator remains stationary",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c17": {
+   "text": "The car may start moving only after every floor door is properly locked.",
+   "sources": [
+    "https://www.airconelevators.com/elevator-door-interlock/"
+   ],
+   "quote": "Only after every landing door is locked properly does the controller allow the elevator to start moving.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}
