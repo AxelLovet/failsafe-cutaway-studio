@@ -1,6 +1,6 @@
 {
  "subject": "Washing machine door lock",
- "state": "working",
+ "state": "rejected",
  "origin": "auto",
  "created": "2026-12-31 19:43",
  "resumes": 0,
@@ -16,5 +16,6 @@
   ]
  },
  "step": "film",
- "updated": "2026-12-31 21:25"
+ "updated": "2026-12-31 22:40",
+ "reason": "measurements failed: colour fidelity vs rendered frames 18.5/255 (power)"
 }

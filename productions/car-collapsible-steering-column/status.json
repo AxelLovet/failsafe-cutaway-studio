@@ -1,0 +1,19 @@
+{
+ "subject": "Car collapsible steering column",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-31 22:41",
+ "resumes": 0,
+ "topic": {
+  "subject": "Car collapsible steering column",
+  "mechanism": "The steering shaft is two tubes, one sliding inside the other, held in a bracket with slots. In a hard frontal hit the bracket lets go, the column shortens, and metal strips in the surrounding jacket buckle to soak up the force. Build it from nested boxes and cylinders, a release bracket, fold-up strips and a big-headed driver figure.",
+  "danger": "In a frontal crash, a rigid column can be driven back into the driver's chest.",
+  "true_story": "Daimler-Benz engineer Béla Barényi, often called the father of passive safety, is credited with a collapsible steering column among his developments.",
+  "why_it_works_on_screen": "A steering wheel is read instantly. Hook: 'This steering wheel is designed to give way.' Open the dashboard like a doll's house, with a vermilion sliding column. NHTSA estimates that energy-absorbing columns cut drivers' frontal-crash deaths by 12.1%. Show one slow, gentle compression with a figure and no crash imagery. Patents describe several designs, so show a generic telescoping one.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/B%C3%A9la_Bar%C3%A9nyi",
+   "https://patents.google.com/patent/US3373630A/en",
+   "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/812069"
+  ]
+ }
+}

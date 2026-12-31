@@ -441,26 +441,39 @@ def shot_metals(D, E):
 # ---------------------------------------------------------------- 4 power
 def shot_power(D, E):
     c = E["contact"]
+    arrive = c + 1.02
     bay()
-    on = lambda t: smooth(c + .45, c + .95, t)
-    washer(lambda t: 1.6 * max(0, t - c - .9) ** 2, on)
+    def spin(t):
+        u = max(0, t - arrive - .08)
+        return 2.6 * u * u
+    washer(spin)
+    washer_wakes(arrive, spin)
     r = lock_root()
     bend = lambda t: .52 + .10 * smooth(0, .8, t) + .38 * smooth(.55, c, t)
-    lock(r, S, lambda t: .85 + .15 * math.sin(t * 5), bend, feed=lambda t: 1., rings=lambda t: 1 - smooth(c, c + .5, t))
-    pulse(CABLE, c + .02, .55, r, .062, 10)
-    pulse([(2.4, .3, -1.46), (3.3, -.1, -1.2), (3.5, -.1, .4), (2.6, .0, 2.1), (0, .0, 2.3), (-.55, .1, 2.4)], c + .45, .75, r, .07, 10)
-    tube([(2.4, .3, -1.46), (3.3, -.1, -1.2), (3.5, -.1, .4), (2.6, .0, 2.1), (0, .0, 2.3), (-.55, .1, 2.4)], .036, mat("vinyl", (.80, .55, .20), .45), r, 10)
-    l = point((.53, -.16, -.36), 0, (1, .66, .30), .03, r)
+    lock(r, S, lambda t: .85 + .15 * math.sin(t * 5), bend, rings=lambda t: 1 - smooth(c - .5, c - .1, t))
+    # second branch of the cable: up beside the lock box and over to the control panel
+    RUN = [(.95, -.12, -1.12), (.99, -.14, -.95), (.99, -.14, 1.95), (.92, -.12, 2.08), (.75, -.10, 2.12), (-.50, -.02, 2.38)]
+    tube(RUN, .036, mat("vinyl", (.80, .55, .20), .45), r, 12)
+    ball(.075, RUN[0], BRASS(), r, n=18)
+    for z in (-.3, .6, 1.5): box((.16, .10, .05), (.92, -.12, z), BRASS(), r, .01)
+    # current: contact post, then motor and panel at the same time, in full view of the camera
+    live_wire([(.53, -.02, -.73), (.53, -.02, -1.05), (.95, -.10, -1.12)], c + .04, .34, r, .046, 6)
+    live_wire([(.95, -.10, -1.12), (1.5, -.10, -1.30), (2.0, .1, -1.42), (2.4, .3, -1.46)], c + .40, arrive - c - .40, r, .046, 9)
+    live_wire(RUN, c + .40, arrive - c - .40, r, .046, 20)
+    # the contact itself: a small warm flash and sparks
+    l = point((.53, -.16, -.36), 0, (1, .60, .24), .03, r)
     bake_energy(l, lambda t: (1.6 * math.exp(-5 * (t - c)) + .15) if t >= c else 0)
     sparks(W((.52, -.05, -.38)), c, c + .06, 18, (1, .60, .22), (0, -.5, .5), .40, .16, 3, size=.0011)
-    glow = own("contactglow", (1, .60, .20), .75, 5, .3)
-    o = plate(circ(.10), circ(.078), .015, glow, r, (.53, -.09, -.395), 0)
-    bake(o, scale=lambda t: (lambda u: (1 + 2.2 * u, 1, 1 + 2.2 * u) if 0 < u < 1 else (0, 0, 0))((t - c) / .35))
-    dust((-.6, -.6, .9), (.9, .5, .6), 22, 5, size=.004)
+    o = ball(.15, (.53, -.06, -.40), puff_mat((1, .46, .08), 1.3, .55, 9), r)
+    o.visible_shadow = False
+    bake(o, scale=lambda t: (max(.001, (.35 + .65 * math.exp(-4 * (t - c))) if t >= c else 0),) * 3)
+    dust((-.6, -.6, .9), (.9, .5, .6), 14, 5, size=.004)
     A, B = W((1.02, -1.42, .06)), W((.82, -1.70, .12))
-    k, p = lambda t: smooth(0, c + .3, t), lambda t: smooth(c + .38, D - .30, t)
-    camera(lambda t: (lambda v: (v[0] + .05 * smooth(D - .8, D, t), v[1], v[2]))(vlerp(vlerp(A, B, k(t)), (-1.95, -2.10, 1.32), p(t))),
-           lambda t: vlerp(vlerp(W((.44, 0, -.36)), W((.36, 0, -.32)), k(t)), (.10, .32, .60), p(t)), 45, 4 / S, shake=.0010,
+    F, F2 = (-1.80, -2.42, 1.26), (-1.58, -2.26, 1.16)
+    k, p = lambda t: smooth(0, c + .3, t), lambda t: smooth(c + .14, c + .98, t)
+    e = lambda t: smooth(c + .80, D + .2, t)
+    camera(lambda t: vlerp(vlerp(A, B, k(t)), vlerp(F, F2, e(t)), p(t)),
+           lambda t: vlerp(vlerp(W((.44, 0, -.36)), W((.36, 0, -.32)), k(t)), (.13, .30, .59), p(t)), 45, 4 / S, shake=.0010,
            kick=lambda t: .004 * math.exp(-9 * (t - c)) if t > c else 0)
 
 
@@ -634,19 +647,102 @@ def shot_close(D, E):
     washer()
     r = lock_root()
     def pull(t):                                                      # two gentle tugs, the bolt holds
-        return sum(smooth(a, a + .16, t) * (1 - smooth(a + .24, a + .50, t)) for a in (tu, tu + .72))
+        return sum(smooth(a, a + .16, t) * (1 - smooth(a + .26, a + .54, t)) for a in (tu, tu + .72))
     rel = lambda t: smooth(D - .36, D - .02, t)
-    pos = lambda t: (-.022 * pull(t) + START[0] * rel(t), 0, START[2] * rel(t))
+    # the door rattles inside the clearance of the eye, never through the bolt
+    pos = lambda t: (-.021 * pull(t) + START[0] * rel(t), .010 * math.sin(t * 50) * pull(t), START[2] * rel(t))
     bend = lambda t: 1 - .13 * smooth(1.8, D - 1.0, t) - .87 * smooth(D - 1.0, D - .33, t)
-    heat = lambda t: .72 - .27 * smooth(1.6, D - .3, t) + .05 * math.sin(t * 3)* (1 - smooth(D - 1, D - .3, t))
+    heat = lambda t: .72 - .27 * smooth(1.6, D - .3, t) + .05 * math.sin(t * 3) * (1 - smooth(D - 1, D - .3, t))
     lock(r, S, heat, bend, pos, feed=lambda t: smooth(D - .5, D - .1, t))
-    f = hero(lambda t: .012 * pull(t) + .10 * smooth(1.75, 2.4, t), lambda t: .55 * smooth(1.70, 2.2, t), lambda t: .30 * smooth(1.2, 1.7, t))
-    bake(f.body, rot=lambda t: (.10 - .20 * pull(t), 0, 0))
+    f = tugger(pull, lambda t: smooth(1.62, 2.1, t))
     f.brow(lambda t: (.022 * smooth(tu + .1, tu + .4, t), .22 * smooth(tu, tu + .5, t)))
-    f.blink([1.15, 1.9])
+    f.blink([.12, 1.45])
     dust(W((0, -.6, .1)), (.16, .08, .25), 22, 3, size=.0011, rise=.012)
-    A, A2, TA = (1.02, -2.05, 1.22), (.80, -1.90, 1.12), (-.33, .20, .80)
+    # warm fill on the front of the washer, gone before the lock close-up so that the loop light matches the hook
+    l = area((-2.3, -1.2, 1.7), (-.3, .3, .8), 0, (1, .90, .78), 1.0)
+    bake_energy(l, lambda t: 45 * (1 - smooth(1.5, pk - .2, t)))
+    # opening from about 35 degrees round to the front: door ring, glass and handle in view, then in to the lock
+    A, A2, TA, TA2 = (-2.03, -2.33, 1.17), (-1.84, -2.14, 1.10), (-.33, .10, .74), (-.31, .10, .75)
     B, TB = W((-.30, -1.75, 1.05)), W((-.18, 0, .20))
-    a, p, q = lambda t: smooth(0, 1.4, t), lambda t: smooth(1.25, pk, t), lambda t: smooth(pk - .1, D - .08, t)
-    camera(lambda t: vlerp(vlerp(vlerp(A, A2, a(t)), B, p(t)), W(C0), q(t)), lambda t: vlerp(vlerp(TA, TB, p(t)), W(T0), q(t)), 45, 4 / S,
-           lambda t: vlerp(TA, W((-.15, -.05, .2)), p(t)), shake=.0009, kick=lambda t: .0016 * pull(t))
+    a, p, q = lambda t: smooth(-.2, 1.7, t), lambda t: smooth(1.35, pk, t), lambda t: smooth(pk - .1, D - .08, t)
+    camera(lambda t: vlerp(vlerp(vlerp(A, A2, a(t)), B, p(t)), W(C0), q(t)), lambda t: vlerp(vlerp(vlerp(TA, TA2, a(t)), TB, p(t)), W(T0), q(t)), 45, 4 / S,
+           lambda t: vlerp((-.36, .10, .85), W((-.15, -.05, .2)), p(t)), shake=.0009, kick=lambda t: .0028 * pull(t))
+
+def live_amber():
+    """Saturated amber that stays amber on screen (hot() burns out to cream)."""
+    return mat("emit", (1, .40, .04), emit=1.9)
+
+def live_wire(path, t0, dur, parent, r, n):
+    """Current running along a cable: a big bright bead, and the cable behind it stays lit."""
+    m = live_amber()
+    b = ball(r * 2.3, path[0], m, parent, n=16)
+    b.visible_shadow = False
+    bake(b, loc=lambda t: along(path, (t - t0) / dur), scale=lambda t: (1, 1, 1) if t0 <= t <= t0 + dur else (0, 0, 0))
+    for i in range(n):
+        o = tube([along(path, (i + j / 3) / n) for j in range(4)], r, m, parent, 10)
+        o.visible_shadow = False
+        show_from(o, t0 + dur * (i + 1) / n)
+
+def washer_wakes(t0, spin):
+    """Everything that switches on when the current arrives at t0: display, lamps, dial, motor, porthole, turning laundry."""
+    half = math.pi / 2
+    m = live_amber()
+    on = lambda t: smooth(t0, t0 + .22, t)
+    # display sweeps on, lamps follow one after the other, ring round the dial
+    s_ = box((.010, .205, .068), (-.190, .46, 1.17), m, None, .003)
+    bake(s_, scale=lambda t: (max(.001, on(t)), max(.001, on(t)), max(.001, on(t))))
+    for i in range(4):
+        o = cyl(.021, .016, (-.191, .64 + i * .05, 1.17), m, None, (0, half, 0), 18)
+        bake(o, scale=lambda t, i=i: (max(.001, smooth(t0 + .08 + .08 * i, t0 + .18 + .08 * i, t)),) * 3)
+    e = empty((-.183, .20, 1.17), None, (0, 0, half))
+    o = plate(circ(.070), circ(.056), .012, m, e, bevel=0)
+    bake(o, scale=lambda t: (max(.001, on(t)),) * 3)
+    # glowing bands round the motor
+    for x in (.585, .725):
+        o = cyl(.110, .022, (x, .12, .20), m, None, (0, half, 0), 32)
+        bake(o, scale=lambda t: (max(.001, on(t)), max(.001, on(t)), 1))
+    # porthole: a ring of light runs round inside the glass and the inside turns amber
+    live_wire([(-.140, .375 + .220 * math.cos(2 * math.pi * i / 36 + half), .72 + .220 * math.sin(2 * math.pi * i / 36 + half)) for i in range(37)], t0, .30, None, .013, 12)
+    g = empty((-.10, .375, .72), None, (0, 0, half))
+    h = disc(.205, .004, own("portglow", (1, .50, .12), .30, 1.3, .5, (1, .44, .07)), g)
+    h.visible_shadow = False
+    bake(h, scale=lambda t: (max(.001, on(t)), 1, max(.001, on(t))))
+    # laundry just behind the glass and the brass seams of the drum ribs make the turning readable
+    d = empty((.57, .375, .72), None, (0, 0, half))
+    bake(d, rot=lambda t: (0, spin(t), half))
+    cols = [(.82, .76, .64), (.08, .34, .42), (.88, .60, .16), (.52, .62, .68), (.22, .30, .50)]
+    for i in range(5):
+        a = 2 * math.pi * i / 5
+        ball(.074, (.140 * math.cos(a), .53 - .03 * (i % 2), .140 * math.sin(a)), mat("vinyl", cols[i], .9), d, (1.05, .9, .8), (i, i * 2, i), 16)
+    for i in range(3):
+        a = 2 * math.pi * i / 3 + .4
+        box((.016, .50, .045), (.352 * math.cos(a), 0, .352 * math.sin(a)), BRASS(), d, .005, (0, -a, 0))
+    for loc, e_ in (((-.06, .375, .80), 7), ((.40, .375, .86), 16), ((-.46, .40, .74), 4), ((-.36, .50, 1.17), 1.6), ((.66, -.12, .30), 2.5)):
+        l = point(loc, 0, (1, .56, .20), .06)
+        bake_energy(l, lambda t, e_=e_: e_ * on(t))
+
+def tugger(pull, let_go):
+    """The hero beside the porthole, clear of the glass, near hand really on the brass handle. pull(t), let_go(t) in 0..1."""
+    X, Y, YAW = -.575, .42, 1.15
+    f = person((X, Y, 0), yaw=YAW, **HERO)
+    lean = lambda t: .09 - .15 * pull(t) - .05 * let_go(t)
+    back = lambda t: .10 * let_go(t)
+    bake(f.root, loc=lambda t: (X - back(t), Y, 0))
+    bake(f.body, rot=lambda t: (lean(t), 0, 0))
+    def reach(t):
+        """Pitch, outward angle and length that bring the hand onto the handle."""
+        dx, dy, dz = -.274 - .006 * pull(t) - X, .050 - Y, .755 - .5
+        x, y = dx * math.cos(YAW) + dy * math.sin(YAW), -dx * math.sin(YAW) + dy * math.cos(YAW)
+        a = lean(t)
+        y, z = y * math.cos(a) + dz * math.sin(a), -y * math.sin(a) + dz * math.cos(a)
+        x, z = x + .225, z - .4
+        n = math.sqrt(x * x + y * y + z * z)
+        return math.asin(clamp(y / n, -1, 1)), math.atan2(-x, -z), n / .335
+    def near(t):
+        p, o, n = reach(t)
+        g = let_go(t)
+        return (lerp(p, -.35, g), lerp(o, .22, g))
+    f.arms(lambda t: {"L": near(t), "R": (-.30 + .25 * pull(t), .30)})
+    bake(f.arm["L"], scale=lambda t: (1, 1, lerp(reach(t)[2], 1.05, let_go(t))))
+    bake(f.head, rot=lambda t: (.12 - .16 * pull(t), .05 * pull(t), -.60 - .15 * smooth(1.15, 1.6, t)))
+    return f
