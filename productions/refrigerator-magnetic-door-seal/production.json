@@ -1,0 +1,224 @@
+{
+ "id": "refrigerator-magnetic-door-seal",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Why Has Your Fridge Door Got No Latch?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "NO LATCH?",
+    "ON PURPOSE"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "Why has your fridge door got no latch?"
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "Extreme close-up filling the frame: the edge of a toy fridge door already peeling away from its cream steel cabinet on the first frame. A thick vermilion magnet strip stretches the last bit of contact and comes free, and warm amber light spills through the widening gap. Dark petrol behind."
+  },
+  {
+   "id": "push",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "A push from inside, and the magnet will let go."
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "Doll's-house cutaway of an empty box fridge seen from the side, door on a visible hinge, its gasket sliced open to show a rigid vermilion magnet frame running all round. A plain cream plunger inside presses the door once. The vermilion frame parts cleanly from the cabinet and the door swings wide."
+  },
+  {
+   "id": "old",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "Most old fridge latches only opened from outside."
+   },
+   "claims": [
+    "c3"
+   ],
+   "picture": "Tight close-up of the front edge of a rounded old-style toy fridge, the big chrome lever handle and steel catch filling the frame, no red anywhere. The door swings shut, the sprung lever snaps over the catch and the hooked metal locks. The handle gives one small shudder and stays put."
+  },
+  {
+   "id": "trap",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "A child hiding inside could be trapped, with little air."
+   },
+   "claims": [
+    "c3",
+    "c5"
+   ],
+   "picture": "Seen only from within the empty old fridge: a dark box with wire shelves removed and a smooth blank inner door with no handle. A thin slit of amber light at the door edge narrows to nothing as the door closes, leaving faint petrol outlines of the bare walls. Nobody is shown."
+  },
+  {
+   "id": "count",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "In under three years, thirty-nine children died in fridges."
+   },
+   "claims": [
+    "c6"
+   ],
+   "picture": "A completely new image: a high view looking down on neat rows of thirty-nine small warm amber lamps standing on a bare dark petrol floor, one for each child who died. No fridge and no figures. The camera drifts slowly back to reveal all the rows while the lamps dim gently, one after another, until only a faint glow remains."
+  },
+  {
+   "id": "law",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "So America ordered new fridges to open from inside, starting late nineteen fifty-eight."
+   },
+   "claims": [
+    "c7",
+    "c8"
+   ],
+   "picture": "A wide view of a production line of new toy fridges gliding past under warm amber light. As the nearest one arrives at the front, a plain cream plunger inside nudges its door and it swings open; the next fridges in line do the same, one after another."
+  },
+  {
+   "id": "magnet",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Out went the latch. In came magnets that seal, yet give way."
+   },
+   "claims": [
+    "c10",
+    "c2",
+    "c1"
+   ],
+   "picture": "Macro of the door edge: a plain chrome lever unit lifts up and away, and a vermilion magnet frame clicks into the soft gasket in its place. In cross-section the door nears the steel cabinet, the vermilion magnet jumps the last small gap and pulls the gasket flat, and pale blue cold puffs inside curl back at the closed seam."
+  },
+  {
+   "id": "force",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Now the most it may take to get out is fifteen pounds."
+   },
+   "claims": [
+    "c9",
+    "c7"
+   ],
+   "picture": "Close side view of a test rig: a cream push rod presses the inside latch edge of a closed toy door while a round dial with a plain needle rises toward a marked notch. Before the needle passes the notch, the vermilion frame lets go and the door pops open."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.94,
+   "vo": {
+    "en": "So that easy tug at your fridge exists to let someone out."
+   },
+   "claims": [
+    "c1",
+    "c7",
+    "c10"
+   ],
+   "picture": "A big-headed vinyl figure in a warm kitchen tugs a fridge handle and the door opens easily. The camera pushes into the door edge until the vermilion strip fills the frame just as it begins to peel from the cabinet, matching the first frame."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "Modern refrigerators use a magnetic closure that can be pushed open from inside.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Refrigerator_death"
+   ],
+   "quote": "Modern designs have a magnetic closure that can be opened by pushing from the inside.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "Magnets hold the door so that the gasket seals against the cabinet.",
+   "sources": [
+    "https://patents.google.com/patent/US2914819A/en"
+   ],
+   "quote": "the magnets magnetically retain the door in gasket sealing engagement with the cabinet",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "Before the Refrigerator Safety Act, refrigerators typically had latches that opened only from outside.",
+   "sources": [
+    "https://ulse.org/insight/standards-and-engagement-standards-matter-helping-prevent-child-entrapment-household/"
+   ],
+   "quote": "refrigerators were typically equipped with latches that could only be opened from the outside.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "A person trapped inside has a low supply of oxygen.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Refrigerator_death"
+   ],
+   "quote": "a person trapped inside will have a low supply of oxygen",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "From January 1954 to June 1956, 54 children were known to have been trapped in household refrigerators and 39 died.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Refrigerator_death"
+   ],
+   "quote": "January 1954 to June 1956 show that 54 children were known to have been trapped in household refrigerators, and that 39 of them died.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "U.S. law requires household refrigerators to have a device that lets the door be opened from inside.",
+   "sources": [
+    "https://www.law.cornell.edu/uscode/text/15/1211"
+   ],
+   "quote": "unless it is equipped with a device, enabling the door thereof to be opened from the inside,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "The law applied to U.S. refrigerators manufactured after 31 October 1958.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Refrigerator_death"
+   ],
+   "quote": "applied to all refrigerators manufactured in the United States after 31 October 1958",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "The U.S. standard sets the opening force at 15 pounds or less.",
+   "sources": [
+    "https://www.law.cornell.edu/cfr/text/16/1750.5"
+   ],
+   "quote": "with a force of 66.7 newtons (15 pounds) or less",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "The Act is largely responsible for the magnetic mechanism used today instead of a latch.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Refrigerator_death"
+   ],
+   "quote": "is largely responsible for the adoption of the magnetic mechanism that is used today instead of a latch.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "subject": "Refrigerator magnetic door seal",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-31 13:40",
+ "resumes": 0,
+ "topic": {
+  "subject": "Refrigerator magnetic door seal",
+  "mechanism": "An old-style lever latch snaps over a catch and opens only from the outside handle. Today a magnetic strip around the door holds it to the steel cabinet: firm enough to keep the cold in, weak enough that a push from inside breaks it free. Build it as a hinged box door, a rigid vermilion magnet frame, and a lever-and-catch latch for the 'before' shot.",
+  "danger": "A child hiding in an old latching fridge could not get out and had a limited supply of air.",
+  "true_story": "The US Refrigerator Safety Act of 1956 required doors that can be opened from inside; its rules took effect in October 1958. A figure cited for January 1954 to June 1956 is 54 children trapped, 39 of whom died.",
+  "why_it_works_on_screen": "Best bet. A fridge door is recognised instantly, and the home setting is like our gas stove and sprinkler films. Hook: close-up of the door edge peeling off the cabinet: 'Why is there no latch?' Twist: the weak hold is the safety feature. Restraint: show the trap with an empty toy fridge or a figure outside it, never a child struggling. All-vermilion magnet frame reads clearly against petrol.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Refrigerator_death",
+   "https://www.cpsc.gov/Newsroom/News-Releases/1984/CPSC-Warns-About-Children-Suffocating-In-Old-Unused-Referigerators"
+  ]
+ },
+ "step": "final",
+ "updated": "2026-12-31 14:28"
+}
