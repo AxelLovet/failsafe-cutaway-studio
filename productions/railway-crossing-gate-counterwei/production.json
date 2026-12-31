@@ -36,64 +36,53 @@
    "picture": "Extreme close-up: a stack of thick vermilion slabs on the short end of a gate arm fills the frame. On the first frame they are already swinging upward around a chunky steel pivot as the arm falls out of view. A warm amber lamp flickers across them."
   },
   {
-   "id": "drop",
-   "pad": 0.35,
-   "estimate": 4.94,
-   "vo": {
-    "en": "On gates like this, batteries take over. If they die, it shuts."
-   },
-   "claims": [
-    "c19",
-    "c2",
-    "c10"
-   ],
-   "picture": "Wide view of a toy street crossing in dark petrol night. A big-headed vinyl driver sits in a small cream car. A little cutaway cabinet shows cream batteries whose charge marks empty one by one. The amber lights go out, then the long vermilion arm swings down in one smooth movement across the road, its slabs rising at the back."
-  },
-  {
    "id": "balance",
    "pad": 0.35,
-   "estimate": 4.94,
+   "estimate": 4.57,
    "vo": {
-    "en": "Those blocks balance most of the arm. Its road side stays heavier."
+    "en": "They're counterweights. On gates like this, the road side stays heavier."
    },
    "claims": [
+    "c1",
     "c3",
     "c4",
     "c5"
    ],
-   "picture": "Doll's-house side view: the vermilion arm and slabs sit on the pivot like a seesaw. The slabs nearly level it, then the long road end slowly tips down. A small vinyl figure watches beside it for scale."
+   "picture": "Doll's-house side view: the vermilion arm and slabs sit on the pivot like a seesaw. The slabs swing in and nearly level it, then the long road end slowly tips down. A small big-headed vinyl figure watches beside it for scale."
   },
   {
-   "id": "lift",
+   "id": "hold",
    "pad": 0.35,
-   "estimate": 3.83,
+   "estimate": 4.2,
    "vo": {
-    "en": "A motor lifts it. An electric brake holds it."
+    "en": "Only power keeps its brake clamped, holding the arm up."
    },
    "claims": [
     "c6",
     "c7"
    ],
-   "picture": "Macro cutaway of the gate housing: a round cream motor turns a train of chunky brass gears, raising the vermilion arm shaft. Then a sprung brake shoe, pulled in by a glowing amber electromagnet, grips the motor shaft and everything stops."
+   "picture": "Macro cutaway of the gate housing: a round cream motor briefly turns a train of chunky brass gears, raising the vermilion arm shaft. Then a sprung brake shoe, pulled in by a glowing amber electromagnet, grips the motor shaft and everything stops."
   },
   {
    "id": "release",
    "pad": 0.35,
-   "estimate": 4.57,
+   "estimate": 4.94,
    "vo": {
-    "en": "No power left? The brake lets go, and the arm falls."
+    "en": "Backup power dies too? The brake lets go, and the arm falls."
    },
    "claims": [
-    "c8"
+    "c19",
+    "c8",
+    "c2"
    ],
-   "picture": "Medium cutaway showing the whole gate post with the arm upright. Inside, the electromagnet's amber glow goes dark and a spring pushes the brake shoe off the shaft. The gears start turning backward and the tall vermilion arm begins to tip toward the road while its slabs lift."
+   "picture": "Medium cutaway of the whole gate post in dark petrol night, arm upright. In a little side cabinet, the charge marks on cream batteries empty one by one. The electromagnet's amber glow goes dark, a spring pushes the brake shoe off the shaft, the gears run backward and the tall vermilion arm swings down toward the road while its slabs lift."
   },
   {
    "id": "slow",
    "pad": 0.35,
-   "estimate": 4.57,
+   "estimate": 4.2,
    "vo": {
-    "en": "Falling, it spins its motor, and that drag softens the landing."
+    "en": "Falling, it spins its motor. That drag softens the landing."
    },
    "claims": [
     "c9",
@@ -103,35 +92,49 @@
    "picture": "Side cutaway with no glowing lamps on the machinery: the descending vermilion arm turns the gears, and the gears whirl the motor's cream rotor between two dark magnet blocks. Small curved drag marks push against the spin, the fall visibly eases, and the arm settles gently level."
   },
   {
+   "id": "stakes",
+   "pad": 0.35,
+   "estimate": 6.06,
+   "vo": {
+    "en": "Why stay shut? A fast freight train can need a mile or more to stop."
+   },
+   "claims": [
+    "c10",
+    "c22"
+   ],
+   "picture": "Very wide view of a long toy railway curving through the petrol dark. A teal toy freight train with warm amber windows squeals its brakes, small amber sparks at the wheels, and keeps sliding along a long row of track markers toward the tiny crossing, where the lowered vermilion arm keeps a cream car well back. The shot ends before the train arrives."
+  },
+  {
    "id": "story",
    "pad": 0.35,
-   "estimate": 7.17,
+   "estimate": 6.43,
    "vo": {
-    "en": "Whanganui, New Zealand, twenty thirteen. A power fault triggered automatic arm drops. One driver reported waiting twenty-five minutes."
+    "en": "New Zealand, twenty thirteen: one power cut dropped crossing arms. One driver reported waiting twenty-five minutes."
    },
    "claims": [
     "c12",
     "c13",
+    "c14",
+    "c18",
     "c20",
     "c21",
-    "c14",
-    "c17",
-    "c18"
+    "c17"
    ],
    "picture": "Miniature town with a toy transformer on a pole that goes dark. At one little crossing a cream control box trips its switch, then a small amber signal runs along wires to the other crossings and their vermilion arms lower automatically. In the foreground one big-headed driver waits in a small cream car, chin on the steering wheel, while a large clock hand creeps round."
   },
   {
    "id": "close",
    "pad": 1.0,
-   "estimate": 4.2,
+   "estimate": 3.46,
    "vo": {
-    "en": "So when all power dies, watch those red blocks rise."
+    "en": "So it's power that keeps this road open."
    },
    "claims": [
-    "c1",
-    "c2"
+    "c2",
+    "c7",
+    "c8"
    ],
-   "picture": "Low view in the dark: the toy car is stopped safely behind the lowering vermilion arm while a teal toy train glides past with warm amber windows. The driver looks toward the pivot, and the view pushes in until the rising vermilion slabs fill the frame, matching the opening."
+   "picture": "Low view at the crossing: the vermilion arm stands upright, held by an amber glow inside the post, and the toy car rolls through. The camera pushes in toward the pivot until the vermilion slabs fill the frame. The amber glow blinks out and the slabs begin to swing upward, matching the opening."
   }
  ],
  "claims": {
@@ -249,6 +252,15 @@
     "https://www.law.cornell.edu/cfr/text/49/234.215"
    ],
    "quote": "A standby source of power shall be provided with sufficient capacity to operate the warning system",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c22": {
+   "text": "A freight train at 55 mph can take a mile or more to stop after emergency braking.",
+   "sources": [
+    "https://dds.georgia.gov/section-57-continued"
+   ],
+   "quote": "a freight train moving at 55 miles per hour can take a mile or more to stop once the emergency brakes are applied.",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
