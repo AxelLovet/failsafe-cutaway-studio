@@ -1,6 +1,6 @@
 {
  "subject": "Microwave door latch switches",
- "state": "working",
+ "state": "ready",
  "origin": "auto",
  "created": "2026-12-31 00:05",
  "resumes": 0,
@@ -17,6 +17,8 @@
    "https://www.fda.gov/media/75184/download"
   ]
  },
- "step": "final",
- "updated": "2026-12-31 01:24"
+ "step": "done",
+ "updated": "2026-12-31 02:05",
+ "ready_at": "2026-12-31T02:05:40Z",
+ "film": "52866690471"
 }
