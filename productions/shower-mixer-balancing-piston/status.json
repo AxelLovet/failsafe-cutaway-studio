@@ -1,6 +1,6 @@
 {
  "subject": "Shower mixer balancing piston",
- "state": "ready",
+ "state": "uploaded",
  "origin": "auto",
  "created": "2026-12-31 04:47",
  "resumes": 0,
@@ -18,5 +18,8 @@
  "step": "done",
  "updated": "2026-12-31 07:10",
  "ready_at": "2026-12-31T07:10:31Z",
- "film": "52902054337"
+ "film": "52902054337",
+ "youtube_id": "1X5mQZ0kJ1E",
+ "uploaded_at": "2026-12-31T09:36:03Z",
+ "fingerprint": "ed4bc6adfdb51b9a"
 }
