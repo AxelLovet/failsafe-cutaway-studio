@@ -1,0 +1,20 @@
+{
+ "subject": "Shower mixer balancing piston",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-31 04:47",
+ "resumes": 0,
+ "topic": {
+  "subject": "Shower mixer balancing piston",
+  "mechanism": "Hot and cold water push on opposite ends of a sliding piston inside the shower valve. When someone flushes and the cold pressure drops, the hot side shoves the vermilion piston across and narrows the hot port to match.",
+  "danger": "A flush elsewhere in the house can suddenly turn a comfortable shower scalding, especially for a child or an older person.",
+  "true_story": "Alex Manoogian and Eric Pullen's US patent 3674048, 'Mixing valve', issued in 1972, is cited for this pressure-compensating behaviour. It is not shown to be the first such valve.",
+  "why_it_works_on_screen": "Close-up: the single shower handle with water running. Counter-intuitive fact: to keep you safe, the shower gets weaker rather than hotter. A toy figure flushes, one pipe starves and the red piston slides, all in one readable move. Note: not every shower has this valve (some use a diaphragm or thermostatic cartridge), so say 'many showers'.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Pressure-balanced_valve",
+   "https://www.thisoldhouse.com/plumbing/21017258/how-to-install-a-pressure-balance-shower-valve"
+  ]
+ },
+ "step": "final",
+ "updated": "2026-12-31 06:25"
+}

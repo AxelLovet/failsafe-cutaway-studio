@@ -1,0 +1,208 @@
+{
+ "id": "shower-mixer-balancing-piston",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "One Flush Can Scald You. What Stops It in Your Shower?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "ONE FLUSH",
+    "SCALDING?"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.09,
+   "vo": {
+    "en": "One flush can turn your shower scalding."
+   },
+   "claims": [
+    "c1",
+    "c2b"
+   ],
+   "picture": "Extreme macro of a single chrome shower handle filling the frame, water already streaming past it from the first frame, droplets shaking. A toilet lever's click is heard off screen; amber light on the chrome flares hotter and steam bursts across the handle. Dark petrol behind. No red yet."
+  },
+  {
+   "id": "piston",
+   "pad": 0.35,
+   "estimate": 6.06,
+   "vo": {
+    "en": "But in many showers, a hidden piston, shown in red, feels the change and moves."
+   },
+   "claims": [
+    "c2"
+   ],
+   "picture": "The wall behind the handle swings open like a doll's house door. A quick front view of the brass valve with a small window in it, showing a glossy vermilion piston seated inside. The piston gives one sharp sideways twitch."
+  },
+  {
+   "id": "starve",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "Flush, and the toilet steals some of your shower's cold water."
+   },
+   "claims": [
+    "c3"
+   ],
+   "picture": "Wide doll's house view: a big-headed vinyl toy figure presses a toilet lever. The blue cold pipe, shared with the shower upstairs, visibly splits toward the toilet tank; the blue stream heading to the shower thins to a trickle."
+  },
+  {
+   "id": "slide",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "With the cold side weakened, the hot water shoves the piston toward it."
+   },
+   "claims": [
+    "c3",
+    "c4"
+   ],
+   "picture": "Macro cutaway: thick orange water presses on one end of the vermilion piston while the blue side is thin. The piston glides smoothly toward the blue end, little arrows of simple solid shapes showing the push."
+  },
+  {
+   "id": "squeeze",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "As it slides, it chokes the hot water to match the cold."
+   },
+   "claims": [
+    "c5",
+    "c6",
+    "c7"
+   ],
+   "picture": "Tighter macro on the hot port: a raised shoulder of the vermilion piston slides across the round opening, shrinking it to a crescent. The orange stream narrows until it is as thin as the blue one; two simple needle gauges swing to the same position."
+  },
+  {
+   "id": "burn",
+   "pad": 0.35,
+   "estimate": 6.06,
+   "vo": {
+    "en": "That matters: at one hundred sixty degrees Fahrenheit, one second can injure a young child."
+   },
+   "claims": [
+    "c10"
+   ],
+   "picture": "Restrained close view: an adult toy figure's hand draws a small toy child back behind the shower curtain, safely outside the spray. Beside the shower head, a simple thermometer of solid shapes climbs with an amber column, and a single clock hand moves one notch."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 8.65,
+   "vo": {
+    "en": "So that weak spray during a flush? In many showers, it's this piston, shown in red, helping keep you from getting scalded."
+   },
+   "claims": [
+    "c3",
+    "c6",
+    "c8"
+   ],
+   "picture": "A big-headed toy figure under the shower head, seen from below, tilts its head up as the spray shrinks from a full cone to a gentle one. The camera swings down to the chrome handle; the wall turns transparent to show the vermilion piston shifted and holding. The camera pushes in until the handle fills the frame exactly as in the opening, and the toilet lever's shadow dips."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "Without compensation, the higher hot pressure makes the shower temperature rise suddenly.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pressure-balanced_valve"
+   ],
+   "quote": "In the absence of a compensating mechanism, the relatively higher pressure in the hot water supply line will cause the shower temperature to rise just as suddenly,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2b": {
+   "text": "The rise can reach a dangerous level.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pressure-balanced_valve"
+   ],
+   "quote": "will cause the shower temperature to rise just as suddenly, possibly reaching an uncomfortable or even dangerous level.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "A pressure-balanced shower valve has a diaphragm or piston inside that reacts to pressure changes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pressure-balanced_valve"
+   ],
+   "quote": "It has a diaphragm or piston inside that reacts to relative changes in either hot or cold water pressure",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "A flushing toilet can drop the cold water pressure.",
+   "sources": [
+    "https://www.thisoldhouse.com/plumbing/21017258/how-to-install-a-pressure-balance-shower-valve"
+   ],
+   "quote": "When the cold water pressure drops because of a flushing toilet, for example,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "When the cold supply weakens, the hot side's force moves the piston toward the cold end.",
+   "sources": [
+    "https://www.supplyht.com/articles/86986-college-of-product-knowledge-shower-valves"
+   ],
+   "quote": "is no longer able to hold off this force entirely, so the piston moves somewhat toward the cold end.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "The piston's shoulders move across the ports and change the supply.",
+   "sources": [
+    "https://www.thisoldhouse.com/plumbing/21017258/how-to-install-a-pressure-balance-shower-valve"
+   ],
+   "quote": "Its shoulders move across the hot- and cold-water inlet and outlet ports, increasing or decreasing the water supply to maintain a stable temperature.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "The valve reduces the hot water flow to compensate.",
+   "sources": [
+    "https://www.thisoldhouse.com/plumbing/21017258/how-to-install-a-pressure-balance-shower-valve"
+   ],
+   "quote": "the valve automatically reduces the hot water flow by the same amount.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "The other supply's pressure is reduced to match.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pressure-balanced_valve"
+   ],
+   "quote": "As water pressure drops on one supply line, the valve reduces the pressure in the other supply line to match.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "Shower flow drops, but without a large temperature change.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pressure-balanced_valve"
+   ],
+   "quote": "pressure and flow at the shower head or tub spigot will drop twice as much as if only one supply line had been affected, but without a large temperature change.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "A young child can be injured in one second by liquid at 160 degrees Fahrenheit.",
+   "sources": [
+    "https://sandiego.gov/fire/safety/tips/scalds"
+   ],
+   "quote": "It takes only five seconds for a young child to be injured by 140 degree liquid; and only one second at 160 degrees.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}
