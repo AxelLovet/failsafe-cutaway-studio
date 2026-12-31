@@ -1,0 +1,15 @@
+{
+ "ai_disclosure": {
+  "en": "Original 3D animation made with AI-assisted code. Synthetic narration and music."
+ },
+ "youtube_ai_use": "Yes",
+ "en": {
+  "description": "Some railway crossing gates are balanced so the road side stays a little heavier than the counterweights, so losing all power lets the arm come down. Backup power normally takes over first; US rules require it. Designs differ from place to place. Never go around a lowered gate, even if you think it is only a power fault.\n\nScenes are simplified illustrations, not safety advice.\n\nSources\nhttps://patents.google.com/patent/US5834914A/en\nhttps://patents.google.com/patent/US6142426\nhttps://patents.google.com/patent/US4090685\nhttps://mutcd.fhwa.dot.gov/htm/2009/part8/part8c.htm\nhttps://www.law.cornell.edu/cfr/text/49/234.215\nhttps://nzherald.co.nz/whanganui-chronicle/news/power-fault-shuts-down-rail-barriers/HCWB4URPNPKK7HBR7BH56X3ZAI\nhttps://en.wikipedia.org/wiki/Whanganui",
+  "hashtags": [
+   "#HowItWorks",
+   "#Engineering",
+   "#RailSafety",
+   "#LevelCrossing"
+  ]
+ }
+}

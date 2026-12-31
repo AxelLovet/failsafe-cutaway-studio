@@ -1,0 +1,319 @@
+{
+ "id": "railway-crossing-gate-counterwei",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "This Crossing Gate Closes When the Power Dies"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "POWER DIES",
+    "GATE DROPS"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "This crossing gate closes when its power dies. What are these blocks?"
+   },
+   "claims": [
+    "c1",
+    "c2"
+   ],
+   "picture": "Extreme close-up: a stack of thick vermilion slabs on the short end of a gate arm fills the frame. On the first frame they are already swinging upward around a chunky steel pivot as the arm falls out of view. A warm amber lamp flickers across them."
+  },
+  {
+   "id": "drop",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "On gates like this, batteries take over. If they die, it shuts."
+   },
+   "claims": [
+    "c19",
+    "c2",
+    "c10"
+   ],
+   "picture": "Wide view of a toy street crossing in dark petrol night. A big-headed vinyl driver sits in a small cream car. A little cutaway cabinet shows cream batteries whose charge marks empty one by one. The amber lights go out, then the long vermilion arm swings down in one smooth movement across the road, its slabs rising at the back."
+  },
+  {
+   "id": "balance",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Those blocks balance most of the arm. Its road side stays heavier."
+   },
+   "claims": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "picture": "Doll's-house side view: the vermilion arm and slabs sit on the pivot like a seesaw. The slabs nearly level it, then the long road end slowly tips down. A small vinyl figure watches beside it for scale."
+  },
+  {
+   "id": "lift",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "A motor lifts it. An electric brake holds it."
+   },
+   "claims": [
+    "c6",
+    "c7"
+   ],
+   "picture": "Macro cutaway of the gate housing: a round cream motor turns a train of chunky brass gears, raising the vermilion arm shaft. Then a sprung brake shoe, pulled in by a glowing amber electromagnet, grips the motor shaft and everything stops."
+  },
+  {
+   "id": "release",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "No power left? The brake lets go, and the arm falls."
+   },
+   "claims": [
+    "c8"
+   ],
+   "picture": "Medium cutaway showing the whole gate post with the arm upright. Inside, the electromagnet's amber glow goes dark and a spring pushes the brake shoe off the shaft. The gears start turning backward and the tall vermilion arm begins to tip toward the road while its slabs lift."
+  },
+  {
+   "id": "slow",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "Falling, it spins its motor, and that drag softens the landing."
+   },
+   "claims": [
+    "c9",
+    "c15",
+    "c16"
+   ],
+   "picture": "Side cutaway with no glowing lamps on the machinery: the descending vermilion arm turns the gears, and the gears whirl the motor's cream rotor between two dark magnet blocks. Small curved drag marks push against the spin, the fall visibly eases, and the arm settles gently level."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 7.17,
+   "vo": {
+    "en": "Whanganui, New Zealand, twenty thirteen. A power fault triggered automatic arm drops. One driver reported waiting twenty-five minutes."
+   },
+   "claims": [
+    "c12",
+    "c13",
+    "c20",
+    "c21",
+    "c14",
+    "c17",
+    "c18"
+   ],
+   "picture": "Miniature town with a toy transformer on a pole that goes dark. At one little crossing a cream control box trips its switch, then a small amber signal runs along wires to the other crossings and their vermilion arms lower automatically. In the foreground one big-headed driver waits in a small cream car, chin on the steering wheel, while a large clock hand creeps round."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.2,
+   "vo": {
+    "en": "So when all power dies, watch those red blocks rise."
+   },
+   "claims": [
+    "c1",
+    "c2"
+   ],
+   "picture": "Low view in the dark: the toy car is stopped safely behind the lowering vermilion arm while a teal toy train glides past with warm amber windows. The driver looks toward the pivot, and the view pushes in until the rising vermilion slabs fill the frame, matching the opening."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "On some gates the counterweights are on the side opposite the road arm.",
+   "sources": [
+    "https://patents.google.com/patent/US5834914A/en"
+   ],
+   "quote": "The weight of the arm on the roadway side of the mechanism is offset by heavy counterweights on the opposite or field side.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "The design makes the gate move down on a power failure.",
+   "sources": [
+    "https://patents.google.com/patent/US5834914A/en"
+   ],
+   "quote": "This insures that the gate will move to a down position whenever there is a power failure.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "Heavy counterweights offset the weight of the arm.",
+   "sources": [
+    "https://patents.google.com/patent/US5834914A/en"
+   ],
+   "quote": "The weight of the arm on the roadway side of the mechanism is offset by heavy counterweights",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "The balance is set to favor the arm side.",
+   "sources": [
+    "https://patents.google.com/patent/US5834914A/en"
+   ],
+   "quote": "The balance is set at installation to favor the arm side",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "A typical railroad gate is finely counterbalanced with a weight.",
+   "sources": [
+    "https://patents.google.com/patent/US6142426"
+   ],
+   "quote": "the typical railroad gate is accurately or finely counterbalanced with a weight",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "An electric motor rotates the gate arm through a gear train.",
+   "sources": [
+    "https://patents.google.com/patent/US4090685"
+   ],
+   "quote": "by means of an electric motor 51 through a suitable gear train arrangement",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "A brake holds the arm clear while an electromagnet is energized.",
+   "sources": [
+    "https://patents.google.com/patent/US4090685"
+   ],
+   "quote": "so that the brake operates as a hold clear device when the electromagnet 62 is energized.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "De-energizing the hold brake lets the arm fall under gravity.",
+   "sources": [
+    "https://patents.google.com/patent/US4090685"
+   ],
+   "quote": "deenergizing the hold clear brake so that the gate arm falls freely under the influence of gravity",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "A gravity-down snub circuit controls the arm's descent through its full travel.",
+   "sources": [
+    "https://patents.google.com/patent/US5834914A/en"
+   ],
+   "quote": "the gravity down snub circuit will control arm descent through the full 90° of arm travel",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c15": {
+   "text": "Gravity moving the gate induces current in the motor's armature.",
+   "sources": [
+    "https://patents.google.com/patent/US5834914A/en"
+   ],
+   "quote": "due to gravity pulling the gate toward a horizontal position, will induce current in the armature",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c16": {
+   "text": "The motor's permanent magnets act to arrest gate movement.",
+   "sources": [
+    "https://patents.google.com/patent/US5834914A/en"
+   ],
+   "quote": "The permanent magnets provide in effect a fail-safe mechanism arresting gate movement at all times.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "US guidance requires entrance gate arms to fail safe in the down position.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009/part8/part8c.htm"
+   ],
+   "quote": "The entrance gate arm mechanism shall be designed to fail safe in the down position.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c19": {
+   "text": "US rules require standby power for crossing warning systems.",
+   "sources": [
+    "https://www.law.cornell.edu/cfr/text/49/234.215"
+   ],
+   "quote": "A standby source of power shall be provided with sufficient capacity to operate the warning system",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "Barrier arms came down and stayed down for about half an hour.",
+   "sources": [
+    "https://nzherald.co.nz/whanganui-chronicle/news/power-fault-shuts-down-rail-barriers/HCWB4URPNPKK7HBR7BH56X3ZAI"
+   ],
+   "quote": "causing rail crossing barrier arms to come down and stay down for about half an hour.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c13": {
+   "text": "The cause was traced to a power outage at a transformer.",
+   "sources": [
+    "https://nzherald.co.nz/whanganui-chronicle/news/power-fault-shuts-down-rail-barriers/HCWB4URPNPKK7HBR7BH56X3ZAI"
+   ],
+   "quote": "The problem was traced back to a power outage at one of the transformers",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c20": {
+   "text": "The power loss tripped a circuit in a control box.",
+   "sources": [
+    "https://nzherald.co.nz/whanganui-chronicle/news/power-fault-shuts-down-rail-barriers/HCWB4URPNPKK7HBR7BH56X3ZAI"
+   ],
+   "quote": "When power was lost it tripped a circuit in one of those boxes",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c21": {
+   "text": "When one goes out, the others automatically respond and their arms drop.",
+   "sources": [
+    "https://nzherald.co.nz/whanganui-chronicle/news/power-fault-shuts-down-rail-barriers/HCWB4URPNPKK7HBR7BH56X3ZAI"
+   ],
+   "quote": "when one goes out the others automatically respond and the arms will drop",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c17": {
+   "text": "One driver said they were stopped at a crossing for 25 minutes.",
+   "sources": [
+    "https://nzherald.co.nz/whanganui-chronicle/news/power-fault-shuts-down-rail-barriers/HCWB4URPNPKK7HBR7BH56X3ZAI"
+   ],
+   "quote": "he had been stopped at the Victoria Ave crossing for 25 minutes",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c18": {
+   "text": "The report is dated October 2013.",
+   "sources": [
+    "https://nzherald.co.nz/whanganui-chronicle/news/power-fault-shuts-down-rail-barriers/HCWB4URPNPKK7HBR7BH56X3ZAI"
+   ],
+   "quote": "John Maslin Whanganui Chronicle 11 Oct, 2013",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c14": {
+   "text": "Whanganui is a city in New Zealand.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Whanganui"
+   ],
+   "quote": "is a city in the Manawatū-Whanganui region of New Zealand.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

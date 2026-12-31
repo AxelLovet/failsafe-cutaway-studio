@@ -1,0 +1,19 @@
+{
+ "subject": "Railway crossing gate counterweight",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-31 17:11",
+ "resumes": 0,
+ "topic": {
+  "subject": "Railway crossing gate counterweight",
+  "mechanism": "The arm is balanced so that its road side is slightly heavier than the counterweights. A motor lifts it and a brake holds it up. If power fails, the brake lets go, the gear train runs free and the arm swings down by its own weight. Build: pivot, arm, counterweight blocks, gears and a sprung brake.",
+  "danger": "A train arrives during a power cut and the road is left open. The surprise: losing power closes the gate. Not every design works this way, so the script should say 'on gates like this'.",
+  "true_story": "",
+  "why_it_works_on_screen": "Close-up hook: the stack of heavy slabs on the short end of the arm ('what are these for?'). The lights go dark and the red counterweight-and-arm balance brings the barrier down on its own, in one clear movement. A toy car stops and the train passes, with no crash shown.",
+  "source_urls": [
+   "https://patents.google.com/patent/US5852350",
+   "https://www.legislation.gov.uk/nisr/2015/13/schedule/2/made",
+   "https://www.vrsrail.nl/en/products/level-crossing-installations"
+  ]
+ }
+}
