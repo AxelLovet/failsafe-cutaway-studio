@@ -1,6 +1,6 @@
 {
  "subject": "Refrigerator magnetic door seal",
- "state": "ready",
+ "state": "uploaded",
  "origin": "auto",
  "created": "2026-12-31 13:40",
  "resumes": 0,
@@ -18,5 +18,8 @@
  "step": "done",
  "updated": "2026-12-31 14:59",
  "ready_at": "2026-12-31T14:59:41Z",
- "film": "52974422692"
+ "film": "52974422692",
+ "youtube_id": "Zfk5OoP91vw",
+ "uploaded_at": "2026-12-31T17:09:08Z",
+ "fingerprint": "ebf6bf1c8959e927"
 }
