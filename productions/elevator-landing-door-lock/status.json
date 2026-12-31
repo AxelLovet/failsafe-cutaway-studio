@@ -1,6 +1,6 @@
 {
  "subject": "Elevator landing door lock",
- "state": "working",
+ "state": "ready",
  "origin": "auto",
  "created": "2026-12-31 09:38",
  "resumes": 0,
@@ -17,6 +17,8 @@
    "https://patents.google.com/patent/US6446759"
   ]
  },
- "step": "final",
- "updated": "2026-12-31 10:42"
+ "step": "done",
+ "updated": "2026-12-31 11:06",
+ "ready_at": "2026-12-31T11:06:13Z",
+ "film": "52940735870"
 }
