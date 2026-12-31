@@ -1,6 +1,6 @@
 {
  "subject": "Elevator landing door lock",
- "state": "ready",
+ "state": "uploaded",
  "origin": "auto",
  "created": "2026-12-31 09:38",
  "resumes": 0,
@@ -20,5 +20,8 @@
  "step": "done",
  "updated": "2026-12-31 11:06",
  "ready_at": "2026-12-31T11:06:13Z",
- "film": "52940735870"
+ "film": "52940735870",
+ "youtube_id": "4DHMtwAtRYk",
+ "uploaded_at": "2026-12-31T13:37:36Z",
+ "fingerprint": "d9d56b40d3ce595a"
 }
