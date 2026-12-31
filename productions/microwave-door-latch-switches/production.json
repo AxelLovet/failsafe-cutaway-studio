@@ -1,0 +1,208 @@
+{
+ "id": "microwave-door-latch-switches",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Your Microwave May Break Itself to Protect You"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "BUILT TO",
+    "BREAK"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "Your microwave can break itself to protect you."
+   },
+   "claims": [
+    "c_fuse",
+    "c_purpose"
+   ],
+   "picture": "Extreme close-up filling the frame: a chunky vermilion door hook is already sliding out of its slot on the first frame. Behind the slot, a cream-grey switch lever springs back and the warm amber glow cuts to dark at once. A toy-like hand edge pulls the door handle."
+  },
+  {
+   "id": "hooks",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Normally, door hooks hold the power switch on. Open it, power off."
+   },
+   "claims": [
+    "c_hooks",
+    "c_stop"
+   ],
+   "picture": "One steady wide view: the front wall of the whole oven swings open like a doll's house, with a big-headed vinyl figure beside it for scale. A single long amber path runs from a chunky cream-grey power switch across the oven to a blocky microwave source, which glows. The figure swings the door open, the cream-grey switch pops up, and the whole path and the source go dark in one sweep from switch to source."
+  },
+  {
+   "id": "stuck",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "But that switch can weld on. Without backup, microwaves could escape an open door."
+   },
+   "claims": [
+    "c_weld",
+    "c_escape"
+   ],
+   "picture": "Macro cutaway of the same cream-grey power switch: its two metal contacts touch and fuse into a small solid bead. The door starts to open, but the contacts stay joined. The amber path stays lit, and a soft amber glow creeps toward the open doorway, trembling."
+  },
+  {
+   "id": "backwards",
+   "pad": 0.35,
+   "estimate": 7.17,
+   "vo": {
+    "en": "So one patented design adds a backup switch that works backwards: open the door, and it turns on."
+   },
+   "claims": [
+    "c_reverse"
+   ],
+   "picture": "Cutaway with one toy door on the left and two large switches side by side: the cream-grey power switch and a new vermilion backup switch. With the door shut, the cream-grey one is joined and lit, and the vermilion one gapes apart and unlit. The one door swings open and the two flip in opposite directions: the cream-grey contacts part and dim, while the vermilion contacts snap together and light up amber."
+  },
+  {
+   "id": "blow",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "Now the backup makes a shortcut, and the surge blows a fuse. On purpose."
+   },
+   "claims": [
+    "c_shunt",
+    "c_fuse"
+   ],
+   "picture": "A simple wiring track seen from above. The welded cream-grey switch stays joined, the door opens, the vermilion backup switch closes and an amber pulse races along the short new path straight into a vermilion fuse. The fuse wire parts with one small flash and the whole track goes dark."
+  },
+  {
+   "id": "dead",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "It stays dead until repaired. American rules insist."
+   },
+   "claims": [
+    "c_rule",
+    "c_repair"
+   ],
+   "picture": "Wide view of a dark petrol kitchen. The vinyl figure presses the oven button and nothing lights. A small inset shows the parted vermilion fuse, and a toy repair toolbox in cream and grey slides in beside the oven."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 6.8,
+   "vo": {
+    "en": "So if yours dies at the door, don't curse it. It may have picked you over itself."
+   },
+   "claims": [
+    "c_fuse",
+    "c_purpose"
+   ],
+   "picture": "Back to the figure holding the handle of the dark oven. The front wall is open, showing the parted vermilion fuse. The camera pushes in toward the vermilion door hook until it fills the frame, matching the first shot."
+  }
+ ],
+ "claims": {
+  "c_hooks": {
+   "text": "In a patented door lock design, the tips of the door hooks close the door switches.",
+   "sources": [
+    "https://patents.google.com/patent/US4288118A/en"
+   ],
+   "quote": "the door switches 7 and 8 are closed by the tips of the door hooks 30",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c_stop": {
+   "text": "Ovens must have two independent interlock systems that stop microwave production.",
+   "sources": [
+    "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens"
+   ],
+   "quote": "two independent interlock systems that stop the production of microwaves",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c_purpose": {
+   "text": "Door interlocks exist to prevent microwave energy escaping through an open door.",
+   "sources": [
+    "https://patents.google.com/patent/US4096370"
+   ],
+   "quote": "prevent the escape of microwave energy from the oven cavity through the open oven door",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c_weld": {
+   "text": "An interlock switch may become stuck or welded closed.",
+   "sources": [
+    "https://patents.google.com/patent/US4096370"
+   ],
+   "quote": "the interlock switch 26 may become stuck or welded in its closed state",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c_escape": {
+   "text": "Such a switch malfunction permits microwave energy to escape from the oven cavity.",
+   "sources": [
+    "https://patents.google.com/patent/US4096370"
+   ],
+   "quote": "This malfunctioning permits the above mentioned escape of microwave energy from the oven cavity",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c_reverse": {
+   "text": "In this patented design, the monitor switch opens when the door closes and closes when the door opens.",
+   "sources": [
+    "https://patents.google.com/patent/US4096370"
+   ],
+   "quote": "monitor switch 40 opens when the oven door is closed and closes when the oven door is opened",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c_shunt": {
+   "text": "The monitor switch shunts the circuit if a malfunction stops the power switch opening.",
+   "sources": [
+    "https://patents.google.com/patent/US4096370"
+   ],
+   "quote": "operates to shunt the AC switch in the event that a malfunction prevents the normal opening of the interlock power switch",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c_fuse": {
+   "text": "The heavy current immediately blows a small fuse.",
+   "sources": [
+    "https://patents.google.com/patent/US4096370"
+   ],
+   "quote": "This heavy current would immediately blow the preferrably small capacity fuse 38",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c_rule": {
+   "text": "US rules require a monitor that makes the oven inoperable until repaired if required interlocks fail.",
+   "sources": [
+    "https://www.law.cornell.edu/cfr/text/21/1030.10"
+   ],
+   "quote": "the oven to become inoperable and remain so until repaired if the required safety interlock(s) should fail",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c_repair": {
+   "text": "The fuse must be replaced and the malfunction repaired.",
+   "sources": [
+    "https://patents.google.com/patent/US4096370"
+   ],
+   "quote": "it would also be necessary to repair or correct the malfunction which prevented opening of the power switch 26",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

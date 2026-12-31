@@ -1,0 +1,22 @@
+{
+ "subject": "Microwave door latch switches",
+ "state": "working",
+ "origin": "auto",
+ "created": "2026-12-31 00:05",
+ "resumes": 0,
+ "topic": {
+  "subject": "Microwave door latch switches",
+  "mechanism": "Hooks on the door slide into slots and press small switches behind the front panel, so power to the microwave source flows only with the door latched. US rules require at least two interlocks plus a monitor. In a classic patented design, an extra switch works backwards: if the main switch sticks closed, opening the door makes it short the circuit and deliberately blow a fuse, leaving the oven dead until repaired. Counter-intuitive fact: the oven is built to break itself rather than run unsafely.",
+  "danger": "A microwave oven that keeps running with its door open, sending invisible energy into the kitchen. Show it as a hand on the handle and an amber glow that must stop at once, with no injury.",
+  "true_story": "A 1980 FDA letter to manufacturers addressed microwave ovens found operating with the door open because of miswiring.",
+  "why_it_works_on_screen": "Close-up of the two odd plastic hooks on the door edge: what are they for? Then the front wall opens like a doll's house to show hooks, levers, switches and a fuse in one clear chain. Only the parts that cut the power are vermilion.",
+  "source_urls": [
+   "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+   "https://www.law.cornell.edu/cfr/text/21/1030.10",
+   "https://patents.google.com/patent/US4096370",
+   "https://www.fda.gov/media/75184/download"
+  ]
+ },
+ "step": "final",
+ "updated": "2026-12-31 01:24"
+}
