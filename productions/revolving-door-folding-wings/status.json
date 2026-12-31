@@ -1,6 +1,6 @@
 {
  "subject": "Revolving door folding wings",
- "state": "uploaded",
+ "state": "published",
  "origin": "auto",
  "created": "2026-12-30 18:59",
  "resumes": 0,
@@ -22,5 +22,6 @@
  "film": "52838724702",
  "youtube_id": "rXsmm3z0j2I",
  "uploaded_at": "2026-12-31T00:31:11Z",
- "fingerprint": "6134105b8998d7e7"
+ "fingerprint": "6134105b8998d7e7",
+ "published_at": "2026-12-31T05:30:01Z"
 }
