@@ -1,6 +1,6 @@
 {
  "subject": "Refrigerator magnetic door seal",
- "state": "working",
+ "state": "ready",
  "origin": "auto",
  "created": "2026-12-31 13:40",
  "resumes": 0,
@@ -15,6 +15,8 @@
    "https://www.cpsc.gov/Newsroom/News-Releases/1984/CPSC-Warns-About-Children-Suffocating-In-Old-Unused-Referigerators"
   ]
  },
- "step": "final",
- "updated": "2026-12-31 14:28"
+ "step": "done",
+ "updated": "2026-12-31 14:59",
+ "ready_at": "2026-12-31T14:59:41Z",
+ "film": "52974422692"
 }
