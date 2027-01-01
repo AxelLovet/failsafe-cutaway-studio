@@ -1,0 +1,19 @@
+{
+ "subject": "Car radiator pressure cap",
+ "state": "working",
+ "origin": "auto",
+ "created": "2027-01-01 17:53",
+ "resumes": 0,
+ "topic": {
+  "subject": "Car radiator pressure cap",
+  "mechanism": "A spring presses a valve disc onto the filler neck. Above the rated pressure the disc lifts and lets coolant out to the overflow bottle. A second small valve opens as the engine cools and lets coolant back. Many caps also have a first stop that releases pressure before the cap can come off. VERMILION: the spring valve.",
+  "danger": "Boiling coolant and steam bursting out of an overheated engine, or a hose splitting under pressure.",
+  "true_story": "",
+  "why_it_works_on_screen": "A familiar round cap fills the frame and makes people ask why it needs a spring inside. The counter-intuitive fact is that trapping pressure stops the water from boiling. It is all discs, springs and pipes, close to the gas stove and pressure-valve openings that held viewers. Show it only from inside, never as an opening procedure.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Radiator_(engine_cooling)",
+   "https://practicalclassics.co.uk/articles/technical-guides/how-it-works-the-radiator-cap",
+   "https://macsmobileairclimate.org/2017/03/13/mind-the-cap/"
+  ]
+ }
+}
