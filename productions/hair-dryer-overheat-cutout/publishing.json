@@ -4,12 +4,12 @@
  },
  "youtube_ai_use": "Yes",
  "en": {
-  "description": "A hair dryer that suddenly stops may be working as intended: a thermal cutout, such as a bimetal one, can open when things get too hot, for example when airflow is blocked. Designs vary. If yours keeps cutting out or does not come back, stop using it and have it checked or replaced.\n\nScenes are simplified illustrations, not safety advice.\n\nSources\nhttps://www.manualslib.com/manual/177246/Philips-Hp4872.html?page=2\nhttps://patents.google.com/patent/US10849400B2/en\nhttps://en.wikipedia.org/wiki/Bimetallic_strip\nhttps://en.wikipedia.org/wiki/Thermal_cutoff\nhttps://patents.google.com/patent/US3584632\nhttps://en.wikipedia.org/wiki/Hair_dryer",
+  "description": "A hair dryer that suddenly stops may be protecting itself and you from overheating, for example when its air intake is blocked. Designs differ: some switch to cool air instead of shutting off, and many also carry a thermal fuse, which works only once and does not reset. Unplug it, let it cool and clear the intake; if it keeps cutting out, stop using it.\n\nScenes are simplified illustrations, not safety advice.\n\nSources\nhttps://patents.google.com/patent/US10849400B2/en\nhttps://patents.google.com/patent/US3584632\nhttps://en.wikipedia.org/wiki/Bimetallic_strip\nhttps://en.wikipedia.org/wiki/Thermal_cutoff\nhttps://help.na.panasonic.com/?p=416334\nhttps://en.wikipedia.org/wiki/Thermal_fuse\nhttps://www.cpsc.gov/Newsroom/News-Releases/1982/CPSC-Cautions-Hair-Dryer-Owners\nhttps://help.uk.curlsmith.com/en-US/what-should-i-do-if-my-hair-dryer-is-overheating-208356",
   "hashtags": [
    "#HairDryer",
    "#HowItWorks",
    "#Engineering",
-   "#HomeSafety",
+   "#Safety",
    "#Shorts"
   ]
  }
