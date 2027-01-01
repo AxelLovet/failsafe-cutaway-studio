@@ -1,0 +1,19 @@
+{
+ "subject": "Car trunk release handle",
+ "state": "working",
+ "origin": "auto",
+ "created": "2027-01-01 06:47",
+ "resumes": 0,
+ "topic": {
+  "subject": "Car trunk release handle",
+  "mechanism": "A handle inside the trunk pulls a cable. The cable turns a lever that lifts the pawl off the latch claw, and a spring raises the lid. Build it from a handle, a cable in a tube, a lever, a pawl, a claw and a spring. The handle is vermilion.",
+  "danger": "Someone, often a child at play, is shut inside a dark, hot trunk. Keep it restrained: a small figure, darkness, then the lid opening.",
+  "true_story": "In October 1995 Janette Fennell and their husband were locked in the trunk of their own car by armed-robbery kidnappers in San Francisco and got out. Fennell then campaigned for inside releases. US standard FMVSS 401 has required them in new passenger cars with trunks since September 2001; 1998 child deaths also drove the rule.",
+  "why_it_works_on_screen": "The close-up is a strange handle with a little person jumping out of a car, glowing in the dark. Many drivers have never noticed it. The counter-intuitive fact is that there is a door handle on the inside of the luggage space, made to be found with the lights out. It has the strongest true story here. The real handle usually glows rather than being red, so the film would recolor it vermilion.",
+  "source_urls": [
+   "https://www.govinfo.gov/content/pkg/FR-1999-12-17/html/99-32752.htm",
+   "https://www.federalregister.gov/documents/2000/10/20/00-27038/federal-motor-vehicle-safety-standards-interior-trunk-release",
+   "https://www.kidsandcars.org/news/the-glowing-trunk-handle-exists-because-of-one-kidnapping"
+  ]
+ }
+}
