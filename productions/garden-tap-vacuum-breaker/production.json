@@ -1,0 +1,227 @@
+{
+ "id": "garden-tap-vacuum-breaker",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Your Garden Hose Can Run Backwards. Meet the Tiny Guard"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "HOSE RUNS",
+    "BACKWARDS?"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 2.72,
+   "vo": {
+    "en": "Your garden hose can run backwards."
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "Extreme macro filling the frame: a chunky toy-like outdoor tap, a brass collar with small side holes, and a green-grey hose screwed onto it, all three visible together. The hose is clear in one cutaway strip. On the first frame yellow-green water is already racing backwards up the hose toward the collar and tap, with bubbles showing the direction. Dark petrol background, warm amber rim light. The tap handle is brass, not red."
+  },
+  {
+   "id": "snap",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "This little collar hides a valve that snaps shut."
+   },
+   "claims": [
+    "c2"
+   ],
+   "picture": "The brass collar splits open like a doll's house to show a fat vermilion valve disc on a coil spring. As the yellow-green water climbs toward it, the disc slams onto its seat and the water stops dead against it. The camera gives a small jolt."
+  },
+  {
+   "id": "flow",
+   "pad": 0.35,
+   "estimate": 2.72,
+   "vo": {
+    "en": "Normally, your water pushes it open."
+   },
+   "claims": [
+    "c3"
+   ],
+   "picture": "Calm side cutaway at medium macro scale. Clear blue water flows from the tap into the collar, presses the vermilion disc open, compresses the spring and runs out through the hose. The side air holes stay covered. The view pulls back to show a big-headed vinyl gardener watering flowers."
+  },
+  {
+   "id": "drop",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "If supply pressure suddenly drops, hose water can get sucked back."
+   },
+   "claims": [
+    "c4",
+    "c5"
+   ],
+   "picture": "Wide doll's-house view: the house cut open, with a kitchen tap over a drinking glass, pipes running through the wall to the garden tap, and the hose end lying in a bucket of yellow-green liquid. A water main under the street empties, a round gauge needle falls, and the yellow-green liquid starts creeping up the hose toward the house."
+  },
+  {
+   "id": "air",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "The spring slams it shut. Air rushes in and breaks the suction."
+   },
+   "claims": [
+    "c2",
+    "c6"
+   ],
+   "picture": "Extreme macro cutaway of the collar. The spring drives the vermilion disc shut on the supply side. The side holes open and pale puffs of air stream inward. The yellow-green column in the hose breaks apart and slumps back down, away from the tap."
+  },
+  {
+   "id": "texas",
+   "pad": 0.35,
+   "estimate": 7.54,
+   "vo": {
+    "en": "In Texas, a worker pushed a hose into pesticide. Pressure dropped, and it flowed into the home's water lines."
+   },
+   "claims": [
+    "c7",
+    "c8",
+    "c9"
+   ],
+   "picture": "Restrained diorama with a small map pin shape of Texas on the base. A big-headed vinyl worker lowers a plain hose, with no brass collar, deep into a yellow-green tank beside a house. Down the street two tiny figures turn a valve on a water main. A gauge needle dips and a thin yellow-green thread travels through the hose into the cut-open pipes of the house. No one is hurt."
+  },
+  {
+   "id": "limit",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "And don't leave the hose pressurized for hours. This guard isn't built for that."
+   },
+   "claims": [
+    "c10"
+   ],
+   "picture": "Medium shot: a hose with a closed nozzle lies stiff and swollen in the sun, the collar with its vermilion valve at the tap end. The vinyl gardener turns the tap off, then squeezes the nozzle, and the hose relaxes with a short spray."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 5.31,
+   "vo": {
+    "en": "So check your outdoor tap for little air holes. What's stopping your hose?"
+   },
+   "claims": [
+    "c11"
+   ],
+   "picture": "The gardener leans their big head in close to the tap and points at the ring of small holes on the brass collar. The camera pushes into one hole, glimpses the vermilion valve, then settles on the same tight framing of tap, collar and hose as the opening, with water just starting to tremble in the hose."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "Backflow is water moving backward from a garden hose into the water supply.",
+   "sources": [
+    "https://www.lsuagcenter.com/topics/lawn_garden/ornamentals/equipment/irrigation/using-vacuum-breakers-to-prevent-backflow-with-garden-hoses"
+   ],
+   "quote": "Backflow is backward movement of water from your garden hose into the water supply.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "The device's spring-loaded check valve snaps shut.",
+   "sources": [
+    "https://engineerfix.com/how-a-hose-bib-backflow-preventer-works/"
+   ],
+   "quote": "the spring-loaded check valve immediately snaps shut",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "Flowing water pushes the spring-loaded check valve open.",
+   "sources": [
+    "https://engineerfix.com/how-a-hose-bib-backflow-preventer-works/"
+   ],
+   "quote": "the pressure of the flowing water pushes a spring-loaded poppet or check valve open",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "Backflow can happen if water system pressure suddenly drops.",
+   "sources": [
+    "https://www.lsuagcenter.com/topics/lawn_garden/ornamentals/equipment/irrigation/using-vacuum-breakers-to-prevent-backflow-with-garden-hoses"
+   ],
+   "quote": "Backflow can occur if the pressure in the home (or municipal) water system suddenly drops.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "Many backflow incidents have involved garden hoses on taps without a vacuum breaker.",
+   "sources": [
+    "https://www.cityofames.org/My-Government/Departments/Water-Pollution-Control/Backflow-Prevention-Program/Backflow-Prevention-in-the-Home"
+   ],
+   "quote": "many backflow incidents have involved garden hoses attached to hose bibs that do not have a vacuum breaker.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "Vacuum breakers let air in, which breaks the vacuum and stops backflow.",
+   "sources": [
+    "https://www.cityofames.org/My-Government/Departments/Water-Pollution-Control/Backflow-Prevention-Program/Backflow-Prevention-in-the-Home"
+   ],
+   "quote": "Vacuum breakers stop backflow by letting air into the faucet. The air breaks the vacuum, stopping backflow.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "In a Texas incident, a worker mixing pesticide pushed a garden hose into the tank.",
+   "sources": [
+    "https://www.tceq.texas.gov/goto/cc"
+   ],
+   "quote": "While mixing a batch of pesticide, a worker pushed a garden hose into the tank until it touched the bottom.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "Water pressure dropped where the worker was, and the hose flow reversed.",
+   "sources": [
+    "https://www.tceq.texas.gov/goto/cc"
+   ],
+   "quote": "Where the worker was mixing the pesticide, the water pressure dropped, and the flow in the hose reversed.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "Pesticide flowed back through the hose into the residence's water lines.",
+   "sources": [
+    "https://www.tceq.texas.gov/goto/cc"
+   ],
+   "quote": "Water and pesticides flowed from the pesticide tank back through the hose and into the water lines of the residence.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "Standard hose-thread vacuum breakers are not designed for continuous water pressure for hours at a time.",
+   "sources": [
+    "https://inspectclovis.com/guides/hose-bib-vacuum-breaker"
+   ],
+   "quote": "Standard hose-thread vacuum breakers are not designed for continuous water pressure for hours at a time.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "Hose bib vacuum breakers can be recognised by small holes around the threads.",
+   "sources": [
+    "https://www.cityofames.org/My-Government/Departments/Water-Pollution-Control/Backflow-Prevention-Program/Backflow-Prevention-in-the-Home"
+   ],
+   "quote": "Hose bib vacuum breakers will have either a series of small holes around the threads",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}
