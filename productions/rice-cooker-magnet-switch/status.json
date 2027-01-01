@@ -1,0 +1,21 @@
+{
+ "subject": "Rice cooker magnet switch",
+ "state": "rejected",
+ "origin": "auto",
+ "created": "2027-01-01 17:26",
+ "resumes": 3,
+ "topic": {
+  "subject": "Rice cooker magnet switch",
+  "mechanism": "Pushing the lever raises a magnet on a sliding shaft until it clings to a special metal button under the pot. While water remains, the pot stays near 100 °C and the magnet holds. Once the water is gone the button heats further, loses its pull, and a spring and the shaft's weight drop the lever, cutting the heater. Paint the magnet-and-shaft assembly vermilion.",
+  "danger": "A dry pot left on full heat scorches and could overheat. Show browning rice and a thin wisp of smoke, then the click. No flames.",
+  "true_story": "Toshiba put its ER-4 automatic rice cooker on sale on 10 December 1955, after Fumiko Minami spent years testing the cooking method. The ER-4 switched off with a bending bimetal strip, not the magnet, so the film must not present the magnet as the 1955 design.",
+  "why_it_works_on_screen": "Hook: a finger on the rice cooker's single lever, then it pops up by itself with nobody there. Counter-intuitive fact: a magnet grip that lets go because it got hot. This is the exploratory pick: familiar to very many people, but the danger is milder than in the others. The TDK page turned up in search but refused my direct fetch, so check it in a browser.",
+  "source_urls": [
+   "https://patents.google.com/patent/US4670282",
+   "https://www.tdk.com/en/tech-mag/inductive/thermal-sensors",
+   "https://spectrum.ieee.org/toshiba-rice-cooker"
+  ]
+ },
+ "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "updated": "2027-01-01 17:30"
+}

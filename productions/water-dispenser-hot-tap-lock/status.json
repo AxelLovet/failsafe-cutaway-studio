@@ -1,9 +1,9 @@
 {
  "subject": "Water dispenser hot tap lock",
- "state": "working",
+ "state": "rejected",
  "origin": "auto",
  "created": "2027-01-01 14:24",
- "resumes": 0,
+ "resumes": 3,
  "topic": {
   "subject": "Water dispenser hot tap lock",
   "mechanism": "A spring-loaded safety catch rests against the tap body and blocks the hot lever. It has to be moved aside before the lever can go down and open a spring-closed valve. On release, both springs return. The vermilion part is the catch.",
@@ -14,5 +14,7 @@
    "https://patents.google.com/patent/US6880797",
    "https://patents.google.com/patent/US6644512"
   ]
- }
+ },
+ "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "updated": "2027-01-01 17:21"
 }

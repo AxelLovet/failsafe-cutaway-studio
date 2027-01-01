@@ -1,0 +1,21 @@
+{
+ "subject": "Window safety catch",
+ "state": "rejected",
+ "origin": "auto",
+ "created": "2027-01-01 17:22",
+ "resumes": 3,
+ "topic": {
+  "subject": "Window safety catch",
+  "mechanism": "A hinged arm ends in a pin that sits in a slotted rotating plate on the frame, so the window stops after a small gap. After an adult releases it, closing the window drives the pin back into the slot and the catch locks itself again.",
+  "danger": "A small child pushes a window wide open high above the street.",
+  "true_story": "In 1976 New York became the first US city to require window guards or opening limiters in apartments with young children. The city reported four child window falls in 2025, none fatal. This is about guards and limiters in general, not this particular catch.",
+  "why_it_works_on_screen": "Opening close-up: a window that swings a hand's width and stops dead. The twist is that nobody has to remember to lock it again, because closing the window does it. It has one pin, one slot and one plate. Do not animate the two-button release sequence.",
+  "source_urls": [
+   "https://patents.google.com/patent/US8726572",
+   "https://patents.google.com/patent/US5090754",
+   "https://www.nyc.gov/site/doh/about/press/pr2026/new-york-city-marks-50-years-of-window-safety.page"
+  ]
+ },
+ "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "updated": "2027-01-01 17:25"
+}

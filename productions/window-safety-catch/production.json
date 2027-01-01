@@ -1,0 +1,206 @@
+{
+ "id": "window-safety-catch",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "This window stops on purpose. Then it locks itself again."
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "STOPS DEAD",
+    "ON PURPOSE"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Your window stops dead. One small pin did that."
+   },
+   "claims": [
+    "c1",
+    "c2"
+   ],
+   "picture": "Extreme close-up filling the frame: a chunky toy window edge already swinging outward on frame one. A hinged arm unfolds, snaps straight and halts the window at a hand's width, with a small bounce. A vermilion pin at the arm's end sits in a plate on the frame and glows in warm amber light against dark petrol."
+  },
+  {
+   "id": "slot",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "It sits in a slot in a little plate, and it can't slide out."
+   },
+   "claims": [
+    "c3",
+    "c4"
+   ],
+   "picture": "Macro cutaway: the frame housing opens like a doll's house. The vermilion pin sits in the notch of a rounded turning plate. The arm tugs twice; the pin swivels in the slot but stays put, blocked by the housing wall."
+  },
+  {
+   "id": "why",
+   "pad": 0.35,
+   "estimate": 6.43,
+   "vo": {
+    "en": "That matters with a curious child in the room. A screen isn't enough to rely on."
+   },
+   "claims": [
+    "c5"
+   ],
+   "picture": "Room view: a big-headed vinyl toddler presses both hands on the window, which holds at its small gap. A thin mesh screen is drawn faintly in front and sags softly under a toy block leaned on it. The child stays well inside, feet on the floor. Tiny vermilion pin visible at the frame."
+  },
+  {
+   "id": "release",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "An adult can still release it, and swing the window wide."
+   },
+   "claims": [
+    "c6"
+   ],
+   "picture": "A big-headed adult figure, the child now away from the window in the background on a rug. The adult's body hides the hands and the catch release. The plate turns, the vermilion pin lifts free and the window swings wide, showing a warm evening sky. No buttons shown."
+  },
+  {
+   "id": "return",
+   "pad": 0.35,
+   "estimate": 6.06,
+   "vo": {
+    "en": "Now just close it. The pin finds its slot and turns the plate back. Locked."
+   },
+   "claims": [
+    "c7",
+    "c8"
+   ],
+   "picture": "Macro cutaway: the window closes, the arm folds, the vermilion pin glides straight into the open slot and pushes the plate round until it sits behind the housing wall with a crisp snap. A small amber glint marks the lock."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 7.17,
+   "vo": {
+    "en": "In nineteen seventy-six, New York became the first American city to require window guards for young children's homes."
+   },
+   "claims": [
+    "c9",
+    "c10"
+   ],
+   "picture": "Wide view: a toy New York apartment block opens like a doll's house at dusk. One by one, windows gain simple teal guard bars or limiter arms, each with a small vermilion fastener. Small big-headed children play safely inside. A calendar block in one room flips without numbers."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 5.31,
+   "vo": {
+    "en": "With this design, closing resets the lock. Next time, this window stops dead."
+   },
+   "claims": [
+    "c7"
+   ],
+   "picture": "Back to the room: the adult shuts the window and walks away. Later the window is opened again and the camera dives to an extreme close-up as the arm snaps straight and the window halts at a hand's width, vermilion pin glowing, matching the first frame."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "The restrictor arm's length limits how far the window opens.",
+   "sources": [
+    "https://patents.google.com/patent/US8726572"
+   ],
+   "quote": "the length of the restrictor member 12 limits the extent to which the window may be opened.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "The arm ends in a latch pin.",
+   "sources": [
+    "https://patents.google.com/patent/US8726572"
+   ],
+   "quote": "A second end 28, or free end, of the second arm 22 terminates in a latch pin 30",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "A plate has a slot that forms part of the locking means.",
+   "sources": [
+    "https://patents.google.com/patent/US8726572"
+   ],
+   "quote": "includes a slot 38 in a first end 40 of the plate 36 which forms a second part",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "The pin can rotate in the slot but cannot slide out.",
+   "sources": [
+    "https://patents.google.com/patent/US8726572"
+   ],
+   "quote": "The latch pin is rotatable within the slot 38 but the latch pin 30 cannot move in a translational direction.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "Screens should not be relied on to stop children falling.",
+   "sources": [
+    "https://www.cpsc.gov/Newsroom/News-Releases/2026/CPSC-Urges-Families-to-Protect-Children-During-National-Window-Safety-Week"
+   ],
+   "quote": "Never depend on screens to keep children from falling out of windows.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "A deliberate two-action release frees the catch.",
+   "sources": [
+    "https://patents.google.com/patent/US8726572"
+   ],
+   "quote": "the release mechanism requires a first manual action and a second independent manual action.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "Closing the window makes the catch re-engage automatically.",
+   "sources": [
+    "https://patents.google.com/patent/US8726572"
+   ],
+   "quote": "when the window is closed, the restrictor member 12 and latch mechanism 14 automatically re-engage",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "As the window closes, the pin engages in the slot.",
+   "sources": [
+    "https://patents.google.com/patent/US8726572"
+   ],
+   "quote": "Therefore, as the window is closed, the latch pin 30 automatically engages in the slot 38",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "New York City was the first US city to require window guards in apartments with children under ten.",
+   "sources": [
+    "https://www.nyc.gov/site/doh/about/press/pr2026/new-york-city-marks-50-years-of-window-safety.page"
+   ],
+   "quote": "New York City became the first U.S. city to require window guards in apartments with children under 10",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "The city's window guard law dates from 1976.",
+   "sources": [
+    "https://www.nyc.gov/site/doh/about/press/pr2026/new-york-city-marks-50-years-of-window-safety.page"
+   ],
+   "quote": "Pioneering 1976 City Law Requiring Window Guards",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

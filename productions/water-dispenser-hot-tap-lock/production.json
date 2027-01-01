@@ -1,0 +1,231 @@
+{
+ "id": "water-dispenser-hot-tap-lock",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Push This Hot Tap Harder. Why Won't It Pour?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "PUSH HARDER",
+    "NOTHING?"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "Push this hot water tap harder. Nothing pours."
+   },
+   "claims": [
+    "arm"
+   ],
+   "picture": "Extreme macro filling the frame: a cream-coloured hot tap lever on a dispenser, already being pressed by a big vinyl thumb on the first frame. The lever dips a hair and jerks to a stop against the vermilion catch beneath it. The thumb presses again, harder, and the lever trembles. The spout below stays dry. Dark petrol background, warm amber rim light."
+  },
+  {
+   "id": "stop",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "A red catch hits the tap body and stops the lever."
+   },
+   "claims": [
+    "arm"
+   ],
+   "picture": "Doll's-house side cutaway of the tap: lever, pivot, and the vermilion catch hanging from the lever with its hooked arm reaching to the tap body. The lever swings down a few degrees, the tip of the catch strikes a ledge on the body, and everything stops. The valve plug inside stays seated, with hot water held still behind it."
+  },
+  {
+   "id": "why",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "Children easily open ordinary lever taps by accident, and burn easily."
+   },
+   "claims": [
+    "child",
+    "skin"
+   ],
+   "picture": "Wider room view of a waiting area. A small big-headed vinyl child reaches up and presses the hot lever on the dispenser. The lever meets the vermilion catch and stays up. No water falls into the empty space below. A grown-up figure turns and gently draws the child's hand away. Calm, no injury."
+  },
+  {
+   "id": "aside",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "A spring holds the catch until someone moves it aside."
+   },
+   "claims": [
+    "torsion",
+    "release"
+   ],
+   "picture": "Macro cutaway of the catch pivot: a small coiled torsion spring pushes the vermilion catch into its blocking position. A grown-up fingertip, only partly in view, nudges the catch and it swings clear of the ledge while the spring winds tighter. The finger motion is brief and not highlighted."
+  },
+  {
+   "id": "open",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Then the lever can go down and open the valve."
+   },
+   "claims": [
+    "release",
+    "lift"
+   ],
+   "picture": "Full side cutaway: with the vermilion catch swung clear, the lever goes down, a stem rises, and the valve plug lifts off its round seat. Warm amber water flows through the gap and out of the spout into a mug on the drip tray, held by a grown-up hand."
+  },
+  {
+   "id": "shut",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "Let go, and both springs push everything back."
+   },
+   "claims": [
+    "coil",
+    "torsion"
+   ],
+   "picture": "Same cutaway, closer. The hand leaves. A coil spring around the stem drives the plug down onto its seat and the water stops. The lever rises, and the small torsion spring swings the vermilion catch back onto its ledge."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "But shutting matters. Miami's Avanti recalled dispensers sold through two thousand four."
+   },
+   "claims": [
+    "maker",
+    "sold"
+   ],
+   "picture": "Wide view of a dim storeroom: a row of plain cream water dispensers, a generic design different from the cutaway, with no red parts. A paper tag drops onto each one in turn. A big-headed worker figure unplugs the nearest and wheels it away on a hand truck."
+  },
+  {
+   "id": "fail",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Their child-resistant hot taps could fail to shut off. Children were burned."
+   },
+   "claims": [
+    "fault"
+   ],
+   "picture": "Restrained medium shot: one unmarked cream tap with a thin thread of water that keeps running into an overflowing drip tray after the hand has gone. No child is shown. The light dims and the water keeps falling quietly."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.57,
+   "vo": {
+    "en": "So when small hands reach up, remember which part says no."
+   },
+   "claims": [
+    "arm"
+   ],
+   "picture": "Medium shot: a small vinyl hand rises toward the hot lever. The camera pushes in past the fingers to the vermilion catch, which sits firmly against its ledge as the lever taps it. The frame ends in the same macro view as the opening."
+  }
+ ],
+ "claims": {
+  "arm": {
+   "text": "In this design, a safety lever on the handle has a locking arm that engages the valve body and prevents the handle from opening the valve.",
+   "sources": [
+    "https://patents.google.com/patent/US6880797B2/en"
+   ],
+   "quote": "has a locking arm (6-2) which engages the valve body (12) to prevent the handle from pivoting to open the valve.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "child": {
+   "text": "Manual lever taps are easily opened by accident, especially by children.",
+   "sources": [
+    "https://patents.google.com/patent/US6880797B2/en"
+   ],
+   "quote": "they are easily accidentally or inadvertently opened, especially by children",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "skin": {
+   "text": "A child's skin burns far more easily than an adult's.",
+   "sources": [
+    "https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/burns-and-scalds-children"
+   ],
+   "quote": "A child's sensitive skin burns far more easily than adult skin.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "torsion": {
+   "text": "A torsion spring pushes the safety lever's locking arm into engagement.",
+   "sources": [
+    "https://patents.google.com/patent/US6880797B2/en"
+   ],
+   "quote": "a torsion spring 4 (see FIG. 2) is means for biasing the safety lever locking arm",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "release": {
+   "text": "The safety lever can be pivoted out of engagement, allowing the valve to be opened.",
+   "sources": [
+    "https://patents.google.com/patent/US6880797B2/en"
+   ],
+   "quote": "to pivot out of engagement with the valve body (12) allowing the valve to be opened.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "lift": {
+   "text": "The handle levers the valve element upward to open the tap.",
+   "sources": [
+    "https://patents.google.com/patent/US6880797B2/en"
+   ],
+   "quote": "lever the valve element 28 upwardly toward the tap open position",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "coil": {
+   "text": "A coil spring urges the valve element closed.",
+   "sources": [
+    "https://patents.google.com/patent/US6880797B2/en"
+   ],
+   "quote": "coil spring 10 is located concentrically over central shaft 9 to urge the valve element 28 toward the closed position",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "maker": {
+   "text": "Avanti Products of Miami recalled about 124,000 water dispensers.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2004/cpsc-avanti-products-inc-announce-recall-of-water-dispensers"
+   ],
+   "quote": "Avanti Products Inc., of Miami, Fla. is voluntarily recalling about 124,000 water dispensers.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "sold": {
+   "text": "The recalled dispensers were sold from July 2000 through August 2004.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2004/cpsc-avanti-products-inc-announce-recall-of-water-dispensers"
+   ],
+   "quote": "stores nationwide from July 2000 through August 2004",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "fault": {
+   "text": "The child-resistant hot water faucet device could malfunction so the faucet would not turn off, causing burns to children.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2004/cpsc-avanti-products-inc-announce-recall-of-water-dispensers"
+   ],
+   "quote": "The device can malfunction so that the faucet will not turn off, causing burn injuries to children.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

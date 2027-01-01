@@ -1,0 +1,254 @@
+{
+ "id": "rice-cooker-magnet-switch",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Why Does a Rice Cooker's Lever Pop Up by Itself?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "IT POPS UP",
+    "BY ITSELF"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Your rice cooker's lever pops up. Nobody touched it."
+   },
+   "claims": [
+    "c5",
+    "c6"
+   ],
+   "picture": "Extreme close-up: the cooker's single chunky lever fills the frame. A vinyl fingertip is already lifting away on the first frame, the lever sits down for a beat, then snaps up with no hand near it. The small amber cooking lamp beside it goes dark."
+  },
+  {
+   "id": "grip",
+   "pad": 0.35,
+   "estimate": 2.72,
+   "vo": {
+    "en": "Heat made a magnet let go."
+   },
+   "claims": [
+    "c4",
+    "c7"
+   ],
+   "picture": "The cooker's front splits open like a doll's house. Macro cutaway: a vermilion magnet on a vermilion shaft clings to a steel button under the pot. Amber heat ripples spread into the button, and the magnet peels off and drops."
+  },
+  {
+   "id": "push",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Push down, and the red magnet grabs a metal button."
+   },
+   "claims": [
+    "c3"
+   ],
+   "picture": "Side cutaway of the whole mechanism. A big-headed vinyl figure's thumb pushes the lever down. The lever rocks on its pivot, the vermilion shaft slides up a guide sleeve, and the vermilion magnet snaps onto the button under the pot. A switch contact closes and the heater coil glows amber."
+  },
+  {
+   "id": "boil",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "While water remains, the pot stays near boiling."
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "Wider cutaway of the pot: toy-like water bubbles around white rice grains, and the water level slowly sinks. A simple needle gauge with no numbers holds steady. Below, the vermilion magnet stays firmly stuck to the button."
+  },
+  {
+   "id": "dry",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Water gone? It heats up, and rice can burn."
+   },
+   "claims": [
+    "c2",
+    "c8"
+   ],
+   "picture": "Top-down macro into the pot: the last bubbles vanish, the gauge needle starts climbing, and the bottom rice grains turn from white to toasty brown. One thin wisp of smoke rises. No flames."
+  },
+  {
+   "id": "drop",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "The hot button loses its pull. The magnet drops. Click."
+   },
+   "claims": [
+    "c4",
+    "c5",
+    "c12",
+    "c6",
+    "c7"
+   ],
+   "picture": "Tight macro cutaway: the button glows warm amber, and its little pull lines fade away. The vermilion magnet and shaft fall, a small spring tugs the lever, the lever flips up, the switch contact opens and the heater coil dims."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 6.06,
+   "vo": {
+    "en": "Fumiko Minami spent five years testing rice for Toshiba's cooker, sold from December nineteen fifty-five."
+   },
+   "claims": [
+    "c9",
+    "c10"
+   ],
+   "picture": "Warm kitchen room: a big-headed vinyl figure of a mother at a low table lifts the lid on one test pot among a row of many, steam puffing, and makes a note in a notebook. A wall calendar flips pages, then a rounded vintage cooker slides onto a shop counter."
+  },
+  {
+   "id": "strip",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "That one used a bending metal strip, not this magnet."
+   },
+   "claims": [
+    "c11"
+   ],
+   "picture": "Cutaway of the vintage double-pot cooker: a two-tone metal strip in vermilion slowly curls as the outer pot runs dry and flips a switch. Beside it, the modern magnet is shown as a pale grey ghost outline that fades away."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.94,
+   "vo": {
+    "en": "So when that lever jumps alone, heat has usually beaten the magnet."
+   },
+   "claims": [
+    "c4",
+    "c7",
+    "c5"
+   ],
+   "picture": "Back to a close view of the modern cooker in a dim petrol kitchen with nobody at the counter. The lever is down, the cutaway shows the vermilion magnet letting go, and the lever jumps up. The camera pushes in until the lever fills the frame, matching the opening."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "When a rice cooker heats, the water reaches boiling point and stays there.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rice_cooker"
+   ],
+   "quote": "the water reaches and stays at boiling point",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "The pot can then quickly start to get hotter than water's boiling point.",
+   "sources": [
+    "https://also.kottke.org/24/01/the-clever-engineering-trick-that-allows-simple-rice-cookers-to-perfectly-cook-rice"
+   ],
+   "quote": "Now, the pot can quickly start to exceed the boiling point of water.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "Pushing the lever brings the permanent magnet into attraction.",
+   "sources": [
+    "https://patents.google.com/patent/US4670282"
+   ],
+   "quote": "When the lever 16 is pushed down to cause the permanent magnet 14 to be attracted",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "The attraction between the magnetic member and the magnet is reduced by heat.",
+   "sources": [
+    "https://patents.google.com/patent/US4670282"
+   ],
+   "quote": "the attraction between the magnetic member 12 and the permanent magnet 14 is reduced",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "The shaft's weight plus a rocking force on the lever overcome the weakened pull.",
+   "sources": [
+    "https://patents.google.com/patent/US4670282"
+   ],
+   "quote": "by means of the weight of the sliding shaft 15 itself plus a rocking force",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "The switch opens and the heater is de-energized.",
+   "sources": [
+    "https://patents.google.com/patent/US4670282"
+   ],
+   "quote": "the microswitch 21 is opened, and the sheath heater 8 is de-energized.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "The button in a one-button cooker is an alloy with a Curie temperature a bit above water's boiling point.",
+   "sources": [
+    "https://also.kottke.org/24/01/the-clever-engineering-trick-that-allows-simple-rice-cookers-to-perfectly-cook-rice"
+   ],
+   "quote": "This button thing is made of an alloy that has a Curie temperature just a bit higher than the boiling point of water.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "With early cookers, the cook still had to watch to avoid burning the rice.",
+   "sources": [
+    "https://spectrum.ieee.org/toshiba-rice-cooker"
+   ],
+   "quote": "still had to pay attention to avoid burning the rice.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "Fumiko Minami spent five years researching and testing the ideal recipe.",
+   "sources": [
+    "https://spectrum.ieee.org/toshiba-rice-cooker"
+   ],
+   "quote": "Fumiko, the mother of six children, spent five years researching and testing to document the ideal recipe.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "Toshiba's automatic rice cooker went on sale on 10 December 1955.",
+   "sources": [
+    "https://spectrum.ieee.org/toshiba-rice-cooker"
+   ],
+   "quote": "automatic rice cooker went on sale on 10 December 1955, but initially, sales were slow.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "That cooker used a bimetallic switch.",
+   "sources": [
+    "https://spectrum.ieee.org/toshiba-rice-cooker"
+   ],
+   "quote": "a bimetallic switch measured the temperature in the external pot.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "A spring always urges the lever toward the off position.",
+   "sources": [
+    "https://patents.google.com/patent/US4670282"
+   ],
+   "quote": "the lever 16 is always urged in the direction of arrow b by a spring",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

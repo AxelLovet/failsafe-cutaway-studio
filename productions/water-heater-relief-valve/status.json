@@ -1,0 +1,19 @@
+{
+ "subject": "Water heater relief valve",
+ "state": "working",
+ "origin": "auto",
+ "created": "2027-01-01 17:31",
+ "resumes": 0,
+ "topic": {
+  "subject": "Water heater relief valve",
+  "mechanism": "A spring holds a disc closed on a port near the top of the tank. Too much pressure lifts the disc, and a temperature probe reaching into the water pushes it open when the water gets too hot. Hot water then leaves through a pipe that runs down towards the floor.",
+  "danger": "A sealed tank that keeps heating can burst violently, because superheated water flashes into steam.",
+  "true_story": "",
+  "why_it_works_on_screen": "Opening close-up: the little lever and the downward pipe on the side of the tank, which raise the question of why a pipe ends just above the floor. The counter-intuitive fact is that a leak here is the tank protecting itself. It follows the flame, gas and pipe subjects that hold viewers well. It is less universal than a car door, since some homes have no storage tank, and it should stay distinct from the pressure cooker film.",
+  "source_urls": [
+   "https://www.watts.com/resources/references-tools/t-and-p-relief-valves",
+   "https://www.sandiegocounty.gov/content/sdc/sdhcd/rental-assistance/current-participants/inspections/tp-drain-valves.html",
+   "https://nachi.org/plumbing-tpr-valves-hhenews.htm"
+  ]
+ }
+}
