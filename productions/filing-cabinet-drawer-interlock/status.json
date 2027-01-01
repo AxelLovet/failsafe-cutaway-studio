@@ -1,9 +1,9 @@
 {
  "subject": "Filing cabinet drawer interlock",
- "state": "working",
+ "state": "rejected",
  "origin": "auto",
  "created": "2027-01-01 05:34",
- "resumes": 0,
+ "resumes": 3,
  "topic": {
   "subject": "Filing cabinet drawer interlock",
   "mechanism": "A vertical linkage runs beside the drawers. Opening one drawer pushes a pin or slider that shifts the linkage, which drops blockers in front of all the other drawers. Closing the drawer resets it. Show the linkage and blockers as rigid bars, with the moving blocker in vermilion. Designs vary between makers, so the model should be presented as one typical version.",
@@ -15,5 +15,7 @@
    "https://patents.google.com/patent/US3941441A/en",
    "https://www.anchorit.gov/"
   ]
- }
+ },
+ "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "updated": "2027-01-01 06:18"
 }
