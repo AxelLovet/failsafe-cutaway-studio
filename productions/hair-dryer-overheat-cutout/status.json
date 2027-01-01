@@ -1,6 +1,6 @@
 {
  "subject": "Hair dryer overheat cutout",
- "state": "working",
+ "state": "ready",
  "origin": "auto",
  "created": "2027-01-01 05:18",
  "resumes": 0,
@@ -18,6 +18,8 @@
   ]
  },
  "reason": "",
- "updated": "2027-01-01 22:52",
- "step": "final"
+ "updated": "2027-01-01 23:41",
+ "step": "done",
+ "ready_at": "2027-01-01T23:41:38Z",
+ "film": "53205094229"
 }
