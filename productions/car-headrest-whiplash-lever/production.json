@@ -1,0 +1,231 @@
+{
+ "id": "car-headrest-whiplash-lever",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Your Own Back Can Throw This Headrest Forward"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "YOUR BACK",
+    "MOVES IT"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Some headrests jump forward when you're hit from behind."
+   },
+   "claims": [
+    "move",
+    "lever"
+   ],
+   "picture": "Extreme close-up of one plump toy headrest seen from the side, filling the frame. On the first frame it is already swinging up and forward on its two posts. A cut-open window at its base shows a vermilion arm driving it. Dark petrol backdrop, warm amber rim light."
+  },
+  {
+   "id": "back",
+   "pad": 0.35,
+   "estimate": 3.09,
+   "vo": {
+    "en": "And your own back sets them off."
+   },
+   "claims": [
+    "lever",
+    "press"
+   ],
+   "picture": "The view pulls out to a seat sliced in half, with a big-headed vinyl figure sitting in it. The figure's back sinks into a vermilion plate inside the seatback. The vermilion linkage tips and the headrest at the top swings forward at the same moment."
+  },
+  {
+   "id": "danger",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "The hit shoves your body ahead. Your head lags, stretching your neck."
+   },
+   "claims": [
+    "lag"
+   ],
+   "picture": "Side view of a toy car and seat in cutaway with a plain, unmoving grey headrest. A second toy car bumps it gently from behind. In slow motion the seat carries the figure's torso forward while the big head trails behind and the soft neck stretches slightly. Calm and restrained, no damage."
+  },
+  {
+   "id": "plate",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "In Saab's design, your back presses a hidden plate."
+   },
+   "claims": [
+    "press",
+    "lever"
+   ],
+   "picture": "Macro cutaway inside the seatback: cream foam, a dark metal frame and the vermilion plate. The figure's lower back pushes through the foam and the plate tilts rearward."
+  },
+  {
+   "id": "lever",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "The plate works a linkage that swings the headrest up and forward. No motor."
+   },
+   "claims": [
+    "lever",
+    "linkage",
+    "mech"
+   ],
+   "picture": "Full side cutaway of the seat. The one-piece vermilion plate and linkage pivot about a pin like a seesaw: the bottom goes back, the top rises and carries the headrest up and forward until it cradles the figure's head."
+  },
+  {
+   "id": "gap",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "A fixed headrest can't close that gap, and smaller is better."
+   },
+   "claims": [
+    "fixed",
+    "gap",
+    "active"
+   ],
+   "picture": "Two seats side by side, seen close at head height. On the left a plain grey headrest stays still, with a wide space behind the figure's head marked by two small amber pegs. On the right the headrest on its vermilion linkage glides in and the space shrinks to almost nothing."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Saab launched this in nineteen ninety-seven, on its new nine-five."
+   },
+   "claims": [
+    "story"
+   ],
+   "picture": "Wide view of a rounded toy sedan on a turntable in a small showroom, amber spotlights, big-headed figures looking on. The car's side opens like a doll's house to show the front seat with its vermilion plate and linkage, which gives one demonstrating swing."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 5.31,
+   "vo": {
+    "en": "So that quiet cushion behind your head may be waiting for your back."
+   },
+   "claims": [
+    "lever",
+    "active"
+   ],
+   "picture": "A figure settles into the driver's seat of a parked toy car at dusk, seen in cutaway. The camera glides from the still headrest down the vermilion linkage to the plate just behind the figure's back, then pushes up close on the headrest again, matching the framing of the first shot."
+  }
+ ],
+ "claims": {
+  "move": {
+   "text": "An active head restraint automatically improves its position during an impact.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Head_restraint"
+   ],
+   "quote": "refers to a device designed to automatically improve head restraint position and/or geometry during an impact.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "lever": {
+   "text": "Saab's system is lever-operated: the headrest is connected to a pressure plate in the seatback.",
+   "sources": [
+    "https://nzherald.co.nz/nz/saabs-crash-hot-head-restraint-system/SCVSIWCKFVHJHB77ZGFAFVNMTA"
+   ],
+   "quote": "The system is lever-operated - an upper padded support is connected to a pressure plate in the backrest of the seat.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "press": {
+   "text": "In a rear impact the occupant's lower back is forced back into the lower seatback.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saab_Active_Head_Restraints"
+   ],
+   "quote": "the occupant's lower back is forced rearwards by inertia against the bottom portion of the seat-back.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "linkage": {
+   "text": "The mechanism moves the head restraint upwards and forwards.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saab_Active_Head_Restraints"
+   ],
+   "quote": "forces the upper half, carrying the head restraint, upwards and forwards",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "mech": {
+   "text": "The system is mechanical.",
+   "sources": [
+    "https://nzherald.co.nz/nz/saabs-crash-hot-head-restraint-system/SCVSIWCKFVHJHB77ZGFAFVNMTA"
+   ],
+   "quote": "A benefit of the mechanical system is that in most crashes it needs no repairs before being reset.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "lag": {
+   "text": "In a rear impact the torso moves forward with the seat; an unsupported head lags and the neck stretches.",
+   "sources": [
+    "https://www.iihs.org/news/detail/good-head-restraints-reduce-injuries-by-11-percent"
+   ],
+   "quote": "the head lags behind the torso,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "fixed": {
+   "text": "An active head restraint changes its geometry during an impact, unlike a fixed one.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Head_restraint"
+   ],
+   "quote": "a device designed to automatically improve head restraint position and/or geometry during an impact.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "gap": {
+   "text": "The distance behind the head should be as small as possible.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Head_restraint"
+   ],
+   "quote": "The backset, or distance behind the head, should be as small as possible.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "active": {
+   "text": "Saab's restraint moves up and forward to catch the occupant's head.",
+   "sources": [
+    "https://nzherald.co.nz/nz/saabs-crash-hot-head-restraint-system/SCVSIWCKFVHJHB77ZGFAFVNMTA"
+   ],
+   "quote": "moves the head restraint up and forward to catch the occupant's head",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "story": {
+   "text": "Saab introduced its Active Head Restraint in 1997 in the all-new 9-5.",
+   "sources": [
+    "https://saemobilus.sae.org/papers/saab-active-head-restraint-sahr-seat-design-reduce-risk-neck-injuries-rear-impacts-980297"
+   ],
+   "quote": "In 1997 (US early 1998), SAAB introduced the SAAB Active Head Restraint (SAHR) in the all-new 9-5 vehicle",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "size": {
+   "text": "Research found the risk reduction was not equal for men and women.",
+   "sources": [
+    "https://research.chalmers.se/publication/553954/file/553954_Fulltext.pdf"
+   ],
+   "quote": "greater risk reduction for the male population in comparison to the female",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

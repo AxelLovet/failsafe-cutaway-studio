@@ -1,0 +1,18 @@
+{
+ "subject": "Water dispenser hot tap lock",
+ "state": "working",
+ "origin": "auto",
+ "created": "2027-01-01 14:24",
+ "resumes": 0,
+ "topic": {
+  "subject": "Water dispenser hot tap lock",
+  "mechanism": "A spring-loaded safety catch rests against the tap body and blocks the hot lever. It has to be moved aside before the lever can go down and open a spring-closed valve. On release, both springs return. The vermilion part is the catch.",
+  "danger": "A small hand presses the hot tap and near-boiling water pours out. Show the lever hitting the catch and stopping, with no injury.",
+  "true_story": "",
+  "why_it_works_on_screen": "The tap is a familiar sight in offices, clinics and homes, and the red catch makes a clear close-up. The surprise is that pushing harder does nothing until a second, separate motion is made. It is all levers, springs and a valve, close in family to the stove valve and pill cap, which held viewers best. The two patents describe different designs, so the film should pick one (US6880797) and not present it as universal. The squeeze sequence should stay unemphasised.",
+  "source_urls": [
+   "https://patents.google.com/patent/US6880797",
+   "https://patents.google.com/patent/US6644512"
+  ]
+ }
+}

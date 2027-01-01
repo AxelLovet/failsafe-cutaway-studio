@@ -1,9 +1,9 @@
 {
  "subject": "Car headrest whiplash lever",
- "state": "working",
+ "state": "rejected",
  "origin": "auto",
  "created": "2027-01-01 14:00",
- "resumes": 0,
+ "resumes": 3,
  "topic": {
   "subject": "Car headrest whiplash lever",
   "mechanism": "In Saab's Active Head Restraint, a plate inside the seatback is linked to the headrest. In a rear impact the driver's own back presses the plate, and the lever swings the headrest up and forward to meet the head. Vermilion: plate and linkage as one part.",
@@ -15,5 +15,7 @@
    "https://research.chalmers.se/publication/553954/file/553954_Fulltext.pdf",
    "https://saemobilus.sae.org/papers/saab-active-head-restraint-sahr-seat-design-reduce-risk-neck-injuries-rear-impacts-980297"
   ]
- }
+ },
+ "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "updated": "2027-01-01 14:22"
 }
