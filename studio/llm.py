@@ -89,11 +89,14 @@ def conforms(s, x):
     if isinstance(s, tuple): return x in s
     return isinstance(x, (int, float) if s is float else s)
 
+def budget_start():
+    """Calls wasted by a fault of the studio itself may be left out of the daily count, once, by giving the moment it was repaired."""
+    t = C.get("calls_count_from"); return datetime.fromisoformat(t.replace("Z", "+00:00")).timestamp() if t else 0
 def ask(prod, role, prompt, shape, images=(), web=False):
     images = [Path(i) for i in images]; key = digest(role, prompt, repr(shape), images, web); cache = DATA / "cache/llm" / f"{role}_{key}.json"
     if cache.exists(): return json.loads(cache.read_text(encoding="utf-8"))
     with tx() as c: used = c.execute("SELECT COUNT(*) FROM runs WHERE task LIKE ? AND status='done' AND started>?", (f"{prod}/llm/%", time.time() - 86400)).fetchone()[0]
-    with tx() as c: today = c.execute("SELECT COUNT(*) FROM runs WHERE task LIKE '%/llm/%' AND status='done' AND started>?", (time.time() - 86400,)).fetchone()[0]
+    with tx() as c: today = c.execute("SELECT COUNT(*) FROM runs WHERE task LIKE '%/llm/%' AND status='done' AND started>?", (max(time.time() - 86400, budget_start()),)).fetchone()[0]
     if today >= C.get("max_calls_per_day", 10**9): raise NoProvider(f"own daily limit of {today} agent calls reached")
     if used >= C["max_calls_per_episode"]: raise RuntimeError(f"agent call budget of the day used up ({used}) for {prod}")
     d = DATA / "cache/llm" / f"call_{role}_{key}"; d.mkdir(parents=True, exist_ok=True); (d / "prompt.txt").write_text(prompt, encoding="utf-8"); (d / "schema.json").write_text(json.dumps(strict(shape)), encoding="utf-8")

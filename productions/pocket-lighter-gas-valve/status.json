@@ -1,9 +1,9 @@
 {
  "subject": "Pocket lighter gas valve",
- "state": "rejected",
+ "state": "working",
  "origin": "auto",
  "created": "2027-01-01 05:22",
- "resumes": 3,
+ "resumes": 0,
  "topic": {
   "subject": "Pocket lighter gas valve",
   "mechanism": "A spring pushes one end of a small lever so the other end presses a rubber seal onto the gas nozzle. The thumb button lifts the seal, and letting go snaps it shut, so the flame starves. Red part: the sealing lever and its spring. Show only the valve, not the child-resistant guard.",
@@ -16,6 +16,6 @@
    "https://en.wikipedia.org/wiki/Lighter"
   ]
  },
- "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "reason": "",
  "updated": "2027-01-01 05:25"
 }

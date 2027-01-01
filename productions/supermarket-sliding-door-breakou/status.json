@@ -1,9 +1,9 @@
 {
  "subject": "Supermarket sliding door breakout",
- "state": "rejected",
+ "state": "working",
  "origin": "auto",
  "created": "2027-01-01 13:50",
- "resumes": 3,
+ "resumes": 0,
  "topic": {
   "subject": "Supermarket sliding door breakout",
   "mechanism": "On many automatic sliding doors, each panel hangs from its carriage on a hinge and is held in line by a spring-loaded catch. A hard push from inside releases the catch, and the sliding door swings outward like an ordinary door, wherever it is along its track. Build it as panels, a top rail, rollers, hinges and one ball catch. Vermilion: the catch.",
@@ -16,6 +16,6 @@
    "https://en.wikipedia.org/wiki/Automatic_door"
   ]
  },
- "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "reason": "",
  "updated": "2027-01-01 13:58"
 }

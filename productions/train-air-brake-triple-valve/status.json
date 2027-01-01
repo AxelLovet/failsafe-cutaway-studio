@@ -1,6 +1,6 @@
 {
  "subject": "Train Air Brake Triple Valve",
- "state": "refused",
+ "state": "published",
  "origin": "auto",
  "created": "2026-12-28 09:56",
  "resumes": 0,
@@ -22,5 +22,6 @@
  "youtube_id": "xkZS0q7CBIg",
  "uploaded_at": "2026-12-28T12:55:08Z",
  "fingerprint": "58c0627ce26841e9",
- "reason": "YouTube kept the video private"
+ "reason": "",
+ "published_at": "2026-12-28T16:30:00Z"
 }

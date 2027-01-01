@@ -1,6 +1,6 @@
 {
  "subject": "Exit door panic bar latch",
- "state": "refused",
+ "state": "published",
  "origin": "auto",
  "created": "2026-12-28 04:09",
  "resumes": 0,
@@ -18,7 +18,7 @@
  },
  "step": "done",
  "updated": "2026-12-28 13:48",
- "reason": "YouTube kept the video private",
+ "reason": "",
  "redo": {
   "shots": [
    "hook",
@@ -31,5 +31,6 @@
  "film": "52294362059",
  "youtube_id": "aDEo-kUH_bo",
  "uploaded_at": "2026-12-28T16:30:22Z",
- "fingerprint": "0800fb10be0f3f65"
+ "fingerprint": "0800fb10be0f3f65",
+ "published_at": "2026-12-28T16:31:00Z"
 }

@@ -1,9 +1,9 @@
 {
  "subject": "Garden tap vacuum breaker",
- "state": "rejected",
+ "state": "working",
  "origin": "auto",
  "created": "2027-01-01 10:13",
- "resumes": 3,
+ "resumes": 0,
  "topic": {
   "subject": "Garden tap vacuum breaker",
   "mechanism": "A small brass cap sits between the outdoor tap and the hose. Running water pushes a spring-loaded check valve so that water flows out normally. If pressure in the supply suddenly drops, the spring shuts the valve (vermilion) and side vents open to let air in, which breaks the suction before hose water can travel back.",
@@ -15,6 +15,6 @@
    "https://www.cityofames.org/My-Government/Departments/Water-Pollution-Control/Backflow-Prevention-Program/Backflow-Prevention-in-the-Home"
   ]
  },
- "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "reason": "",
  "updated": "2027-01-01 10:56"
 }

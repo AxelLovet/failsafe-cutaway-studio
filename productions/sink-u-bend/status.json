@@ -1,9 +1,9 @@
 {
  "subject": "sink U-bend",
- "state": "rejected",
+ "state": "working",
  "origin": "auto",
  "created": "2027-01-01 10:09",
- "resumes": 3,
+ "resumes": 0,
  "topic": {
   "subject": "sink U-bend",
   "mechanism": "A bend in the drain pipe under the sink holds a plug of water after every use, sealing off the pipe to the sewer. Cutaway: water runs through, settles in the vermilion bend, and gas rising from below stops against it. A second beat can show a vent pipe letting air in so the seal is not sucked out. It is built from pipes and a water surface only, so it is the simplest build here, though the water is the only thing that moves.",
@@ -15,6 +15,6 @@
    "https://engines.egr.uh.edu/episode/3110"
   ]
  },
- "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "reason": "",
  "updated": "2027-01-01 10:11"
 }

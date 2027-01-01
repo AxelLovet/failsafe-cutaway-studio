@@ -1,9 +1,9 @@
 {
  "subject": "Jam jar lid button",
- "state": "rejected",
+ "state": "working",
  "origin": "auto",
  "created": "2027-01-01 05:27",
- "resumes": 3,
+ "resumes": 0,
  "topic": {
   "subject": "Jam jar lid button",
   "mechanism": "A shallow metal dome in the middle of the lid. The vacuum inside the sealed jar holds it down. When the seal breaks, air gets in and the dome springs back up with a click. Build it as a rigid disc with two snap positions on a lever or spring, with air drawn as small toy balls pushing on it. The disc and its click are VERMILION.",
@@ -16,6 +16,6 @@
    "https://tedium.co/2023/07/19/tamper-evident-jar-safety-button-history/"
   ]
  },
- "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "reason": "",
  "updated": "2027-01-01 05:28"
 }

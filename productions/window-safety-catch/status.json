@@ -1,9 +1,9 @@
 {
  "subject": "Window safety catch",
- "state": "rejected",
+ "state": "working",
  "origin": "auto",
  "created": "2027-01-01 17:22",
- "resumes": 3,
+ "resumes": 0,
  "topic": {
   "subject": "Window safety catch",
   "mechanism": "A hinged arm ends in a pin that sits in a slotted rotating plate on the frame, so the window stops after a small gap. After an adult releases it, closing the window drives the pin back into the slot and the catch locks itself again.",
@@ -16,6 +16,6 @@
    "https://www.nyc.gov/site/doh/about/press/pr2026/new-york-city-marks-50-years-of-window-safety.page"
   ]
  },
- "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "reason": "",
  "updated": "2027-01-01 17:25"
 }

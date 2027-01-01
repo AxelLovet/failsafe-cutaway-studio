@@ -1,6 +1,6 @@
 {
  "subject": "Lawn mower handle bar",
- "state": "refused",
+ "state": "published",
  "origin": "auto",
  "created": "2026-12-30 13:57",
  "resumes": 0,
@@ -23,5 +23,6 @@
  "youtube_id": "RjV4wOqloE4",
  "uploaded_at": "2026-12-30T18:58:14Z",
  "fingerprint": "f472c3c33b7fb24e",
- "reason": "YouTube kept the video private"
+ "reason": "",
+ "published_at": "2026-12-30T20:30:00Z"
 }

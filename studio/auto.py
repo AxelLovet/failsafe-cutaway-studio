@@ -1,7 +1,7 @@
 """From nothing to a Short ready to publish, unattended:  python -m studio.auto [--count N] [--topic "..."] [--status]
 Run it again after any interruption: it continues the unfinished episode. It never publishes.
 Exit codes: 0 ready, 1 failed, 2 already running, 3 stopped by the owner, 4 an agent sign-in or quota is missing."""
-import argparse, json, os, shutil, sys, time, traceback
+import argparse, json, os, re, shutil, sys, time, traceback
 from .core import CFG, DATA, Stopped, checkpoint, digest, run, tx
 from . import author, llm, pipeline, uploadkit
 from .author import PROD, Rejected, statuses, write
@@ -81,6 +81,11 @@ def finish():
     except (Stopped, KeyboardInterrupt): raise
     except Exception as e: n = statuses()[pid]["resumes"] + 1; update(pid, resumes=n, reason=f"{type(e).__name__}: {e}"[:500]); raise
 
+def systemic(pid, why):
+    """Did another episode fail in exactly the same way in the last 12 hours? Then the studio is broken, not the topic."""
+    same = lambda p, t: re.sub(r"^failed \d+ times: ", "", t or "").replace(p, "")[:200]; recent = lambda s: time.time() - time.mktime(time.strptime(s["updated"], "%Y-%m-%d %H:%M")) < 12 * 3600
+    return any(p != pid and s.get("updated") and recent(s) and same(p, s.get("reason")) == same(pid, why) for p, s in statuses().items())
+
 def one(wish=None, stage=None):
     refused = 0
     while True:
@@ -91,7 +96,9 @@ def one(wish=None, stage=None):
             refused += 1; wish = None; reject(pid, str(e)); print(f"--- {pid} rejected: {e}", flush=True)
             if refused >= A["max_topics"]: raise RuntimeError(f"{refused} topics rejected in a row, last: {e}")
         except Exception as e:
-            n = statuses()[pid]["resumes"] + 1; update(pid, resumes=n, reason=f"{type(e).__name__}: {e}"[:500]); print(f"--- {pid} failed ({n}/{A['max_resumes']}): {traceback.format_exc()[-1200:]}", flush=True)
+            why = f"{type(e).__name__}: {e}"[:500]
+            if systemic(pid, why): print(traceback.format_exc()[-1200:], flush=True); raise RuntimeError(f"the studio itself is broken, no topic is to blame: {why}")
+            n = statuses()[pid]["resumes"] + 1; update(pid, resumes=n, reason=why); print(f"--- {pid} failed ({n}/{A['max_resumes']}): {traceback.format_exc()[-1200:]}", flush=True)
 
 def main():
     a = argparse.ArgumentParser(description=__doc__); a.add_argument("--count", type=int, default=1); a.add_argument("--topic"); a.add_argument("--status", action="store_true"); a.add_argument("--stage", choices=("author", "finish")); a.add_argument("--render-part", metavar="I/N"); a = a.parse_args()

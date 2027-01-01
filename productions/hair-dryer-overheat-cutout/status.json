@@ -1,9 +1,9 @@
 {
  "subject": "Hair dryer overheat cutout",
- "state": "rejected",
+ "state": "working",
  "origin": "auto",
  "created": "2027-01-01 05:18",
- "resumes": 3,
+ "resumes": 0,
  "topic": {
   "subject": "Hair dryer overheat cutout",
   "mechanism": "A small bimetal piece sits beside the heating coil. If the air stops, heat makes it bend or snap, which opens the contacts and cuts power to the coil. When it cools, it closes again. Build: fan, coil, blocked intake grille, one vermilion bimetal leaf with two contacts. Opening close-up: the round rear grille clogged with fluff. Check before scripting: the thermal fuse, where fitted, is a separate one-time part; keep the film to one idea.",
@@ -17,6 +17,6 @@
    "https://patents.google.com/patent/US3584632"
   ]
  },
- "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "reason": "",
  "updated": "2027-01-01 05:21"
 }

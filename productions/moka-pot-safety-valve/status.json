@@ -1,9 +1,9 @@
 {
  "subject": "Moka pot safety valve",
- "state": "rejected",
+ "state": "working",
  "origin": "auto",
  "created": "2027-01-01 09:52",
- "resumes": 3,
+ "resumes": 0,
  "topic": {
   "subject": "Moka pot safety valve",
   "mechanism": "A small spring-loaded valve in the wall of the lower water chamber (vermilion). Normally the spring holds it shut while steam pressure pushes water up through the coffee to the top. If that path clogs, pressure rises, lifts the valve against its spring and lets steam out sideways.",
@@ -15,6 +15,6 @@
    "https://www.maxicoffee.com/images/pdf/MOKA_EXPRESS-manual.pdf"
   ]
  },
- "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "reason": "",
  "updated": "2027-01-01 09:55"
 }

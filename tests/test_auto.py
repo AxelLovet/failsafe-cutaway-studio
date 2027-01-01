@@ -196,3 +196,17 @@ def test_cloud_finish_never_starts_a_new_topic(lab, monkeypatch):
     monkeypatch.setattr(author, "final_film", no); monkeypatch.setattr(pipeline, "soften_ending", lambda p: None)
     with pytest.raises(RuntimeError, match="rejected"): auto.finish()
     assert author.statuses()["ep"]["state"] == "rejected" and auto.waiting() is None
+
+def test_a_broken_studio_stops_instead_of_burning_topics(lab, monkeypatch):
+    n = []
+    def pick(w=None): n.append(1); episode(lab, f"e{len(n)}"); return f"e{len(n)}"
+    def no(p, s): raise TypeError("open() got an unexpected keyword argument")
+    monkeypatch.setattr(author, "pick_topic", pick); monkeypatch.setattr(author, "make_script", no)
+    with pytest.raises(RuntimeError, match="studio itself"): auto.one()
+    S = author.statuses(); assert len(S) == 2 and S["e2"]["state"] == "working" and S["e2"]["resumes"] == 0
+    with pytest.raises(RuntimeError, match="studio itself"): auto.one()
+    assert len(author.statuses()) == 2
+
+def test_listening_model_accepts_the_installed_audio_library(tmp_path):
+    from faster_whisper.audio import decode_audio
+    audio.sf.write(tmp_path / "x.wav", [0.0] * 1600, 16000); assert len(decode_audio(str(tmp_path / "x.wav"))) > 1000

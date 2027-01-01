@@ -4,7 +4,7 @@ runs:
   using: composite
   steps:
     - uses: actions/setup-python@v5
-      with: {python-version: '3.11', cache: pip}
+      with: {python-version: '3.11', cache: pip, cache-dependency-path: "requirements.txt\nconstraints.txt"}
     - id: tools
       uses: actions/cache@v4
       with: {path: "/opt/blender\n/tmp/studio/models", key: tools-blender5.2.6-kokoro1-whisperbase}
@@ -12,7 +12,7 @@ runs:
       run: |
         set -euo pipefail
         sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg libgl1 libegl1 libxi6 libxrender1 libxkbcommon0 libxfixes3 libsm6 libxxf86vm1 mesa-vulkan-drivers >/dev/null
-        pip install -q -r requirements.txt
+        pip install -q -r requirements.txt -c constraints.txt
         if [ ! -x /opt/blender/blender ]; then
           curl -fsSL --retry 5 -o /tmp/b.tar.xz https://download.blender.org/release/Blender5.2/blender-5.2.6-linux-x64.tar.xz
           echo "cb46b4a3f2cb033e4a1813d024ca5b184bd8738194e5aca8e6d313cd8a4cde4e  /tmp/b.tar.xz" | sha256sum -c

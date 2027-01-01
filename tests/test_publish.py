@@ -146,3 +146,17 @@ def test_production_follows_the_stock(yt):
     assert not last(1.4) and last(1.6); yt.add("aaa"); assert last(1.6)                        # empty or one film: refill at once
     yt.add("bbb"); assert publish.stock() == 2 and not last(5.5) and last(5.7)                 # enough: normal rhythm
     publish.update("bbb", state="published"); assert last(1.6); publish.write(yt.dir / ".health.json", {"failures": 1}); assert not last(1.6) and last(5.7)      # a fault slows it down
+
+def test_slow_answer_after_release_is_not_a_refusal(yt, monkeypatch):
+    real = publish.YouTube.video; n = []
+    def late(s, vid):
+        v = real(s, vid)
+        if v["status"]["privacyStatus"] == "public": n.append(1); v["status"]["privacyStatus"] = "private" if len(n) < 4 else "public"
+        return v
+    monkeypatch.setattr(publish.YouTube, "video", late); yt.add("aaa"); yt.go(); assert yt.state("aaa")["state"] == "published" and len(n) == 4
+
+def test_a_production_fault_is_not_forgotten_by_a_quiet_visit(yt):
+    h = lambda: json.loads((yt.dir / ".health.json").read_text())
+    for _ in range(3): publish.trouble("Production interrompue", "x"); publish.healthy()
+    assert h()["failures"] == 3 and len(yt.said) == 1; yt.clock += timedelta(hours=1); publish.trouble("Production interrompue", "x"); assert len(yt.said) == 1
+    yt.clock += timedelta(hours=1); yt.add("aaa"); publish.update("aaa", ready_at=publish.stamp()); publish.healthy(); assert h()["failures"] == 0 and "alerted" not in h()

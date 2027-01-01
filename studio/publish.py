@@ -68,7 +68,10 @@ def trouble(kind, msg, at_once=False):
     if (at_once or h["failures"] >= RULES["alert_after_failures"]) and not h.get("alerted"): notify("Alertes du studio", f"le studio a besoin de vous.\n\n**{kind}** : {msg[:500]}\n\nRien d'autre ne sera signalé tant que ce problème dure."); h["alerted"] = stamp()
     write(HEALTH(), h); save()
 def healthy():
-    if read(HEALTH(), {}).get("failures"): write(HEALTH(), {"failures": 0, "events": read(HEALTH(), {}).get("events", [])}); save()
+    """After a visit without trouble. A production fault is over only when a film has been finished since: a quiet visit to YouTube proves nothing about it."""
+    h = read(HEALTH(), {})
+    if "roduction" in h.get("last", "") and not any(s.get("ready_at", "") > h["last"][:20] for s in episodes().values()): return
+    if h.get("failures") or h.get("alerted"): write(HEALTH(), {"failures": 0, "events": read(HEALTH(), {}).get("events", [])}); save()
 
 # ---------------------------------------------------------------- fixed hours, Swiss time
 def swiss(t):
@@ -145,7 +148,11 @@ def release(y, pid):
     if w is None: return      # the checks took too long: next hour
     if w: print(f"[publish] {pid} waits {w / 60:.0f} min for its hour", flush=True); time.sleep(w)
     if paused(): print("[publish] suspended by the owner"); return
-    y.set_status(vid, status_of("public")); v = y.video(vid)
+    y.set_status(vid, status_of("public"))
+    for _ in range(12):      # YouTube may go on showing the old state for a while
+        v = y.video(vid)
+        if v["status"]["privacyStatus"] == "public": break
+        time.sleep(10)
     if v["status"]["privacyStatus"] != "public": raise Refused("YouTube kept the video private")
     update(pid, state="published", published_at=stamp()); link = f"https://youtube.com/shorts/{vid}"; print(f"[publish] {pid} is public: {link}", flush=True)
     notify("Vidéos publiées", f"nouvelle vidéo : **{v['snippet']['title']}**\n{link}")
@@ -194,7 +201,7 @@ def lessons(path=None):
 def watchdog():
     """Called often: a studio that has silently produced nothing for days is a persistent error too."""
     E = episodes(); t = [s["ready_at"] for s in E.values() if s.get("ready_at")]
-    if t and not paused() and min(map(age_h, t)) > RULES["alert_after_idle_h"] and not read(HEALTH(), {}).get("alerted"): trouble("Aucune production récente", f"aucun film terminé depuis {min(map(age_h, t)):.0f} h. Dernier problème noté : {read(HEALTH(), {}).get('last', 'aucun')}", True)
+    if t and not paused() and stock() < RULES["min_stock"] and min(map(age_h, t)) > RULES["alert_after_idle_h"] and not read(HEALTH(), {}).get("alerted"): trouble("Aucune production récente", f"aucun film terminé depuis {min(map(age_h, t)):.0f} h. Dernier problème noté : {read(HEALTH(), {}).get('last', 'aucun')}", True)
 
 if __name__ == "__main__":
     cmd = sys.argv[1]

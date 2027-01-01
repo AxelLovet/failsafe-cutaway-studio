@@ -3,5 +3,5 @@
   "blender": "/opt/blender/blender",
   "limits": {"render_stall_s": 600, "render_timeout_s": 18000, "min_free_disk_gb": 2, "stage_timeout_s": 3600},
   "render": {"percent": 67, "samples": 8, "crf": 20, "draft_hold": 3, "trial_samples": 5, "trial_look": {"raytracing": false, "motion_blur": false, "backend": "vulkan"}, "look": {"raytracing": false, "motion_blur": true, "backend": "vulkan"}},
-  "llm": {"effort": {"builder": "medium"}, "providers": ["claude"], "max_wait_s": 1200, "max_calls_per_day": 130, "claude_model": {"default": "sonnet", "builder": "opus", "critic": "opus"}}
+  "llm": {"effort": {"builder": "medium"}, "providers": ["claude"], "max_wait_s": 1200, "max_calls_per_day": 130, "calls_count_from": "2027-01-01T18:30:00Z", "claude_model": {"default": "sonnet", "builder": "opus", "critic": "opus"}}
 }

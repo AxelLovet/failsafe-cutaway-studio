@@ -1,9 +1,9 @@
 {
  "subject": "Space heater tip-over switch",
- "state": "rejected",
+ "state": "working",
  "origin": "auto",
  "created": "2027-01-01 01:15",
- "resumes": 3,
+ "resumes": 0,
  "topic": {
   "subject": "Space heater tip-over switch",
   "mechanism": "A weighted pendulum, or on many modern heaters a spring pin under the base, holds the contacts closed only while the heater stands upright. When the heater tips, the pendulum swings or the pin drops out, the contacts part and the heating element loses power. The vermilion part is the pendulum and its plunger.",
@@ -16,6 +16,6 @@
    "https://patents.google.com/patent/US5007103A"
   ]
  },
- "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "reason": "",
  "updated": "2027-01-01 05:16"
 }

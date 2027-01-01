@@ -1,6 +1,6 @@
 {
  "subject": "Kettle steam switch",
- "state": "refused",
+ "state": "published",
  "origin": "auto",
  "created": "2026-12-28 19:39",
  "resumes": 0,
@@ -23,5 +23,6 @@
  "youtube_id": "ZYzUg_NCZ4o",
  "uploaded_at": "2026-12-28T21:30:47Z",
  "fingerprint": "703473d398b584ea",
- "reason": "YouTube kept the video private"
+ "reason": "",
+ "published_at": "2026-12-29T05:30:01Z"
 }

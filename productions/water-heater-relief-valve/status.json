@@ -1,9 +1,9 @@
 {
  "subject": "Water heater relief valve",
- "state": "rejected",
+ "state": "working",
  "origin": "auto",
  "created": "2027-01-01 17:31",
- "resumes": 3,
+ "resumes": 0,
  "topic": {
   "subject": "Water heater relief valve",
   "mechanism": "A spring holds a disc closed on a port near the top of the tank. Too much pressure lifts the disc, and a temperature probe reaching into the water pushes it open when the water gets too hot. Hot water then leaves through a pipe that runs down towards the floor.",
@@ -16,6 +16,6 @@
    "https://nachi.org/plumbing-tpr-valves-hhenews.htm"
   ]
  },
- "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "reason": "",
  "updated": "2027-01-01 17:51"
 }

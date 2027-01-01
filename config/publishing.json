@@ -13,5 +13,5 @@
   "refill_h": 1.5,
   "max_waiting": 4,
   "alert_after_failures": 3,
-  "alert_after_idle_h": 48
+  "alert_after_idle_h": 12
 }

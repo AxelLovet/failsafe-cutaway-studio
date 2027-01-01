@@ -1,9 +1,9 @@
 {
  "subject": "Rice cooker magnet switch",
- "state": "rejected",
+ "state": "working",
  "origin": "auto",
  "created": "2027-01-01 17:26",
- "resumes": 3,
+ "resumes": 0,
  "topic": {
   "subject": "Rice cooker magnet switch",
   "mechanism": "Pushing the lever raises a magnet on a sliding shaft until it clings to a special metal button under the pot. While water remains, the pot stays near 100 °C and the magnet holds. Once the water is gone the button heats further, loses its pull, and a spring and the shaft's weight drop the lever, cutting the heater. Paint the magnet-and-shaft assembly vermilion.",
@@ -16,6 +16,6 @@
    "https://spectrum.ieee.org/toshiba-rice-cooker"
   ]
  },
- "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "reason": "",
  "updated": "2027-01-01 17:30"
 }
