@@ -1,0 +1,201 @@
+{
+ "id": "car-collapsible-steering-column",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "This Steering Wheel Is Designed to Give Way"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "BUILT TO",
+    "GIVE WAY"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "The wheel facing your chest is built to give way."
+   },
+   "claims": [
+    "c1",
+    "c4"
+   ],
+   "picture": "Extreme close-up: a chunky toy steering wheel fills the frame against dark petrol, lit warm amber. On the very first frame it is already gliding gently away from the camera, with only a thin sliver of vermilion showing behind its hub."
+  },
+  {
+   "id": "slide",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "In a head-on crash, many columns are designed to collapse. Some slide shorter."
+   },
+   "claims": [
+    "c1",
+    "c4"
+   ],
+   "picture": "The dashboard swings open like a doll's house front. Side cutaway: the vermilion shaft is revealed as two nested tubes, and the thinner one slides smoothly into the wider one, shortening the column as the wheel moves toward the dashboard. No car damage or crash imagery."
+  },
+  {
+   "id": "danger",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "A rigid column could be driven back into your chest."
+   },
+   "claims": [
+    "c2",
+    "c1"
+   ],
+   "picture": "Wider room-like cutaway: a big-headed vinyl driver sits calmly behind the wheel. A plain grey solid rod, labelled by shape only, appears as a ghost outline and creeps slowly toward the figure's chest, stopping well short. Everything holds still."
+  },
+  {
+   "id": "bracket",
+   "pad": 0.35,
+   "estimate": 7.17,
+   "vo": {
+    "en": "In one patented design, the column's own bracket lets go, so its top can move away from you."
+   },
+   "claims": [
+    "c3",
+    "c10"
+   ],
+   "picture": "Macro side view under the dashboard: a U-shaped metal bracket with two open slots cradles the jacket around the vermilion column. The bracket's tabs slip out of their slots and the upper column glides forward, away from the driver's side of the frame."
+  },
+  {
+   "id": "strips",
+   "pad": 0.35,
+   "estimate": 8.28,
+   "vo": {
+    "en": "Metal strips around the shaft buckle, soaking up crash energy. All this collapsing is meant to spare your head and chest."
+   },
+   "claims": [
+    "c5",
+    "c6",
+    "c1"
+   ],
+   "picture": "Close cutaway of the cylindrical jacket around the vermilion shaft. Its wall is cut by long slots into a ring of flat silver strips, each slightly kinked in the middle. As the jacket shortens, the strips fold outward evenly, like a paper lantern, while an amber glow travels into the bends and fades."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Daimler engineer Béla Barényi patented a safety steering shaft in nineteen sixty-three."
+   },
+   "claims": [
+    "c7",
+    "c9"
+   ],
+   "picture": "A big-headed toy engineer in a cream work coat stands at a tilted drawing board under a warm amber desk lamp. Beside the board, a small vermilion shaft model rests on a stand. The engineer draws one long line, then presses a round cream patent stamp onto the sheet."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.94,
+   "vo": {
+    "en": "So in a head-on crash, that hard wheel has somewhere to go."
+   },
+   "claims": [
+    "c1",
+    "c4"
+   ],
+   "picture": "Behind the vinyl driver, looking at the wheel. The camera pushes in past the figure's shoulder while the dashboard front closes, leaving a small window on the vermilion column. It ends on the same extreme close-up of the wheel as the first frame, just starting to glide."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "Steering columns are designed to collapse in a frontal collision, reducing potential head and chest injuries to the driver.",
+   "sources": [
+    "https://www.everycrsreport.com/reports/R44800.html"
+   ],
+   "quote": "Steering columns are designed to collapse in a frontal collision, reducing the potential head and chest injuries to the driver.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "A US standard limits how far the steering column can be displaced rearward in a frontal crash.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-2025-05-30/html/2025-09738.htm"
+   ],
+   "quote": "limit the rearward displacement of the steering column in a frontal crash.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "In one patented design, the bracket readily disengages from the wall it is mounted to.",
+   "sources": [
+    "https://patents.google.com/patent/US3373630A/en"
+   ],
+   "quote": "the bracket 54 readily disengageable from wall portion 24",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "In that design, the steering shaft telescopes during the displacement.",
+   "sources": [
+    "https://patents.google.com/patent/US3373630A/en"
+   ],
+   "quote": "such displacement of course being accompanied by telescoping of steering shaft subassembly 32.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "In that design, strips yield under impact and absorb energy.",
+   "sources": [
+    "https://patents.google.com/patent/US3373630A/en"
+   ],
+   "quote": "When impact loaded to yield, the strips 62 are operative to absorb energy of the impact",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "A preformed offset in the strips makes them buckle predictably.",
+   "sources": [
+    "https://patents.google.com/patent/US3373630A/en"
+   ],
+   "quote": "preformed radial offset of strips 62 provides for predictable buckling thereof",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "Béla Barényi patented the safety steering shaft in 1963, and it debuted in the Mercedes-Benz W 123.",
+   "sources": [
+    "https://www.automotiveworld.com/news-releases/75-years-protection-occupants-road-users-mercedes-benz-innovation-tradition/"
+   ],
+   "quote": "patented by Béla Barényi in 1963 debuts in the Mercedes-Benz W 123",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "Engineer Béla Barényi worked for Daimler from 1939 to 1974.",
+   "sources": [
+    "https://www.automotiveworld.com/news-releases/75-years-protection-occupants-road-users-mercedes-benz-innovation-tradition/"
+   ],
+   "quote": "Visionary engineer Béla Barényi (1907-1997) worked for Daimler from 1939 to 1974.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "In that design, the upper portion of the column jacket can be displaced forward.",
+   "sources": [
+    "https://patents.google.com/patent/US3373630A/en"
+   ],
+   "quote": "operative to allow forward axial displacement of the upper portion of the jacket 42",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}
