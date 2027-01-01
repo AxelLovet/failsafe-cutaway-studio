@@ -1,9 +1,9 @@
 {
  "subject": "Car collapsible steering column",
- "state": "working",
+ "state": "rejected",
  "origin": "auto",
  "created": "2026-12-31 22:41",
- "resumes": 0,
+ "resumes": 3,
  "topic": {
   "subject": "Car collapsible steering column",
   "mechanism": "The steering shaft is two tubes, one sliding inside the other, held in a bracket with slots. In a hard frontal hit the bracket lets go, the column shortens, and metal strips in the surrounding jacket buckle to soak up the force. Build it from nested boxes and cylinders, a release bracket, fold-up strips and a big-headed driver figure.",
@@ -16,6 +16,7 @@
    "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/812069"
   ]
  },
- "step": "scenes",
- "updated": "2027-01-01 00:18"
+ "step": "film",
+ "updated": "2027-01-01 00:45",
+ "reason": "failed 3 times: RuntimeError: car-collapsible-steering-column/sound/en: open() got an unexpected keyword argument 'metadata_errors'"
 }
