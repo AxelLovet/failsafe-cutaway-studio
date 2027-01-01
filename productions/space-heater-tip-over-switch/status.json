@@ -1,6 +1,6 @@
 {
  "subject": "Space heater tip-over switch",
- "state": "working",
+ "state": "ready",
  "origin": "auto",
  "created": "2027-01-01 01:15",
  "resumes": 0,
@@ -17,6 +17,8 @@
   ]
  },
  "reason": "",
- "updated": "2027-01-01 20:41",
- "step": "final"
+ "updated": "2027-01-01 21:17",
+ "step": "done",
+ "ready_at": "2027-01-01T21:17:51Z",
+ "film": "53190633191"
 }
