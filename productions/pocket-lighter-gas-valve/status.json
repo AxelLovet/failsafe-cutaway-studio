@@ -1,0 +1,21 @@
+{
+ "subject": "Pocket lighter gas valve",
+ "state": "rejected",
+ "origin": "auto",
+ "created": "2027-01-01 05:22",
+ "resumes": 3,
+ "topic": {
+  "subject": "Pocket lighter gas valve",
+  "mechanism": "A spring pushes one end of a small lever so the other end presses a rubber seal onto the gas nozzle. The thumb button lifts the seal, and letting go snaps it shut, so the flame starves. Red part: the sealing lever and its spring. Show only the valve, not the child-resistant guard.",
+  "danger": "A flame that stays lit after the lighter is dropped or put down can set fire to a table, a bag or clothing.",
+  "true_story": "Henri Pingeot patented a butane lighter in France in 1936, and Marcel Quercia's acquisition of the patent led to the Flaminaire table lighter of 1947 (Wikipedia). This is the history of the butane lighter, not of the self-closing valve in particular.",
+  "why_it_works_on_screen": "Almost everyone knows it from one close-up, and it is named in one word. The hook can be 'Lift your thumb. What kills the flame?' It is a tiny see-saw and spring that reads clearly as a giant doll's house. It is close in subject to the gas stove valve, your film with the highest share staying past the first moment. Check before scripting: the valve action comes from a manufacturer page, and the patent was seen only as a search summary.",
+  "source_urls": [
+   "https://www.cricketlighters.com/spark-news/the-mechanics-of-flame-understanding-flint-and-electronic-lighters",
+   "https://patents.google.com/patent/US6186774B1/en",
+   "https://en.wikipedia.org/wiki/Lighter"
+  ]
+ },
+ "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "updated": "2027-01-01 05:25"
+}

@@ -1,0 +1,19 @@
+{
+ "subject": "Filing cabinet drawer interlock",
+ "state": "working",
+ "origin": "auto",
+ "created": "2027-01-01 05:34",
+ "resumes": 0,
+ "topic": {
+  "subject": "Filing cabinet drawer interlock",
+  "mechanism": "A vertical linkage runs beside the drawers. Opening one drawer pushes a pin or slider that shifts the linkage, which drops blockers in front of all the other drawers. Closing the drawer resets it. Show the linkage and blockers as rigid bars, with the moving blocker in vermilion. Designs vary between makers, so the model should be presented as one typical version.",
+  "danger": "Two heavy drawers pulled out together can drag the whole cabinet forward onto the person, or onto a child.",
+  "true_story": "Related, but about clothing dressers rather than filing cabinets: the US STURDY Act, signed in December 2022, led to a mandatory tip-over rule in 2023. Interlocks are one way a maker can help a unit pass. Keep that distinction in any narration.",
+  "why_it_works_on_screen": "Close-up: a hand tugs the second drawer and it will not move. Counter-intuitive fact: the drawer isn't stuck or locked with a key; the other open drawer is holding it shut. It is all rigid parts, cut open like a doll's house, with a familiar home or office object like our stronger films.",
+  "source_urls": [
+   "https://patents.google.com/patent/US7823992B2/en",
+   "https://patents.google.com/patent/US3941441A/en",
+   "https://www.anchorit.gov/"
+  ]
+ }
+}

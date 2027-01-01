@@ -1,0 +1,20 @@
+{
+ "subject": "Blender lid safety switch",
+ "state": "rejected",
+ "origin": "auto",
+ "created": "2027-01-01 05:29",
+ "resumes": 3,
+ "topic": {
+  "subject": "Blender lid safety switch",
+  "mechanism": "A projection on the lid presses a spring-loaded plunger in a hollow stalk beside the jug. The plunger bends a leaf spring that closes the motor switch. Lift the lid and the spring pushes the plunger back up, so the motor gets no power. This is the design in the Dualit patent; other blenders sense the jar instead. The vermilion part is the plunger.",
+  "danger": "Blades spinning in an open jug while a hand or spoon reaches in.",
+  "true_story": "",
+  "why_it_works_on_screen": "A blender blade seen from above is recognised at once and feels dangerous immediately. The surprise is that the lid, not just the button, completes the machine. Plunger, spring and switch are simple rigid parts. It is a kitchen object like our best performer. It is related to the microwave door switches in principle, but the object and the long push-rod path differ.",
+  "source_urls": [
+   "https://patents.google.com/patent/US6513966",
+   "https://www.usa.philips.com/c-t/XC000013238/my-philips-blender-is-not-working"
+  ]
+ },
+ "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "updated": "2027-01-01 05:33"
+}

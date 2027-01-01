@@ -1,0 +1,21 @@
+{
+ "subject": "Jam jar lid button",
+ "state": "rejected",
+ "origin": "auto",
+ "created": "2027-01-01 05:27",
+ "resumes": 3,
+ "topic": {
+  "subject": "Jam jar lid button",
+  "mechanism": "A shallow metal dome in the middle of the lid. The vacuum inside the sealed jar holds it down. When the seal breaks, air gets in and the dome springs back up with a click. Build it as a rigid disc with two snap positions on a lever or spring, with air drawn as small toy balls pushing on it. The disc and its click are VERMILION.",
+  "danger": "A jar that has already lost its seal can be spoiled or tampered with while looking perfectly normal.",
+  "true_story": "Carl Schoonmaker filed a patent (US2040798A) in 1936 for a 'telltale' dome closure for home canners, described as a forerunner of the modern button. This date and patent number come from a Tedium history article; I did not open the patent itself.",
+  "why_it_works_on_screen": "Best bet. Like the pill cap and gas stove films, it is a kitchen object that everyone has touched. Opening: a thumb-sized button in extreme close-up, then CLICK. Counter-intuitive fact: the click you hear is the sign that nothing got in before you. Nothing holds the button down except the air pushing from outside. Keep the claim to 'the seal held', not 'the food is safe'. The one flexing part is a small metal snap, so animate it as two rigid positions. The USDA page refused my fetch tool (403); its wording was seen only in search results.",
+  "source_urls": [
+   "https://patents.google.com/patent/US5016769A",
+   "https://www.fsis.usda.gov/sites/default/files/media_file/2021-10/17-Closures-for-Glass-Containers-Student-Handout.pdf",
+   "https://tedium.co/2023/07/19/tamper-evident-jar-safety-button-history/"
+  ]
+ },
+ "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "updated": "2027-01-01 05:28"
+}

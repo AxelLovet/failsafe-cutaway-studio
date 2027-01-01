@@ -1,0 +1,220 @@
+{
+ "id": "pocket-lighter-gas-valve",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Lift Your Thumb. What Kills the Lighter Flame?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "LIFT YOUR",
+    "THUMB"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "Lift your thumb. What kills your lighter's flame?"
+   },
+   "claims": [
+    "k1"
+   ],
+   "picture": "Extreme macro of one toy-like pocket lighter filling the frame, flame already burning, a vinyl thumb pressing the button. On the first frame the thumb is already starting to lift; the amber flame shrinks and vanishes against dark petrol."
+  },
+  {
+   "id": "seesaw",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "A tiny red see-saw, pushed by a spring."
+   },
+   "claims": [
+    "k1",
+    "k2"
+   ],
+   "picture": "The lighter's front wall swings open like a doll's house. Inside, a big vermilion lever rocks on a pivot, with a vermilion coil spring under its button end. The spring flexes and the see-saw tips."
+  },
+  {
+   "id": "press",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "Press down, and the far end lifts a seal. Gas escapes."
+   },
+   "claims": [
+    "k3",
+    "k4"
+   ],
+   "picture": "Macro cutaway. A vinyl thumb pushes the button end down, squeezing the red spring. The far end of the red lever rises, carrying a small dark rubber seal off the nozzle. Pale gas puffs upward and a spark lights it."
+  },
+  {
+   "id": "shut",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Let go. The spring snaps the seal shut, and the flame starves."
+   },
+   "claims": [
+    "k2",
+    "k5",
+    "k6"
+   ],
+   "picture": "Same cutaway in slow motion. The thumb leaves, the red spring extends, the lever tips back, and its far end presses the seal flat on the nozzle. The gas stream is cut and the flame thins to nothing."
+  },
+  {
+   "id": "lid",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Some lighters, fueled by naphtha, keep burning until you close the lid."
+   },
+   "claims": [
+    "k7"
+   ],
+   "picture": "Wider view of a toy room table. A boxy flip-top lighter with no red parts stands with a steady flame while the vinyl figure's hand moves away. The hand returns and flips the lid shut."
+  },
+  {
+   "id": "recall",
+   "pad": 0.35,
+   "estimate": 6.06,
+   "vo": {
+    "en": "And lighters can fail to go out. One recall reported a woman's clothing catching fire."
+   },
+   "claims": [
+    "k8",
+    "k9"
+   ],
+   "picture": "Restrained, no person burning. A big-headed vinyl figure's jacket hangs on a chair, with a small scorched patch and a thin wisp of smoke. A plain lighter lies beside it on the table. The camera pulls slowly back."
+  },
+  {
+   "id": "paris",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "The butane lighter itself? Henri Pingeot patented it in France in nineteen thirty-six."
+   },
+   "claims": [
+    "k10"
+   ],
+   "picture": "A warm toy workshop. A vinyl inventor with a big head holds up an early boxy lighter over a drawing of a lighter, with a small map shape of France on the wall. The lamp glows amber."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 5.69,
+   "vo": {
+    "en": "So each time, check it's out, because that little red see-saw has to close."
+   },
+   "claims": [
+    "k5",
+    "k8"
+   ],
+   "picture": "Back to the extreme macro of the first shot, front wall open. The vinyl thumb presses, the flame burns, and the red lever waits tilted. The thumb begins to lift, matching the opening frame."
+  }
+ ],
+ "claims": {
+  "k1": {
+   "text": "Cricket lighters use a spring-loaded lever that closes the valve when the button is released.",
+   "sources": [
+    "https://www.cricketlighters.com/spark-news/the-mechanics-of-flame-understanding-flint-and-electronic-lighters"
+   ],
+   "quote": "Cricket lighters use a spring-loaded lever system that automatically closes the valve when the pushbutton is released.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "k2": {
+   "text": "On release, the spring under the lever pushes the lever upward.",
+   "sources": [
+    "https://www.cricketlighters.com/spark-news/the-mechanics-of-flame-understanding-flint-and-electronic-lighters"
+   ],
+   "quote": "the lever spring underneath pushes the lever upward.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "k3": {
+   "text": "Working the lever opens the valve and releases butane gas.",
+   "sources": [
+    "https://www.cricketlighters.com/spark-news/the-mechanics-of-flame-understanding-flint-and-electronic-lighters"
+   ],
+   "quote": "activating the lever consecutively which opens the valve and releases butane gas.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "k4": {
+   "text": "The opposite end of the lever acts on a rubber seal inside the burner.",
+   "sources": [
+    "https://www.cricketlighters.com/spark-news/the-mechanics-of-flame-understanding-flint-and-electronic-lighters"
+   ],
+   "quote": "causing the opposite end of the lever to press downward on the rubber seal inside the burner,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "k5": {
+   "text": "The spring closes the valve, stopping the gas and putting out the flame.",
+   "sources": [
+    "https://www.cricketlighters.com/spark-news/the-mechanics-of-flame-understanding-flint-and-electronic-lighters"
+   ],
+   "quote": "the spring will close the valve, which will stop the gas flow and extinguish the flame,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "k6": {
+   "text": "The gas flow stops immediately after use.",
+   "sources": [
+    "https://www.cricketlighters.com/spark-news/the-mechanics-of-flame-understanding-flint-and-electronic-lighters"
+   ],
+   "quote": "As a result, the gas flow stops immediately after use, ensuring both safety and fuel efficiency.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "k7": {
+   "text": "A naphtha lighter's flame continues until the top is closed; a butane lighter's until the valve is released.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lighter"
+   ],
+   "quote": "continues until either the top is closed (naphtha type) or the valve is released (butane type).",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "k8": {
+   "text": "Some recalled lighters could fail to extinguish, presenting fire and burn hazards.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2000/cpsc-halpern-import-co-announce-recall-of-cigarette-lighters"
+   ],
+   "quote": "These lighters can burn with a high flame and can fail to extinguish, presenting fire and burn hazards.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "k9": {
+   "text": "In the 2000 recall, one report told of a woman burned when a lighter failed to extinguish and ignited her clothing.",
+   "sources": [
+    "https://www.cpsc.gov/Recalls/2000/cpsc-halpern-import-co-announce-recall-of-cigarette-lighters"
+   ],
+   "quote": "received one report of a woman who received second degree burns on her chest when the lighter failed to extinguish and ignited her clothing.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "k10": {
+   "text": "Henri Pingeot invented and patented the butane lighter in France in 1936.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lighter"
+   ],
+   "quote": "The butane lighter was invented and patented in France in 1936 by Henri Pingeot,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

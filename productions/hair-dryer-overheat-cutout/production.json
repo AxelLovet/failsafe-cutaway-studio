@@ -1,0 +1,230 @@
+{
+ "id": "hair-dryer-overheat-cutout",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Your Hair Dryer Quit Mid-Use? It May Be Protecting You"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "DRYER QUIT?",
+    "MAYBE GOOD"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Your hair dryer just quit? It may be protecting you."
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "Extreme close-up of the dryer's round rear grille filling the frame, clogged with a mat of grey-beige fluff and a few hairs. On the first frame the fan behind it is already spinning and fluff is being sucked tighter against the slots. Warm amber light glows through the gaps, then goes dark on 'quit' as the fan slows. Dark petrol surroundings."
+  },
+  {
+   "id": "leaf",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "A tiny bending leaf inside can cut the heat."
+   },
+   "claims": [
+    "c4"
+   ],
+   "picture": "The dryer splits open like a doll's house: a fan, a wire coil on a pale holder, and beside the coil one small vermilion metal leaf with two contacts. The camera dives straight to the leaf, which flexes; the contacts part and the coil's amber glow fades."
+  },
+  {
+   "id": "fluff",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "Fluff on the back grille chokes the air, so the coil overheats."
+   },
+   "claims": [
+    "c3",
+    "c8",
+    "c9"
+   ],
+   "picture": "Side cutaway with a big-headed vinyl figure holding the open dryer beside their hair. Soft white air beads stream in at the rear, then pile up against the fluff and thin to a trickle. The coil brightens from soft amber to fierce yellow-orange, with heat ripples around it. The vermilion leaf sits next to it, contacts closed."
+  },
+  {
+   "id": "bend",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "That leaf is two metals that swell differently, so heat bends it."
+   },
+   "claims": [
+    "c5",
+    "c10"
+   ],
+   "picture": "Macro of the vermilion leaf, seen edge-on as two bonded layers in two shades of vermilion. Amber heat ripples wash over it. One layer stretches slightly longer than the other, shown by small tick marks sliding apart, and the leaf curls away from its fixed contact, still touching at the tip."
+  },
+  {
+   "id": "snap",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "Its contacts part, cutting power to the coil."
+   },
+   "claims": [
+    "c4",
+    "c6"
+   ],
+   "picture": "The same macro: the two contacts jump apart with a clear gap. A bead of light travelling along the wire stops dead at the gap. The camera pulls back as the coil beyond it dims from yellow to dull brown."
+  },
+  {
+   "id": "cool",
+   "pad": 0.35,
+   "estimate": 3.09,
+   "vo": {
+    "en": "Once it cools, it usually closes again."
+   },
+   "claims": [
+    "c6"
+   ],
+   "picture": "The coil is dark and the heat ripples drift away. The vermilion leaf slowly straightens until its contacts touch again with a tiny amber spark of light. A small wall clock in the background sweeps its hand to show minutes passing."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 6.06,
+   "vo": {
+    "en": "In eighteen eighty-eight, French stylist Alexandre Godefroy's seated dryer hooked onto a gas stove's chimney."
+   },
+   "claims": [
+    "c11",
+    "c12"
+   ],
+   "picture": "Wide warm view of a toy-like old salon. A big-headed vinyl stylist stands beside a seated client wearing a large domed bonnet. A fat pipe runs from the bonnet to the chimney pipe of a squat black gas stove. Soft puffs of warm air travel along the pipe into the bonnet. No vermilion anywhere, since this early machine has no saving part shown."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 6.43,
+   "vo": {
+    "en": "So unplug it, clear the fluff, and let it cool. That quit may have protected you."
+   },
+   "claims": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "picture": "The figure pulls the plug from the wall, then peels the fluff mat off the rear grille in one piece. Through the clean slots the vermilion leaf glows softly. The camera pushes in until the round grille fills the frame, matching the opening view."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "A hair dryer with overheating protection turns off automatically if it overheats.",
+   "sources": [
+    "https://www.manualslib.com/manual/177246/Philips-Hp4872.html?page=2"
+   ],
+   "quote": "If the appliance overheats, it will automatically turn OFF.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "After cooling for a few minutes the appliance can be used again.",
+   "sources": [
+    "https://www.manualslib.com/manual/177246/Philips-Hp4872.html?page=2"
+   ],
+   "quote": "After cooling down for a few minutes, the appliance can be used again.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "Before reuse, check the grilles for blockage by hair or fuzz.",
+   "sources": [
+    "https://www.manualslib.com/manual/177246/Philips-Hp4872.html?page=2"
+   ],
+   "quote": "Before reusing, check the intake and outtake grills for possible blockage by hair, fuzz, etc.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "Hair dryers conventionally include a thermal cutout, such as a bimetallic one, to disable power.",
+   "sources": [
+    "https://patents.google.com/patent/US10849400B2/en"
+   ],
+   "quote": "Conventionally, hair dryers include a thermal cutout (such as a bimetallic thermal cutout) to disable power in the",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "A bimetallic strip bends one way when heated.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bimetallic_strip"
+   ],
+   "quote": "bend one way if heated, and in the opposite direction if cooled below its initial temperature",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "A thermal switch opens at a high temperature and re-closes when the temperature drops.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thermal_cutoff"
+   ],
+   "quote": "normally opens at a high temperature (often with a faint \"plink\" sound) and re-closes when the temperature drops",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "A safety thermostat in series with a dryer's heater prevents dangerous overheating.",
+   "sources": [
+    "https://patents.google.com/patent/US3584632"
+   ],
+   "quote": "A safety thermostat 75 is also connected in series with the heater 70 to prevent dangerous overheating",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "The protection covers the case where the air flow is plugged.",
+   "sources": [
+    "https://patents.google.com/patent/US3584632"
+   ],
+   "quote": "in the event that the flow of air was plugged or in the event that the motor",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "The strip is two different metals that expand at different rates when heated.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bimetallic_strip"
+   ],
+   "quote": "The strip consists of two strips of different metals which expand at different rates as they are heated",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "French stylist Alexandre Godefroy invented a hair dryer in 1888.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hair_dryer"
+   ],
+   "quote": "In 1888 the first hair dryer was invented by French stylist Alexandre Godefroy.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "It was a large seated dryer with a bonnet attached to a gas stove's chimney pipe.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hair_dryer"
+   ],
+   "quote": "His invention was a large, seated version that consisted of a bonnet that attached to the chimney pipe of a gas stove.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

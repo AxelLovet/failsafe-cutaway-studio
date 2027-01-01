@@ -1,0 +1,22 @@
+{
+ "subject": "Hair dryer overheat cutout",
+ "state": "rejected",
+ "origin": "auto",
+ "created": "2027-01-01 05:18",
+ "resumes": 3,
+ "topic": {
+  "subject": "Hair dryer overheat cutout",
+  "mechanism": "A small bimetal piece sits beside the heating coil. If the air stops, heat makes it bend or snap, which opens the contacts and cuts power to the coil. When it cools, it closes again. Build: fan, coil, blocked intake grille, one vermilion bimetal leaf with two contacts. Opening close-up: the round rear grille clogged with fluff. Check before scripting: the thermal fuse, where fitted, is a separate one-time part; keep the film to one idea.",
+  "danger": "A blocked intake lets the coil overheat in your hand, next to your hair.",
+  "true_story": "Alexandre Godefroy built an early salon hair dryer in France in 1888. This is the history of the dryer, not of the cutout; no inventor of the dryer cutout was found.",
+  "why_it_works_on_screen": "Almost everyone knows the shape at once, and many have had one cut out mid-use without knowing why. The counter-intuitive turn: a dryer that suddenly stops may be working correctly. One bending leaf gives a clear payoff, in the same home-object family as the stronger films (stove, socket). Source caveat: the Wikipedia strip page explains the principle but does not mention hair dryers; the patent covers that use.",
+  "source_urls": [
+   "https://patents.google.com/patent/US10849400B2/en",
+   "https://en.wikipedia.org/wiki/Bimetallic_strip",
+   "https://en.wikipedia.org/wiki/Hair_dryer",
+   "https://patents.google.com/patent/US3584632"
+  ]
+ },
+ "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "updated": "2027-01-01 05:21"
+}

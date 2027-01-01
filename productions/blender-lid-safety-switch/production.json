@@ -1,0 +1,216 @@
+{
+ "id": "blender-lid-safety-switch",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Your Blender's Lid May Be Half of the On Switch"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "NO LID?",
+    "NO SPIN"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "Your blender's blades are waiting for the lid."
+   },
+   "claims": [
+    "c_open",
+    "c_arm"
+   ],
+   "picture": "Extreme top-down close-up into an open glass jug: four steel blades fill the frame. On the first frame a big-headed toy figure's spoon is already dipping toward them and a finger is landing on the button at the frame edge. The blades twitch not at all. Amber light glints on the steel against dark petrol."
+  },
+  {
+   "id": "still",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "In this design, bump the button with it off. Nothing spins."
+   },
+   "claims": [
+    "c_open",
+    "c_speed"
+   ],
+   "picture": "Side view of the whole blender on a counter, lid lying beside it. The figure's elbow bumps the big button, which sinks and clicks. A cutaway in the base shows the motor perfectly still, with a visible gap in its wire. The spoon in the jug rests beside motionless blades."
+  },
+  {
+   "id": "post",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "A hollow post beside the jug hides a red plunger."
+   },
+   "claims": [
+    "c_post",
+    "c_plunger"
+   ],
+   "picture": "The camera slides to a slim upright post on the base, reaching just past the jug rim. Its front wall swings open like a doll's house door, revealing a vermilion plunger with a flat closed top, standing high above a thin metal strip."
+  },
+  {
+   "id": "press",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Seat the lid, and its arm pushes that plunger down."
+   },
+   "claims": [
+    "c_arm",
+    "c_plunger"
+   ],
+   "picture": "Room view pulling into the post: the figure lowers the lid onto the jug with both mitten hands. A short arm on the lid's side points downward, enters the top of the post and drives the vermilion plunger down."
+  },
+  {
+   "id": "leaf",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "That bends a leaf spring, closing a switch. Now the button works."
+   },
+   "claims": [
+    "c_leaf",
+    "c_plunger",
+    "c_speed",
+    "c_open"
+   ],
+   "picture": "Macro cutaway: the vermilion plunger's lower end shoves a thin flat metal strip sideways until two contact dots touch. An amber glow runs along the wire to the motor. The figure presses the button and the blades whirl safely under the closed lid."
+  },
+  {
+   "id": "lift",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "Lift the lid. Another spring raises the plunger, and the motor's power stops."
+   },
+   "claims": [
+    "c_return",
+    "c_open"
+   ],
+   "picture": "Same macro cutaway, slightly wider: the lid arm rises out of the post, a small coil spring pushes the vermilion plunger up, the flat strip springs back, the contacts part and the amber glow in the wire goes dark. In the jug above, the blades wind down to still."
+  },
+  {
+   "id": "jug",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "Why not just check for the jug? It could still be wide open."
+   },
+   "claims": [
+    "c_danger"
+   ],
+   "picture": "Wide view: the jug clunks onto the base and a green-free amber tick lamp shows it is seated. The camera rises to look straight down the completely open top at the blades, while the figure's hand with a spoon hovers above and stops."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 6.43,
+   "vo": {
+    "en": "So in this design, that lid isn't just for splashes. It's half of the on switch."
+   },
+   "claims": [
+    "c_arm",
+    "c_speed",
+    "c_open",
+    "c_locked"
+   ],
+   "picture": "The figure sets the lid on; smoothie splashes against its underside. The lid turns see-through along its arm, the vermilion plunger sinks, and the button lights amber, two halves of one circuit. The camera dives through the lid toward the blades, matching the first frame."
+  }
+ ],
+ "claims": {
+  "c_open": {
+   "text": "In this design the switch is normally open, so the motor is disabled because it gets no power.",
+   "sources": [
+    "https://patents.google.com/patent/US6513966"
+   ],
+   "quote": "normally in an open condition so that the motor is disabled since it does not receive power",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c_arm": {
+   "text": "The lid has an arm with a downward switch-operating projection.",
+   "sources": [
+    "https://patents.google.com/patent/US6513966"
+   ],
+   "quote": "The lid includes an arm having a downwardly extending switch operating projection",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c_post": {
+   "text": "The base has a hollow upright projection at one side.",
+   "sources": [
+    "https://patents.google.com/patent/US6513966"
+   ],
+   "quote": "The base unit includes a hollow upstanding projection at one side.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c_plunger": {
+   "text": "The lid's projection engages a plunger and presses it to move the interlock switch.",
+   "sources": [
+    "https://patents.google.com/patent/US6513966"
+   ],
+   "quote": "the projection engages a plunger and presses it into a position in which the interlock switch is moved",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c_leaf": {
+   "text": "The interlock switch has an arm that is a flexible leaf spring.",
+   "sources": [
+    "https://patents.google.com/patent/US6513966"
+   ],
+   "quote": "wherein the interlock switch means has a switch arm which comprises a flexible leaf spring",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c_speed": {
+   "text": "The base also has a separate on, off and speed control switch.",
+   "sources": [
+    "https://patents.google.com/patent/US6513966"
+   ],
+   "quote": "Base unit 13 also includes an on/off/speed control switch",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c_return": {
+   "text": "An internal spring biases the actuator upward, away from the spring arm.",
+   "sources": [
+    "https://patents.google.com/patent/US6513966"
+   ],
+   "quote": "is biased upwardly, away from the spring arm",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c_danger": {
+   "text": "There is a potential danger if the blades can turn while the top of the container is fully open.",
+   "sources": [
+    "https://patents.google.com/patent/US6513966"
+   ],
+   "quote": "There is a potential danger if the blades can be rotated when the top of the container is fully open",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c_locked": {
+   "text": "On another maker's kitchen machine, the attachment and lid must be locked in place before it will operate.",
+   "sources": [
+    "https://www.kenwoodworld.com/en-gb/faqs/MultiPro-OneTouch%E2%84%A2:-What-are-the-built-in-safety-features-of-the-appliance/a/584176"
+   ],
+   "quote": "The attachment and lid need to be locked in place for the machine to operate.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}
