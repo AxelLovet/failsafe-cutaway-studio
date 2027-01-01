@@ -1,0 +1,19 @@
+{
+ "subject": "Car headrest whiplash lever",
+ "state": "working",
+ "origin": "auto",
+ "created": "2027-01-01 14:00",
+ "resumes": 0,
+ "topic": {
+  "subject": "Car headrest whiplash lever",
+  "mechanism": "In Saab's Active Head Restraint, a plate inside the seatback is linked to the headrest. In a rear impact the driver's own back presses the plate, and the lever swings the headrest up and forward to meet the head. Vermilion: plate and linkage as one part.",
+  "danger": "The car is hit from behind, the body is shoved forward and the head lags, stretching the neck. Show it as a slow, gentle toy motion.",
+  "true_story": "Saab introduced its Active Head Restraint in 1997, on the 9-5.",
+  "why_it_works_on_screen": "Everyone has sat in front of a headrest. The counter-intuitive beat: your back moving backwards sends the headrest forwards, with no motor or electronics. It is a pure lever in a cutaway seat and needs no straps. Say 'some cars', because most headrests don't move. Research also found it does not protect every body size equally, so avoid absolute claims.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Saab_Active_Head_Restraints",
+   "https://research.chalmers.se/publication/553954/file/553954_Fulltext.pdf",
+   "https://saemobilus.sae.org/papers/saab-active-head-restraint-sahr-seat-design-reduce-risk-neck-injuries-rear-impacts-980297"
+  ]
+ }
+}

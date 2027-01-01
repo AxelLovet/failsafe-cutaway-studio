@@ -1,0 +1,21 @@
+{
+ "subject": "Supermarket sliding door breakout",
+ "state": "rejected",
+ "origin": "auto",
+ "created": "2027-01-01 13:50",
+ "resumes": 3,
+ "topic": {
+  "subject": "Supermarket sliding door breakout",
+  "mechanism": "On many automatic sliding doors, each panel hangs from its carriage on a hinge and is held in line by a spring-loaded catch. A hard push from inside releases the catch, and the sliding door swings outward like an ordinary door, wherever it is along its track. Build it as panels, a top rail, rollers, hinges and one ball catch. Vermilion: the catch.",
+  "danger": "The power is off or the motor has stopped, and a crowd is pressing to get out through a door that will not slide.",
+  "true_story": "Dee Horton and Lew Hewitt are credited with inventing the automatic sliding door in 1954, after wind in Corpus Christi, Texas made swing doors hard to use. This is the story of the sliding door itself, not of the breakout catch.",
+  "why_it_works_on_screen": "Everyone has walked through one, and the reveal that a sliding door can also swing is visual and surprising in one shot. The crowd can be calm toy figures. Say 'many' sliding doors, since codes allow exceptions. It is a relative of the published revolving door film, so open on the sliding motion to keep them distinct.",
+  "source_urls": [
+   "https://idighardware.com/2025/01/decoded-automatic-sliding-doors/",
+   "https://www.dormakaba.com/us-en/offering/products/entrance-systems/automatic-sliding-doors-icu-doors/esa300--do_1849",
+   "https://en.wikipedia.org/wiki/Automatic_door"
+  ]
+ },
+ "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "updated": "2027-01-01 13:58"
+}

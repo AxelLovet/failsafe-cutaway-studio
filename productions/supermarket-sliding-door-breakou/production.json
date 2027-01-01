@@ -1,0 +1,260 @@
+{
+ "id": "supermarket-sliding-door-breakou",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Many Sliding Doors Have a Second Way to Open"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "IT SLIDES",
+    "IT SWINGS"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.09,
+   "vo": {
+    "en": "Many supermarket sliding doors can also swing."
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "Extreme close-up of one glass sliding panel's top corner filling the frame, already gliding sideways on the first frame. A hand pushes the glass, the big vermilion ball catch at the top snaps free, and the same panel swings toward the viewer like an ordinary door. Amber light inside, dark petrol around."
+  },
+  {
+   "id": "catch",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "In one design, a red spring ball up top holds the panel in line."
+   },
+   "claims": [
+    "c2",
+    "c3"
+   ],
+   "picture": "Macro cutaway of the top rail opened like a doll's house: grey rollers carry a carriage, and below it a vermilion ball on a coiled vermilion spring sits snugly in a notch between carriage and panel. The panel slides a little, and the ball stays seated."
+  },
+  {
+   "id": "push",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "Push hard from inside, and it pops out of its notch."
+   },
+   "claims": [
+    "c4",
+    "c8"
+   ],
+   "picture": "Same macro, side view: a big-headed toy figure's mitten hand, seen through the glass, presses the panel from inside. The spring squashes and the vermilion ball rolls out of the notch."
+  },
+  {
+   "id": "pivot",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "Freed, the panel swings outward on its hinge."
+   },
+   "claims": [
+    "c5",
+    "c6"
+   ],
+   "picture": "View from high above: the panel turns around a plain metal hinge pin at one edge, under its carriage, and sweeps outward in a smooth arc. The vermilion ball stays behind on the panel top, clear of the notch."
+  },
+  {
+   "id": "track",
+   "pad": 0.35,
+   "estimate": 2.35,
+   "vo": {
+    "en": "Even halfway along its track."
+   },
+   "claims": [
+    "c7"
+   ],
+   "picture": "Wide front view of the whole doorway with its long top rail. The panel slides to the middle of the track, stops, and swings out from there, with a small vermilion catch visible at its top."
+  },
+  {
+   "id": "power",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "If the power dies, you aren't waiting on a motor."
+   },
+   "claims": [
+    "c9",
+    "c1"
+   ],
+   "picture": "Room view: the store lights and the motor's small lamp go dark. A calm group of toy shoppers at the still door pushes together; vermilion catches click free, both panels swing out, and the figures walk calmly into warm evening light."
+  },
+  {
+   "id": "wind",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "In the mid nineteen fifties, wind in Corpus Christi, Texas, troubled swing doors."
+   },
+   "claims": [
+    "c10",
+    "c11"
+   ],
+   "picture": "Miniature Texas storefront with a bending toy palm tree and a small calendar block from the nineteen fifties. Gusts whip a swinging door back and forth while a big-headed figure struggles to hold it."
+  },
+  {
+   "id": "invent",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "Lew Hewitt and Dee Horton set out to build sliding ones."
+   },
+   "claims": [
+    "c12",
+    "c10"
+   ],
+   "picture": "Two big-headed toy figures at a workbench fit a door panel with rollers onto a rail and push it; it glides sideways smoothly while the wind outside streams past the closed glass."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 5.31,
+   "vo": {
+    "en": "So when one glides open, remember: sliding may not be its only move."
+   },
+   "claims": [
+    "c1",
+    "c13"
+   ],
+   "picture": "A toy shopper approaches a modern door, which glides open in amber light. The camera rises to the top corner, where the vermilion ball catch waits in its notch, ending tight on the sliding panel edge to match the first frame."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "With break out, automatic sliding doors temporarily become manually operated swinging doors.",
+   "sources": [
+    "https://idighardware.com/?p=34291"
+   ],
+   "quote": "automatic sliding or folding doors temporarily become manually-operated swinging doors.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "In one design, spring-loaded balls are mounted in the sliding panel's top rail.",
+   "sources": [
+    "https://patents.google.com/patent/US20120255230"
+   ],
+   "quote": "lock members 12 formed as spring-loaded balls mounted in the sliding panel top rail 32",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "A yieldable detent device keeps a breakout panel in its normal, non-breakout condition.",
+   "sources": [
+    "https://patents.google.com/patent/US6526695"
+   ],
+   "quote": "with a yieldable detent device for maintaining a breakout panel in its normal, non-breakout condition",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "A set force dislodges the ball from its detent.",
+   "sources": [
+    "https://patents.google.com/patent/US20120255230"
+   ],
+   "quote": "dislodges the ball from the respective detents",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "The panel can then break away and pivot outward.",
+   "sources": [
+    "https://patents.google.com/patent/US20120255230"
+   ],
+   "quote": "thereby allowing the respective panel 30, 40 to break away (i.e., pivot outward) from the outer frame 20",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "A breakaway sliding door is mounted on a hinge or pivot with a vertical axis.",
+   "sources": [
+    "https://patents.google.com/patent/US20060150512"
+   ],
+   "quote": "the sliding door is mounted on a hinge or pivot that defines a vertically oriented axis",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "A breakout sliding panel can swing open at any point of travel.",
+   "sources": [
+    "https://www.stanleyaccess.com/naming-conventions-glossary"
+   ],
+   "quote": "only the sliding panel can be broken out (swings open) at any point of travel",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "Break out makes the door or panel swing in the direction of egress.",
+   "sources": [
+    "https://idighardware.com/?p=34291"
+   ],
+   "quote": "causing the door or panel to swing in the direction of egress.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "A power failure to an automated door can be a problem.",
+   "sources": [
+    "https://patents.google.com/patent/US20060150512"
+   ],
+   "quote": "This could potentially cause a problem should power fail to be supplied to an automated door.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "In the mid-1950s Lew Hewitt and Dee Horton were frustrated by wind in Corpus Christi, Texas.",
+   "sources": [
+    "https://www.hortondoors.com/resources/blog/celebrate-automatic-door-day/"
+   ],
+   "quote": "In the mid-1950s, Lew Hewitt and Dee Horton were frustrated by windy conditions in Corpus Christi, Texas",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "Swing doors had difficulty operating in windy Corpus Christi.",
+   "sources": [
+    "https://hortondoors.com/about-us/"
+   ],
+   "quote": "when they realized that swing doors had difficulty operating in windy Corpus Christi.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "Lew and Dee set out to invent the automatic sliding door.",
+   "sources": [
+    "https://hortondoors.com/about-us/"
+   ],
+   "quote": "So Lew and Dee set out to invent the automatic sliding door to circumvent the windy conditions.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c13": {
+   "text": "Some automatic sliding doors are exempt from the swing-out feature.",
+   "sources": [
+    "https://idighardware.com/?p=34291"
+   ],
+   "quote": "Section 7.2.1.9.1.7 exempts automatic sliding doors from the",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}
