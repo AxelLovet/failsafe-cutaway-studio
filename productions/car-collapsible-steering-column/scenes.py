@@ -492,62 +492,78 @@ def shot_strips(D, E):
     box((.50, .08, .9), (-.15, 2.14, 1.0), mat("emit", (1, .60, .26), emit=1.3), None, .03)
     for z in (.72, 1.0, 1.28):
         box((.56, .05, .035), (-.15, 2.06, z), DARK(), None, .01)
+    # floor flange that carries the lower jacket
+    lathe([(.86, 0), (.86, .07), (.70, .10), (.64, .20)], DARK(), None, (-.265, 0, -2.7), n=48)
+    for i in range(8):
+        q = P / 8 + P / 4 * i
+        ball(.04, (-.265 + .78 * math.cos(q), .78 * math.sin(q), -2.61), BRASS(), None, n=12)
     rig = empty((0, 0, -.50), None, (0, .12, 0))
-    L, R = .66, .55
-    phi = lambda t: .12 + .32 * smooth(bk, bk + .55, t) + .16 * smooth(bk + .9, fo - .2, t) + .66 * smooth(fo, fo + 1.5, t) + ring(t - bk - .5, .05, 2.6, 3.5)
+    # L: half strip, R: radius of the hinge pins. Each strip only moves in its own radial plane.
+    L, R = .66, .61
+    # the fold stops at about 52 degrees per half: 75 degrees between the two halves
+    phi = lambda t: .12 + .24 * smooth(bk, bk + .55, t) + .08 * smooth(bk + .9, fo - .2, t) + .48 * smooth(fo, fo + 1.9, t) + ring(t - bk - .5, .04, 2.6, 3.5) + ring(t - fo - 1.8, .012, 2.2, 4)
     height = lambda t: 2 * L * math.cos(phi(t))
     top = empty((0, 0, 1.3), rig)
     bake(top, loc=lambda t: (0, 0, height(t)))
-    S2 = mat("metal", (.74, .76, .78), .24)
+    S2 = mat("metal", (.88, .89, .90), .48)
+    LUG = mat("metal", (.60, .63, .66), .36)
+    angles = [-18 + 43.2 * i for i in range(6)]            # all of them stand on the uncut part of the collars
     for par, sg in ((rig, -1), (top, 1)):
-        a, b = sorted((0, sg * 3.0))
+        a, b = sorted((sg * .07, sg * 3.0))
         cutaway([(.53, a), (.53, b)], STEEL(), par, wall=.055, open_=115)
-        for z, r in ((.08, .62), (.62, .59)):
+        for z, r in ((.14, .66), (.66, .59)):
             cutaway([(r, sg * z - .07), (r, sg * z + .07)], BRASS(), par, wall=.11, open_=115, rim=STEEL())
         for i in range(5):
-            q = math.radians(-25 + i * 57)
-            ball(.032, (.625 * math.cos(q), .625 * math.sin(q), sg * .08), DARK(), par, n=12)
+            q = math.radians(3.6 + 43.2 * i)
+            ball(.032, (.662 * math.cos(q), .662 * math.sin(q), sg * .14), DARK(), par, n=12)
         cutaway([(.475, sg * .36 - .05), (.475, sg * .36 + .05)], BRASS(), par, wall=.15, open_=115)
     cutaway([(.315, -3.0), (.315, .12)], SAFE(), rig, wall=.055, open_=125)
     shaft(top, .225, -1.42, 3.0)
     for z in (-1.30, .36, 1.1):
         hoop(.225, z, .09, BRASS(), top, .03)
-    amb = mat("emit", (1, .50, .12), emit=7.)
-    heat = lambda t: smooth(bk - .05, bk + .4, t) * (1 - smooth(bk + 1.3, bk + 2.4, t)) + smooth(fo, fo + .5, t) * (1 - smooth(fo + 1.5, fo + 2.5, t))
-    for i in range(12):
-        dg = 15 + 30 * i
-        if dg in (255, 285):
-            continue                                       # two strips removed: this is the section
+    amb = mat("emit", (1, .40, .06), emit=3.)
+    heat = lambda t: smooth(bk - .05, bk + .4, t) * (1 - smooth(bk + 1.3, bk + 2.4, t)) + smooth(fo, fo + .5, t) * (1 - smooth(fo + 1.7, fo + 2.6, t))
+    for i, dg in enumerate(angles):
         q = math.radians(dg)
         p = (R * math.cos(q), R * math.sin(q), 0)
         for par, s in ((rig, 1), (top, -1)):
-            h = empty((0, 0, 0), empty(p, par, (0, 0, q)))
+            foot = empty(p, par, (0, 0, q))
+            # hinge block: base seated in the collar, two lugs and the pin through the strip end
+            box((.15, .29, .075), (.005, 0, -s * .105), LUG, foot, .012)
+            for y in (-.125, .125):
+                box((.12, .036, .19), (.005, y, -s * .05), LUG, foot, .016)
+            cyl(.026, .31, (0, 0, 0), BRASS(), foot, (P / 2, 0, 0), 16)
+            h = empty((0, 0, 0), foot)
             bake(h, rot=lambda t, s=s: (0, s * phi(t), 0))
-            box((.026, .165, L), (0, 0, s * L / 2), S2, h, .006)
-            cyl(.026, .175, (0, 0, 0), DARK(), h, (P / 2, 0, 0), 12)
-            be = ball(.030, (.02, 0, 0), amb, h, (.6, 1, 1.7), n=10)
-            bake(be, loc=lambda t, s=s, i=i: (.022, 0, s * L * ((t * 1.15 + .04 * i) % 1)), scale=lambda t, i=i: (lambda e: (.6 * e, e, 1.7 * e))(heat(t) * math.sin(P * ((t * 1.15 + .04 * i) % 1))))
+            box((.034, .195, L), (0, 0, s * L / 2), S2, h, .007)
+            cyl(.040, .195, (0, 0, 0), S2, h, (P / 2, 0, 0), 16)
+            be = ball(.030, (.02, 0, 0), amb, h, (.5, 1, 1.9), n=10)
+            bake(be, loc=lambda t, s=s, i=i: (.018, 0, s * L * (.08 + .90 * ((t * 1.0 + .05 * i) % 1))),
+                 scale=lambda t, i=i: (lambda e: (.5 * e, e, 1.9 * e))(max(.001, heat(t) * math.sin(P * ((t * 1.0 + .05 * i) % 1)))))
             if s > 0:
-                cyl(.024, .170, (0, 0, L), S2, h, (P / 2, 0, 0), 14)
-                gl = cyl(.031, .135, (.004, 0, L), amb, h, (P / 2, 0, 0), 14)
+                cyl(.030, .205, (0, 0, L), S2, h, (P / 2, 0, 0), 16)
+                gl = cyl(.037, .165, (.004, 0, L), amb, h, (P / 2, 0, 0), 16)
                 bake(gl, scale=lambda t: (lambda e: (e, e, min(1, e * 1.4)))(max(.001, min(1, heat(t)))))
     # cream cover that lifts to show the strips
     cv = empty((0, 0, 0), top)
-    bake(cv, loc=lambda t: (0, 0, -1.28 + 2.25 * smooth(show - .34, show + .62, t)))
-    lathe([(.665, 0), (.68, .03), (.68, 1.17), (.665, 1.20)], CRM(), cv, n=56)
+    bake(cv, loc=lambda t: (0, 0, -1.28 + 2.80 * smooth(show - .34, show + .66, t)))
+    lathe([(.785, 0), (.80, .03), (.80, 1.17), (.785, 1.20)], CRM(), cv, n=56)
     for z in (.08, 1.12):
-        hoop(.68, z, .07, BRASS(), cv, .02)
+        hoop(.80, z, .07, BRASS(), cv, .02)
     three_lights((0, 0, 0), 1.9, 1.4)
     area((1.2, -3.8, 2.6), (0, 0, 0), 120, (1, .88, .70), 1.1)
+    area((-3.0, -2.6, -.4), (-.6, 0, -.1), 75, (1, .90, .78), 1.4)
+    area((3.0, -2.6, -.4), (.6, 0, -.1), 75, (.85, .93, 1), 1.4)
     area((-1.5, .0, 2.9), (0, 2.3, 0), 130, (.60, .88, 1), 2)
     area((1.5, .4, -1.6), (.4, 2.3, .2), 70, (1, .68, .36), 1.2)
     for x in (-1.0, 1.0):
-        l = point((x, -.75, .05), 0, (1, .48, .12), .12)
-        bake_energy(l, lambda t: 26 * heat(t))
+        l = point((x, -.85, .05), 0, (1, .48, .12), .12)
+        bake_energy(l, lambda t: 22 * heat(t))
     dust((0, -1.0, 0), (1.1, .4, 1.5), 24, 7)
-    cam = [(0., (-1.25, -3.45, .55)), (bk, (-.75, -3.45, .45)), (fo, (.55, -4.2, .85)), (D + .2, (1.25, -5.0, 1.25))]
-    aim = [(0., (.05, 0, -.10)), (fo, (.03, 0, -.25)), (D + .2, (0, 0, -.55))]
-    camera(lambda t: path_at(cam, t), lambda t: path_at(aim, t), 45, 2.8, lambda t: (0, -.4, .0), shake=.004, kick=lambda t: .008 * math.exp(-5 * (t - bk)) if t >= bk else 0)
+    # almost level with the strips: the folded halves stay nested and never cross in the picture
+    cam = [(0., (-1.15, -3.95, .35)), (bk, (-.60, -4.0, .25)), (fo, (.65, -4.45, .25)), (fo + 2.0, (1.35, -5.35, .36)), (D + .3, (1.55, -5.25, .40))]
+    aim = [(0., (.05, 0, -.10)), (fo, (.05, 0, -.20)), (fo + 2.0, (.05, 0, -.44)), (D + .3, (.05, 0, -.42))]
+    camera(lambda t: path_at(cam, t), lambda t: path_at(aim, t), 45, 3.2, lambda t: (0, -.35, .0), shake=.004, kick=lambda t: .008 * math.exp(-5 * (t - bk)) if t >= bk else 0)
 
 
 # ---------------------------------------------------------------- story: the engineer's workshop
