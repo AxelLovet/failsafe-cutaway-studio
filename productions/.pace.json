@@ -1,6 +1,6 @@
 {
- "per_day": 5,
- "ceiling": 5,
- "since": "2026-12-30T01:48:23Z",
- "why": "7 vidéos en 48 h sans incident"
+ "per_day": 4,
+ "ceiling": 4,
+ "since": "2027-01-01T05:45:15Z",
+ "why": "7 vidéos en 48 h pour 10 prévues"
 }
