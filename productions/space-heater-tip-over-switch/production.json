@@ -2,7 +2,7 @@
  "id": "space-heater-tip-over-switch",
  "series": "FAILSAFE",
  "title": {
-  "en": "Why Does Your Space Heater Need This Tiny Pin?"
+  "en": "The Pin Under Your Space Heater Can Stop a Fire"
  },
  "languages": {
   "en": {
@@ -16,8 +16,8 @@
   "frame": 30,
   "text": {
    "en": [
-    "TINY PIN",
-    "BIG JOB"
+    "THIS TINY",
+    "PIN"
    ]
   }
  },
@@ -25,119 +25,120 @@
   {
    "id": "hook",
    "pad": 0.35,
-   "estimate": 3.46,
+   "estimate": 4.2,
    "vo": {
-    "en": "This tiny pin lets your space heater run."
+    "en": "The pin under your space heater can stop a fire."
    },
    "claims": [
     "c1",
-    "c2"
+    "c5"
    ],
-   "picture": "Extreme macro from floor level under the heater's base: a fat vermilion pin fills the frame, already sliding up into its socket as the base settles onto the floor. Warm amber glow spills over the edge against dark petrol."
+   "picture": "Extreme close-up at floor level of the edge of a toy-like heater base filling the frame, dark petrol behind and warm amber light rimming the base. A stubby vermilion pin shows in the narrow gap, still pushed in by the floor. From the first frame a snagged cord at the frame edge pulls taut and the heater is just starting to rock: the far side of the base lifts slightly while the side with the pin stays planted, so the pin does not move out yet."
   },
   {
-   "id": "tip",
+   "id": "fall",
    "pad": 0.35,
    "estimate": 3.83,
    "vo": {
-    "en": "Tip the heater over, and the pin drops out."
+    "en": "It falls. The pin pops out. The glow dies."
    },
    "claims": [
-    "c2"
+    "c2",
+    "c3"
    ],
-   "picture": "Side view of a toy-like heater tipping in one smooth motion beside a big-headed vinyl figure's foot. As the base lifts off the floor, the vermilion pin slides out and stands proud."
+   "picture": "Room view: a big-headed vinyl figure in socks flinches as a snagged cord pulls the heater over toward a rug. As it tilts, the vermilion pin under the base springs out and the amber glow on the heater face fades to dark before it settles."
   },
   {
-   "id": "contacts",
-   "pad": 0.35,
-   "estimate": 3.83,
-   "vo": {
-    "en": "Inside, two contacts part, and the glow goes dark."
-   },
-   "claims": [
-    "c1"
-   ],
-   "picture": "Doll's-house cutaway of the base in macro: the vermilion pin retreats, two brass contact strips spring apart with a visible gap, and the amber coil above fades to dark."
-  },
-  {
-   "id": "danger",
+   "id": "rug",
    "pad": 0.35,
    "estimate": 5.31,
    "vo": {
-    "en": "Without that switch, a fallen heater can keep running, right by your curtains."
+    "en": "Without that, a hot heater lying on carpet can set the fibers alight."
    },
    "claims": [
-    "c3",
-    "c4"
+    "c7"
    ],
-   "picture": "Wide, quiet room: a heater without a pin lies on its side, coil still glowing, a short way from a long curtain. A big-headed figure dozes in an armchair. The curtain stirs gently; nothing burns."
+   "picture": "Side cutaway of what happens without the cutoff: a plain heater with no pin lies face down on a thick toy carpet, its face still glowing amber. The tufts under it darken and one thin grey wisp of smoke curls up. No flames. The frame dims quietly."
   },
   {
-   "id": "overheat",
+   "id": "why",
    "pad": 0.35,
-   "estimate": 5.69,
+   "estimate": 7.17,
    "vo": {
-    "en": "An overheat cutout waits for too much heat. The pin reacts to the fall."
+    "en": "The heater's own weight was holding that pin in. Lift that weight, and a spring breaks the circuit."
    },
    "claims": [
+    "c4",
     "c5",
-    "c2"
+    "c6",
+    "c14"
    ],
-   "picture": "Split cutaway: on one side a small grey metal disc sits as a thermometer column slowly climbs; on the other the vermilion pin pops out the instant its little heater tilts."
+   "picture": "One continuous macro cutaway of the base, opened like a doll's house. At first the heater stands upright: the floor pushes the vermilion pin up, squeezing its coiled spring, and the pin's top presses a brass leaf so two round contacts touch while an amber pulse runs along the wire. Then the base tips up off the floor, the spring stretches, the pin slides down, the contacts separate with a clear gap, and the coil element behind goes dim."
   },
   {
    "id": "story",
    "pad": 0.35,
-   "estimate": 7.54,
+   "estimate": 7.17,
    "vo": {
-    "en": "In nineteen nineteen, Anthony Papini of Philadelphia filed a heater design where a pendulum cut power if knocked over."
+    "en": "In nineteen nineteen, Anthony Papini of Philadelphia filed a heater design where a hanging weight cuts power instead."
    },
    "claims": [
-    "c6",
-    "c7",
     "c8",
-    "c9"
+    "c9",
+    "c10",
+    "c11",
+    "c15",
+    "c16"
    ],
-   "picture": "Warm amber workshop with a big-headed vinyl inventor tipping an old dish-shaped heater. Its pedestal is cut open: a vermilion pendulum with its plunger swings, lifts the contact fingers off, and the coil goes dark."
+   "picture": "A vinyl figure inventor with a big head and waistcoat at a lamp-lit workbench, with an old round pedestal heater cut open, clearly with no pin under it. The figure tilts the pedestal: a vermilion weight inside stays hanging straight down while the body leans, the contacts slip apart and the heater's amber glow goes out."
   },
   {
-   "id": "carpet",
+   "id": "plush",
    "pad": 0.35,
    "estimate": 5.31,
    "vo": {
-    "en": "But thick carpet can fool the pin, so use a hard, flat floor."
+    "en": "Still, thick carpet can sometimes hold the pin in while the heater leans."
    },
    "claims": [
-    "c10",
-    "c11"
+    "c12"
    ],
-   "picture": "Macro: a leaning heater sinks into tall plush carpet fibres that keep the vermilion pin pushed in. The heater then slides onto a flat wooden floor, stands level, and the pin sits cleanly."
+   "picture": "Macro side view: the modern heater leans on deep plush carpet. The tall tufts still push the vermilion pin up into the base, the contacts inside stay touching and the amber glow stays on. The heater wobbles gently."
   },
   {
    "id": "close",
    "pad": 1.0,
-   "estimate": 4.94,
+   "estimate": 5.69,
    "vo": {
-    "en": "So when your heater sits there glowing, remember what's holding it on."
+    "en": "So give it a hard, level floor that can't burn, and remember what's underneath."
    },
    "claims": [
-    "c2"
+    "c12",
+    "c13"
    ],
-   "picture": "Calm room: the upright heater glows on a hard floor, well clear of the curtain, a figure warming their hands. The camera dives down toward the base until the vermilion pin nearly fills the frame, matching the opening."
+   "picture": "A vinyl figure lifts the heater off the plush carpet and sets it on a bare, level stone tile floor, well clear of the curtain. The camera dives down to the base as the vermilion pin meets the tile and clicks in, ending on the same tight framing as the opening."
   }
  ],
  "claims": {
   "c1": {
-   "text": "In a heater with a bottom tip-over switch, the switch is engaged and the circuit closed only while the heater stands upright.",
+   "text": "Many portable heaters have a small button or plunger on the bottom of the base.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Fan_heater"
+    "https://bestspaceheater.com/space-heater-tips-over/"
    ],
-   "quote": "as long as the heater is standing upright, the switch is engaged and the circuit is closed.",
+   "quote": "Many portable towers use a small button or plunger on the bottom of the base.",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
   "c2": {
-   "text": "If the heater falls, the button or plunger on the bottom pops out.",
+   "text": "When the button is not pressed, the heater treats itself as tipped over and shuts off.",
+   "sources": [
+    "https://heatertips.com/space-heater-keeps-shutting-off/"
+   ],
+   "quote": "If it is not pressed, the heater thinks it is tipped over and shuts off.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "If the heater falls, the button pops out.",
    "sources": [
     "https://bestspaceheater.com/space-heater-tips-over/"
    ],
@@ -145,61 +146,70 @@
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
-  "c3": {
-   "text": "A heater without these safeguards keeps running even when lying on its side.",
-   "sources": [
-    "https://bestspaceheater.com/space-heater-tips-over/"
-   ],
-   "quote": "will keep running even if it is lying on its side",
-   "confidence": "medium",
-   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
-  },
   "c4": {
-   "text": "Heaters should be kept at least three feet from drapes and other flammable materials.",
+   "text": "With the appliance on the floor, its weight pushes the plunger up.",
    "sources": [
-    "https://www.cpsc.gov/Newsroom/News-Releases/2004/CPSC-Offers-Tips-to-Prevent-Home-Fires-From-Space-Heaters"
+    "https://patents.google.com/patent/US3201548A/en"
    ],
-   "quote": "Keep the heater at least three feet from bedding, drapes, furniture, or other flammable materials.",
+   "quote": "the plunger was urged upwardly by the weight of the appliance",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
   "c5": {
-   "text": "The overheat cutout operates when the device overheats.",
+   "text": "The plunger works against a spring to close switch contacts. In electric heating devices this arrangement prevented fires.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Fan_heater"
+    "https://patents.google.com/patent/US3201548A/en"
    ],
-   "quote": "operates if the device overheats because the intake is blocked or the fan fails",
+   "quote": "against the spring force to close auxiliary switch contacts.",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
   "c6": {
-   "text": "Anthony Papini of Philadelphia is the inventor.",
+   "text": "On tipping, the spring pushes the plunger out and opens the contacts.",
    "sources": [
-    "https://patents.google.com/patent/US1445707A/en"
+    "https://patents.google.com/patent/US3201548A/en"
    ],
-   "quote": "ANTHONY PAPINI, OF PHILADELPHIA, PENNSYLVANIA, ASSIGNOR",
+   "quote": "the spring urged plunger would be urged outwardly by the spring to open the auxiliary contacts",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c14": {
+   "text": "Opening those contacts cuts the appliance's power.",
+   "sources": [
+    "https://patents.google.com/patent/US3201548A/en"
+   ],
+   "quote": "render the appliance safe by de-energizing it.",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
   "c7": {
-   "text": "The original application was filed on October 15, 1919.",
+   "text": "A heater lying on a carpet can make the fibers smoke and ignite.",
    "sources": [
-    "https://patents.google.com/patent/US1445707A/en"
+    "https://bestspaceheater.com/space-heater-tips-over/"
    ],
-   "quote": "October 15, 1919, Serial No. 330,820. Divided and this application filed",
+   "quote": "If it is lying on a carpet, the fibers will begin to smoke and then ignite.",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
   "c8": {
-   "text": "The design has a pendulum that, biased to vertical, keeps the contacts in their normal position.",
+   "text": "Anthony Papini was a resident of Philadelphia.",
    "sources": [
     "https://patents.google.com/patent/US1445707A/en"
    ],
-   "quote": "being biased to a vertical position will maintain the contact fingers in their normal position",
+   "quote": "ANTHONY PAPINI, a subject of the King of Italy, and a resident of Philadelphia",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
   "c9": {
+   "text": "The original application was filed on October 15, 1919, and this patent's application was divided from it.",
+   "sources": [
+    "https://patents.google.com/patent/US1445707A/en"
+   ],
+   "quote": "Original application iiled October 15, 1919, Serial No. 330,820. Divided and this application filed May",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
    "text": "The design addresses the pedestal being knocked over or tilted.",
    "sources": [
     "https://patents.google.com/patent/US1445707A/en"
@@ -208,8 +218,35 @@
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
-  "c10": {
-   "text": "Thick carpet can keep the button pressed even if the heater is leaning.",
+  "c11": {
+   "text": "A pendulum that stays vertical keeps the contacts in their normal position.",
+   "sources": [
+    "https://patents.google.com/patent/US1445707A/en"
+   ],
+   "quote": "The pendulum 17 being biased to a vertical position will maintain the contact fingers in their normal position",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c15": {
+   "text": "When the pedestal tips, the contacts move out of engagement with the fingers carried by the pendulum.",
+   "sources": [
+    "https://patents.google.com/patent/US1445707A/en"
+   ],
+   "quote": "the contacts 28 and 29 are moved out of engagement with the",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c16": {
+   "text": "The controller then breaks the circuit and stops the supply of current.",
+   "sources": [
+    "https://patents.google.com/patent/US1445707A/en"
+   ],
+   "quote": "will automatically disrupt one side of the circuit and thus discontinue the supply of current",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "Thick carpet can sometimes keep the button pressed while the heater leans.",
    "sources": [
     "https://bestspaceheater.com/space-heater-tips-over/"
    ],
@@ -217,12 +254,12 @@
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
-  "c11": {
-   "text": "The switch should rest on a flat, solid surface so the button is fully depressed.",
+  "c13": {
+   "text": "A heater should be placed on a hard, level, nonflammable surface.",
    "sources": [
-    "https://www.hunker.com/13767361/how-to-troubleshoot-an-electric-space-heater/"
+    "https://www.yahoo.com/news/sure-youre-using-space-heater-060141646.html"
    ],
-   "quote": "Make sure the heater is on a flat, solid surface so the button is fully depressed.",
+   "quote": "Place the heater on a hard, level, and nonflammable surface.",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   }
