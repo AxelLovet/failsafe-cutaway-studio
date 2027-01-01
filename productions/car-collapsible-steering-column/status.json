@@ -1,6 +1,6 @@
 {
  "subject": "Car collapsible steering column",
- "state": "uploaded",
+ "state": "published",
  "origin": "auto",
  "created": "2026-12-31 22:41",
  "resumes": 0,
@@ -23,5 +23,6 @@
  "film": "53178111695",
  "youtube_id": "e_FqqitNJiw",
  "uploaded_at": "2027-01-01T19:21:09Z",
- "fingerprint": "cd8e79e83721d7d1"
+ "fingerprint": "cd8e79e83721d7d1",
+ "published_at": "2027-01-01T20:30:02Z"
 }
