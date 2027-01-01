@@ -1,0 +1,207 @@
+{
+ "id": "sink-u-bend",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Why Isn't the Pipe Under Your Sink Straight?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "WHY IS IT",
+    "BENT?"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "This bend under your sink is holding back sewer gas."
+   },
+   "claims": [
+    "c1",
+    "c3"
+   ],
+   "picture": "Extreme macro cutaway of one sink bend filling the frame, its wall vermilion, like a sliced doll's house. On the first frame water is already sloshing inside it, while murky olive gas puffs push up the far pipe and bump against the water surface, which ripples."
+  },
+  {
+   "id": "flow",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Water runs through, but some stays behind on purpose."
+   },
+   "claims": [
+    "c2",
+    "c4"
+   ],
+   "picture": "Side cutaway, slightly wider: a stream pours from the sink drain, dives into the vermilion bend, climbs the other side and spills away down the pipe. The stream thins and stops, and a plug of water rocks in the bottom of the bend and settles level."
+  },
+  {
+   "id": "seal",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "That puddle seals the pipe. Rising gas hits it and stops."
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "Macro on the water surface inside the vermilion bend: the water touches the pipe roof at the dip, closing the passage. Olive gas puffs with grumpy little shapes float up from below, flatten against the water and curl back."
+  },
+  {
+   "id": "straight",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Without it, that gas could drift up into your home."
+   },
+   "claims": [
+    "c3"
+   ],
+   "picture": "Wide doll's house kitchen with a big-headed vinyl figure at the sink. A ghostly dotted straight pipe replaces the bend, and olive gas rises through it, out of the sink drain and curls toward the figure's face; the figure wrinkles their nose and leans back."
+  },
+  {
+   "id": "siphon",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "But rushing water can suck that puddle out, leaving it empty."
+   },
+   "claims": [
+    "c5"
+   ],
+   "picture": "Tall cutaway of the drain: a thick slug of water plunges down the pipe beyond the bend, and the puddle in the vermilion bend is yanked over the lip and dragged after it, leaving the bend dry. A first olive puff peeks through the empty dip."
+  },
+  {
+   "id": "vent",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "So a vent pipe lets air in, balancing the pressure."
+   },
+   "claims": [
+    "c6",
+    "c11"
+   ],
+   "picture": "Whole house sliced open: a plain vent pipe climbs from the drain behind the sink up through the roof into amber dusk. Pale air arrows slide down it while water rushes past, and the puddle in the small vermilion bend stays put, rocking gently."
+  },
+  {
+   "id": "history",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "In seventeen seventy-five, Scottish watchmaker Alexander Cumming patented a toilet with an S-shaped bend."
+   },
+   "claims": [
+    "c9",
+    "c10"
+   ],
+   "picture": "Warm amber workshop: a big-headed vinyl watchmaker at a bench with gears and clocks lifts a small model toilet cut in half, showing its vermilion S-shaped pipe, then tips a cup of water in, which settles in the bend."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.2,
+   "vo": {
+    "en": "So, still wish that pipe under your sink ran straight?"
+   },
+   "claims": [],
+   "picture": "Back at the open cabinet: the figure holds a straight length of pipe, looks at it, then at the vermilion bend, and quietly sets the straight pipe down. The camera pushes into the bend until the water and the olive gas beyond it fill the frame, matching the first shot."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "The water in a trap forms a seal that stops sewer gas passing from the drain pipes back into the building.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trap_(plumbing)"
+   ],
+   "quote": "This water creates an air seal that prevents sewer gas from passing from the drain pipes back into the building.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "The purpose of the sink trap is to keep a little water in the pipe.",
+   "sources": [
+    "https://engines.egr.uh.edu/episode/3110"
+   ],
+   "quote": "That purpose is to leave a small amount of water trapped in the pipe.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "Without trapped water, sewer gas could escape into the house through the sink.",
+   "sources": [
+    "https://engines.egr.uh.edu/episode/3110"
+   ],
+   "quote": "If water wasn't trapped, sewer gasses would be free to escape into the house through the sink.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "Water flows down into the U-shaped trap and back up again.",
+   "sources": [
+    "https://engines.egr.uh.edu/episode/3110"
+   ],
+   "quote": "Shaped like the letter U, water flows down into the trap, then back upward again",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "Water flowing down the drain can siphon the trap empty.",
+   "sources": [
+    "https://engines.egr.uh.edu/episode/3110"
+   ],
+   "quote": "This in turn can cause the water in the trap to be siphoned down the pipe, leaving it empty.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "Letting air reach both sides of the trap keeps the pressure equal.",
+   "sources": [
+    "https://engines.egr.uh.edu/episode/3110"
+   ],
+   "quote": "both remain at local atmospheric pressure",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "The vent also lets sewer gas escape high above the home.",
+   "sources": [
+    "https://engines.egr.uh.edu/episode/3110"
+   ],
+   "quote": "The vent also provides an escape for sewer gasses, where they disperse high above your home into the air.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "Alexander Cumming, a Scottish watchmaker, was the first to patent a flush toilet design, in 1775.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexander_Cumming"
+   ],
+   "quote": "was a Scottish watchmaker and instrument inventor, who was the first to patent a design of the flush toilet in 1775,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "Cumming's design included an S-shaped trap.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexander_Cumming"
+   ],
+   "quote": "As well as improving the flush mechanism, Cummings included an S-trap (or bend)",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

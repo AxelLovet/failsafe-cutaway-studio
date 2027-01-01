@@ -1,0 +1,239 @@
+{
+ "id": "car-trunk-release-handle",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Why Is There a Handle Inside Your Car Trunk?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "INSIDE YOUR",
+    "TRUNK?"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Your car trunk has a handle on the inside."
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "Extreme macro in petrol darkness: a vermilion T-shaped handle fills the frame, glowing softly. On the first frame a small vinyl hand is already closing around it and starting to tug, so the handle swings toward us."
+  },
+  {
+   "id": "pull",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "Pull it, and a cable tugs a lever."
+   },
+   "claims": [
+    "c4"
+   ],
+   "picture": "Side cutaway like a doll's house: the vermilion handle moves down, a steel cable slides inside a clear tube, and the camera races along it to a cream-colored lever that tips over."
+  },
+  {
+   "id": "pawl",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "The lever lifts a catch called the pawl."
+   },
+   "claims": [
+    "c4"
+   ],
+   "picture": "Big macro cutaway of the latch in warm amber light: the cream lever rises and hooks a dark steel pawl, lifting its tooth out of the notch in a round claw. The claw still grips a metal loop. A small vermilion handle and cable stay visible at the edge, held taut."
+  },
+  {
+   "id": "claw",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "The claw lets go, and a spring raises the lid."
+   },
+   "claims": [
+    "c3",
+    "c5"
+   ],
+   "picture": "Same latch, slightly wider: the freed claw rotates and releases the metal loop. A twisted spring bar at the hinge unwinds and the trunk lid swings up, letting a wedge of amber light into the petrol dark."
+  },
+  {
+   "id": "dark",
+   "pad": 0.35,
+   "estimate": 5.69,
+   "vo": {
+    "en": "Children have died of heat in trunks, so it must show in the dark."
+   },
+   "claims": [
+    "c7",
+    "c2",
+    "c6"
+   ],
+   "picture": "Quiet cutaway of a closed trunk: a small big-headed figure sits still in near darkness, with a faint warm haze. The only bright thing is the vermilion handle, whose glow slowly grows and catches the figure's eyes. The figure reaches toward it."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 9.39,
+   "vo": {
+    "en": "In San Francisco in nineteen ninety-five, kidnappers locked Janette Fennell and husband Greig in their trunk. They found the release cable and climbed out."
+   },
+   "claims": [
+    "c8",
+    "c9",
+    "c10"
+   ],
+   "picture": "Wide night diorama with toy hills and streetlamps of San Francisco. A cutaway sedan shows two vinyl figures curled in the dark trunk, no attackers shown. One figure's hand finds a bare cable with a tiny vermilion tag, they pull, the lid pops up and both sit up into amber light."
+  },
+  {
+   "id": "rule",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "Fennell campaigned, and since two thousand one, new American car trunks need one."
+   },
+   "claims": [
+    "c11",
+    "c12",
+    "c1"
+   ],
+   "picture": "A vinyl figure of Fennell sets a thick stack of case folders on a big desk. Then a toy assembly line of new sedans rolls past, each lid lifting in turn to show a vermilion handle snapping into place."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 3.46,
+   "vo": {
+    "en": "Next time you load bags, look for it."
+   },
+   "claims": [
+    "c1"
+   ],
+   "picture": "A figure sets a suitcase into an open trunk in an amber-lit garage, pauses and leans in. The camera pushes past the bag to the vermilion handle until it fills the frame, and the light dims so it glows just as in the first shot."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "Covered US passenger cars with trunks must have a release inside the trunk that unlatches the lid.",
+   "sources": [
+    "https://www.law.cornell.edu/cfr/text/49/571.401"
+   ],
+   "quote": "must have an automatic or manual release mechanism inside the trunk compartment that unlatches the trunk lid.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "A manual release must have a feature such as lighting or phosphorescence that makes it easy to see.",
+   "sources": [
+    "https://www.law.cornell.edu/cfr/text/49/571.401"
+   ],
+   "quote": "must include a feature, like lighting or phosphorescence, that allows the release mechanism to be easily seen",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "The pawl blocks the latch's rotating claw once the striker is captured.",
+   "sources": [
+    "https://engineerfix.com/how-does-a-car-door-latch-work/"
+   ],
+   "quote": "The pawl is responsible for blocking the rotation of the rotor once the striker has been captured.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "Pulling a handle makes a rod or cable pull a lever that lifts the pawl.",
+   "sources": [
+    "https://eathealthy365.com/how-a-car-door-latch-works-explained/"
+   ],
+   "quote": "When you pull the interior or exterior handle, a connecting rod or cable pulls on a lever connected to the Pawl.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "A torsion bar spring in a trunk lid is twisted on closing and urges the lid open.",
+   "sources": [
+    "https://patents.google.com/patent/US4419789A/en"
+   ],
+   "quote": "Upon closing the lid, each torsion bar is twisted about its axis to produce a torsional force urging the lid to open.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "It is very dark inside a closed trunk.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-1999-12-17/html/99-32752.htm"
+   ],
+   "quote": "It is very dark inside a closed trunk.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "Children who died in trunks died of heat stroke, sometimes combined with asphyxiation.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-1999-12-17/html/99-32752.htm"
+   ],
+   "quote": "The cause of death in all cases was either hyperthermia (heat stroke) or hyperthermia plus asphyxiation.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "On October 29, 1995, Janette Fennell and their husband arrived at their San Francisco garage, where the incident began.",
+   "sources": [
+    "https://thehustle.co/how-one-woman-changed-the-safety-standards-of-the-entire-car-industry/?amp=1"
+   ],
+   "quote": "Just before midnight on October 29, 1995, Janette Fennell and her husband pulled into their garage in San Francisco.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "Fennell and husband Greig were kidnapped in the trunk of their own car.",
+   "sources": [
+    "https://www.kidsandcars.org/news/theres-an-escape-release-in-car-trunks-due-to-one-woman-kidnapped-and-locked-in-hers"
+   ],
+   "quote": "Fennell and her husband Greig were kidnapped from their garage, in the trunk of their own car.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "They found the trunk release cable from inside and got out.",
+   "sources": [
+    "https://www.jalopnik.com/how-a-woman-kidnapped-in-her-own-car-fought-to-prevent-1783545236"
+   ],
+   "quote": "Janette Fennell and her husband found the trunk-release cable from inside of the car and let themselves out.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "After escaping, they became advocates for an easier way out.",
+   "sources": [
+    "https://www.jalopnik.com/how-a-woman-kidnapped-in-her-own-car-fought-to-prevent-1783545236"
+   ],
+   "quote": "After escaping, they became advocates for an easier way to do so.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c12": {
+   "text": "The inside trunk release rule took effect on September 1, 2001.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-2000-10-20/html/00-27038.htm"
+   ],
+   "quote": "The effective date of the final rule is September 1, 2001.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

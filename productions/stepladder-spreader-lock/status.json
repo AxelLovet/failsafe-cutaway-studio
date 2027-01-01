@@ -1,0 +1,20 @@
+{
+ "subject": "Stepladder spreader lock",
+ "state": "rejected",
+ "origin": "auto",
+ "created": "2027-01-01 09:57",
+ "resumes": 3,
+ "topic": {
+  "subject": "Stepladder spreader lock",
+  "mechanism": "The two hinged bars between the front and back legs form an over-centre linkage. Opening the ladder pushes the middle joint just past a straight line against a stop, so the legs cannot drift apart or fold while the ladder is in use. The vermilion part is the jointed spreader.",
+  "danger": "A ladder that splays or folds under someone standing on it drops them to the floor.",
+  "true_story": "",
+  "why_it_works_on_screen": "A stepladder is recognised at once, and the bent metal knee is a strong close-up. The counter-intuitive beat is that a joint bent slightly the 'wrong' way is what holds the ladder: the load presses it tighter into its stop. It is pure rigid levers with one satisfying click, and needs no gripping hands.",
+  "source_urls": [
+   "https://patents.google.com/patent/US6986405",
+   "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1053"
+  ]
+ },
+ "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "updated": "2027-01-01 10:00"
+}

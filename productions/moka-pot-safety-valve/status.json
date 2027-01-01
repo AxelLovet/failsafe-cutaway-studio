@@ -1,0 +1,20 @@
+{
+ "subject": "Moka pot safety valve",
+ "state": "rejected",
+ "origin": "auto",
+ "created": "2027-01-01 09:52",
+ "resumes": 3,
+ "topic": {
+  "subject": "Moka pot safety valve",
+  "mechanism": "A small spring-loaded valve in the wall of the lower water chamber (vermilion). Normally the spring holds it shut while steam pressure pushes water up through the coffee to the top. If that path clogs, pressure rises, lifts the valve against its spring and lets steam out sideways.",
+  "danger": "A sealed pot of boiling water on a flame with a blocked way up can burst in the kitchen.",
+  "true_story": "Alfonso Bialetti popularised the moka pot with the Moka Express, starting in 1933.",
+  "why_it_works_on_screen": "The little brass button on an eight-sided pot is a ready-made 'what is that for?' close-up. The doll's-house cut shows water, coffee basket, funnel and spring in one vertical stack. It is a kitchen object with a flame, like our gas stove film, which had the best hold. The surprise is that the part nobody touches is there for the day the coffee cannot get through.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Moka_pot",
+   "https://www.maxicoffee.com/images/pdf/MOKA_EXPRESS-manual.pdf"
+  ]
+ },
+ "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "updated": "2027-01-01 09:55"
+}

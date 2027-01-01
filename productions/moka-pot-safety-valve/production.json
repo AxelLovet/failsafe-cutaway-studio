@@ -1,0 +1,223 @@
+{
+ "id": "moka-pot-safety-valve",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "That Little Button on Your Moka Pot Is an Emergency Exit"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "WHAT IS THIS",
+    "BUTTON FOR?"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "That button on your moka pot is an emergency exit."
+   },
+   "claims": [
+    "c1",
+    "c2"
+   ],
+   "picture": "Extreme macro of the side of an eight-sided aluminium pot filling the frame, lit amber against dark petrol. A blue gas flame flickers at the bottom edge. The small valve button, in vermilion, is already trembling and gives one sharp puff of white steam sideways on the first frame."
+  },
+  {
+   "id": "opens",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "If pressure climbs too high, it opens and lets steam out."
+   },
+   "claims": [
+    "c1",
+    "c2"
+   ],
+   "picture": "Macro doll's-house cut through the wall of the lower chamber. The vermilion valve plug sits in its hole with a coiled spring behind it, also vermilion. White steam balls crowd inside and press harder, the plug slides outward, the spring squeezes, and steam streams out sideways."
+  },
+  {
+   "id": "normal",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Normally, steam pushes water up through the ground coffee."
+   },
+   "claims": [
+    "c3"
+   ],
+   "picture": "The whole pot opens like a doll's house into a vertical stack: water chamber, funnel, coffee basket, upper chamber. A big-headed vinyl figure leans in to watch. Blue water climbs the funnel, passes through the brown coffee and wells up dark at the top. The vermilion valve stays still."
+  },
+  {
+   "id": "clog",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "But grounds too fine or packed tight can block the way."
+   },
+   "claims": [
+    "c4"
+   ],
+   "picture": "Close cutaway of the coffee basket. A vinyl figure's big thumb presses the brown grounds down into a dense solid block. The rising blue water hits the underside, stops and flattens against it."
+  },
+  {
+   "id": "build",
+   "pad": 0.35,
+   "estimate": 1.98,
+   "vo": {
+    "en": "Steam keeps building underneath."
+   },
+   "claims": [
+    "c5"
+   ],
+   "picture": "Low view inside the lower chamber, looking up at the blocked funnel. White steam balls multiply and jostle above bubbling water, and the metal walls shudder. The vermilion valve waits at the side."
+  },
+  {
+   "id": "vent",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "Then the pressure beats a small spring, and steam escapes out the side."
+   },
+   "claims": [
+    "c1",
+    "c2",
+    "c6"
+   ],
+   "picture": "Side-on macro cutaway of the valve. Steam balls shove the vermilion plug, the vermilion spring compresses coil by coil, and a clean white jet leaves sideways into the empty dark kitchen. The shaking walls settle."
+  },
+  {
+   "id": "level",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "So keep your water below it. Submerged, it can't vent steam."
+   },
+   "claims": [
+    "c7",
+    "c8"
+   ],
+   "picture": "Cutaway of the lower chamber while a figure pours water from a tiny jug. The blue level rises and stops just under the vermilion valve. A faint ghost outline shows the level covering the valve, then fades away as the real water stays below."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "Alfonso Bialetti started selling the Moka Express in nineteen thirty-three."
+   },
+   "claims": [
+    "c9"
+   ],
+   "picture": "Wide view of a warm old workbench: a big-headed vinyl figure with a moustache sets an eight-sided aluminium pot on a wooden counter and turns it so its faces catch the amber light. A calendar block shows the year as simple raised shapes."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 4.57,
+   "vo": {
+    "en": "So when you light that flame, know where the exit is."
+   },
+   "claims": [
+    "c1",
+    "c6"
+   ],
+   "picture": "A small figure in a dim kitchen turns the stove knob and the flame catches under the pot. The camera pushes in toward the side of the pot until the vermilion button fills the frame, matching the first shot."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "The moka pot's safety valve must open when the pressure is too high.",
+   "sources": [
+    "https://www.bialetti.com/it_en/inspiration/post/the-moka-valve-a-tiny-component-of-remarkable-importance"
+   ],
+   "quote": "This is where the valve of the Moka comes into play. It must open when the pressure is too high.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "Opening lets the steam escape.",
+   "sources": [
+    "https://www.bialetti.com/it_en/inspiration/post/the-moka-valve-a-tiny-component-of-remarkable-importance"
+   ],
+   "quote": "By doing so, it allows the steam to escape regularly, without causing any damage.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "Steam pressure pushes water through the ground coffee into the upper chamber.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moka_pot"
+   ],
+   "quote": "When heated, steam pressure pushes the water through a basket containing ground coffee",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "Grounds that are too fine or packed too tightly can create a barrier that raises pressure.",
+   "sources": [
+    "https://honestcoffeeguide.com/how-does-a-moka-pot-work/"
+   ],
+   "quote": "If the grounds are too fine or have been packed too tightly, they can create a barrier that increases the required pressure,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "With no path through the coffee, steam keeps building underneath.",
+   "sources": [
+    "https://coffeecraftery.com/moka-pot-explode/"
+   ],
+   "quote": "The steam keeps building underneath with no path through the coffee bed, and pressure spikes",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "The valve is spring-loaded and sits on the outside wall of the lower chamber.",
+   "sources": [
+    "https://coffeecraftery.com/moka-pot-explode/"
+   ],
+   "quote": "A small spring-loaded safety valve sits on the outside wall of the lower chamber.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "Water is filled only up to the lower edge of the safety valve.",
+   "sources": [
+    "https://www.manualslib.com/guide/4035713/bialetti-venus-manual.html"
+   ],
+   "quote": "Fill the heater (4) with cold water up to the lower edge of the safety valve (6)",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "A submerged valve cannot vent steam.",
+   "sources": [
+    "https://coffeecraftery.com/moka-pot-explode/"
+   ],
+   "quote": "Filling above this mark submerges the safety valve, preventing it from venting steam",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "Alfonso Bialetti popularised the pot, marketing the Moka Express from 1933.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moka_pot"
+   ],
+   "quote": "Alfonso Bialetti popularized the machine for home use, initially marketing the Moka Express starting in 1933",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

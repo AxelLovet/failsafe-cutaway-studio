@@ -1,0 +1,205 @@
+{
+ "id": "stepladder-spreader-lock",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Why Does Your Stepladder Lock With a Bent Knee?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "BENT KNEE",
+    "HOLDS IT"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "This bent knee keeps your stepladder from folding."
+   },
+   "claims": [
+    "c1",
+    "c5"
+   ],
+   "picture": "Extreme macro filling the frame: the vermilion middle joint of a metal spreader bar, already dropping on the first frame. It dips just below a thin amber straight guide line and snaps onto a small metal stop tab. Dark petrol background, warm amber rim light."
+  },
+  {
+   "id": "press",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "On many ladders, you press it just past straight, onto a stop."
+   },
+   "claims": [
+    "c2",
+    "c3",
+    "c5"
+   ],
+   "picture": "Side cutaway of the ladder like a doll's house. A big-headed vinyl figure's flat shoe-like hand block taps down on the vermilion spreader from above, without gripping. The two links straighten, pass an amber dashed line, dip slightly below it and rest on the cut-open stop."
+  },
+  {
+   "id": "squeeze",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "Squeeze the legs together, and it only jams against that stop."
+   },
+   "claims": [
+    "c3",
+    "c5"
+   ],
+   "picture": "Medium view of the whole ladder side. Two amber block arrows push the front and back legs inward. The vermilion knee tries to move downward, is caught by its stop and does not budge. Inset macro shows the stop tab pressed tight."
+  },
+  {
+   "id": "spread",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "If the feet try to spread, the bars hold them."
+   },
+   "claims": [
+    "c6",
+    "c1"
+   ],
+   "picture": "Low floor-level view from between the feet: the rubber feet slide a hair outward, then stop as both vermilion spreader bars go taut, one on each side of the ladder."
+  },
+  {
+   "id": "short",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "Stop short of straight, and it can fold right back up."
+   },
+   "claims": [
+    "c3",
+    "c5"
+   ],
+   "picture": "Split comparison in cutaway: the vermilion knee left humped above the amber straight line, not resting on the stop. A small bump from below lifts it, the knee folds upward and the legs of the empty ladder start drawing together. No one is on the ladder."
+  },
+  {
+   "id": "howard",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "In nineteen thirty-five, Paul Howard patented a ladder brace that does this."
+   },
+   "claims": [
+    "c5",
+    "c7",
+    "c8"
+   ],
+   "picture": "A big-headed vinyl inventor at a warm amber-lit workbench beside a small wooden model stepladder. A drawing sheet shows a jointed brace; the model's tiny vermilion links dip past a dotted center line and click."
+  },
+  {
+   "id": "floor",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "It can't fix a bad floor, so find stable, level ground."
+   },
+   "claims": [
+    "c9"
+   ],
+   "picture": "Wide view of a room: the open ladder with vermilion spreaders locked stands on a tilted floorboard and rocks gently. The vinyl figure, still on the ground, moves it onto a flat floor where all four feet sit and an amber spirit level bubble centers."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 5.31,
+   "vo": {
+    "en": "So before you climb, make sure that little knee has dropped into place."
+   },
+   "claims": [
+    "c2",
+    "c5"
+   ],
+   "picture": "The vinyl figure stands at the foot of the ladder and looks down. The camera pushes in from the figure's big head to an extreme close-up of the vermilion knee, which settles onto its stop and fills the frame, matching the opening view."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "OSHA's construction rule requires a metal spreader or locking device on each stepladder to hold the front and back sections open during use.",
+   "sources": [
+    "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1053"
+   ],
+   "quote": "A metal spreader or locking device shall be provided on each stepladder to hold the front and back sections in an open position",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "In one patented ladder design, the user pushes the spreader hinge pin down to an over-center position.",
+   "sources": [
+    "https://patents.google.com/patent/US6698550"
+   ],
+   "quote": "the user pushes the spreader hinge pin 46 down to an over-center position",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "In that design, the over-center hinge pin position prevents the spreader from folding upward.",
+   "sources": [
+    "https://patents.google.com/patent/US6698550"
+   ],
+   "quote": "are prevented from folding upward because the spreader hinge pin 46 is in the over-center position",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "In a patented stepladder, stops let the links break slightly beyond dead center so they cannot be accidentally collapsed.",
+   "sources": [
+    "https://patents.google.com/patent/US2018787A/en"
+   ],
+   "quote": "to break downwardly a slight distance beyond dead center line between points of connection with the legs and ladder so that these parts cannot be accidentally collapsed",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "That spreader is meant to hold the legs against spreading or collapsing while the ladder is used.",
+   "sources": [
+    "https://patents.google.com/patent/US2018787A/en"
+   ],
+   "quote": "the legs may be held positively against spreading or collapsing while the ladder is being used",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "The stepladder patent was granted in 1935.",
+   "sources": [
+    "https://patents.google.com/patent/US2018787A/en"
+   ],
+   "quote": "Patented Oct. 29, 1935 UNITED S TAT ES",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "The stepladder patent is signed by Paul N. Howard.",
+   "sources": [
+    "https://patents.google.com/patent/US2018787A/en"
+   ],
+   "quote": "with apertures for receiving bolts or the like to secure the legs therein. PAUL N. HOWARD.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "OSHA's construction rule says ladders are to be used only on stable and level surfaces unless secured.",
+   "sources": [
+    "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1053"
+   ],
+   "quote": "Ladders shall be used only on stable and level surfaces unless secured to prevent accidental displacement",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

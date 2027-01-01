@@ -1,0 +1,21 @@
+{
+ "subject": "Toilet tank overflow tube",
+ "state": "rejected",
+ "origin": "auto",
+ "created": "2027-01-01 10:01",
+ "resumes": 3,
+ "topic": {
+  "subject": "Toilet tank overflow tube",
+  "mechanism": "A float rises with the water and closes the fill valve. If the valve sticks open, water climbs to the open top of a standing tube and drops into the bowl instead of spilling over the tank. Red part: the overflow tube.",
+  "danger": "A stuck valve keeps running and water pours onto the bathroom floor.",
+  "true_story": "The float-and-lever valve that fills tanks was described in 1790 by José Antonio de Alzate y Ramírez, a Mexican priest and scientist. This is the history of the float valve, not of the overflow tube.",
+  "why_it_works_on_screen": "Almost everyone has lifted or wondered about a tank lid, and the close-up of an open pipe standing in water asks why it has no cap. The float, valve and tube are all rigid parts, and the rising water gives a clear countdown. The stakes are milder than fire or a crash, but it is a home object like our strongest films.",
+  "source_urls": [
+   "https://patents.google.com/patent/US10385559B2/en",
+   "https://en.wikipedia.org/wiki/Ballcock",
+   "https://www.mrrooter.com/about/blog/how-toilet-tanks-work/"
+  ]
+ },
+ "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "updated": "2027-01-01 10:03"
+}

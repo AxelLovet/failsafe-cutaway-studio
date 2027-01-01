@@ -1,0 +1,241 @@
+{
+ "id": "gas-cylinder-overfill-float",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Why a Full Propane Tank Is Partly Empty"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "FULL TANK?",
+    "NOT QUITE"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "A full propane tank is one fifth empty."
+   },
+   "claims": [
+    "c1",
+    "c2"
+   ],
+   "picture": "Extreme close-up of a cut-open steel propane cylinder filling the frame. On the first frame, amber-lit liquid is already surging upward and rocking a float on its lever. A clear empty band remains at the top. A small vermilion plug waits above, by the inlet. Dark petrol surroundings."
+  },
+  {
+   "id": "rise",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Inside, a float rides up on the pouring liquid."
+   },
+   "claims": [
+    "c3",
+    "c4"
+   ],
+   "picture": "Macro cutaway from the side. Liquid pours in through the inlet valve. The toy-like float rises steadily, swinging its lever, which begins to turn a steel cam. The vermilion plug sits open above the inlet passage."
+  },
+  {
+   "id": "shut",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Near eighty percent, it drives a red plug shut."
+   },
+   "claims": [
+    "c1",
+    "c4"
+   ],
+   "picture": "Tight macro on the linkage. The float reaches a marked line, the cam flips, and the vermilion plug slams into its seat. The incoming stream stops dead and the liquid surface settles, leaving the top of the cylinder empty."
+  },
+  {
+   "id": "room",
+   "pad": 0.35,
+   "estimate": 2.72,
+   "vo": {
+    "en": "That gap lets warming propane swell."
+   },
+   "claims": [
+    "c5"
+   ],
+   "picture": "Full cutaway of the cylinder, medium view. Warm amber light grows on one side. The liquid surface rises gently into the empty top band and stops well below the dome. The vermilion plug is still visible at the valve."
+  },
+  {
+   "id": "vent",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "Overfill it, leave it in the sun, and flammable gas can vent out."
+   },
+   "claims": [
+    "c6",
+    "c7"
+   ],
+   "picture": "Wide view: a patio with a grill and a big-headed vinyl figure at a distance. A ghosted cylinder beside the grill, with no shut-off fitted, is filled to the very top under a warm sun. A thin pale plume hisses from its steel relief valve, and the figure steps back. No flames. Nothing red in this shot."
+  },
+  {
+   "id": "backup",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "Fillers still weigh it. The float is their backup."
+   },
+   "claims": [
+    "c8",
+    "c9"
+   ],
+   "picture": "A vinyl attendant sets the cylinder on a chunky platform scale and watches the needle climb. A circular cutaway window in the cylinder shows the float rising behind it, with the vermilion plug poised. The attendant glances away, and the plug snaps shut anyway."
+  },
+  {
+   "id": "rule",
+   "pad": 0.35,
+   "estimate": 5.31,
+   "vo": {
+    "en": "Since April two thousand two, American grill tanks need one to be refilled."
+   },
+   "claims": [
+    "c10"
+   ],
+   "picture": "A refill counter with a wall calendar showing a spring page, no lettering needed. An old cylinder with a round wheel is gently slid aside. A newer cylinder with a triangular wheel moves onto the filling hose, its cutaway showing the vermilion plug."
+  },
+  {
+   "id": "wheel",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "A triangle handwheel on top usually means it's inside."
+   },
+   "claims": [
+    "c11"
+   ],
+   "picture": "Extreme close-up of the triangular handwheel as it turns slowly in amber light. The camera dives down through the valve body, which turns see-through to reveal the vermilion plug, cam and float below."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 5.69,
+   "vo": {
+    "en": "So is your full tank really full? Not if the float did its job."
+   },
+   "claims": [
+    "c1",
+    "c4"
+   ],
+   "picture": "A vinyl figure carries the cylinder to the grill and sets it down upright. The side opens like a doll's house to show the float resting high, the vermilion plug shut and the empty top fifth. The camera pushes in toward the float until the cylinder fills the frame, matching the opening."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "The device shuts off filling once propane reaches 80 percent.",
+   "sources": [
+    "https://www.propanestationfinder.com/learn/what-is-an-opd-valve/"
+   ],
+   "quote": "shuts off the fill when propane reaches 80 percent",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "A 20 percent empty space is kept at the top for expansion.",
+   "sources": [
+    "https://www.propanetankstore.com/blog/opd-valve-what-is-it-/"
+   ],
+   "quote": "A 20% empty space, in the upper portion of the tank is retained for fuel expansion.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "Rising liquid pushes a float upward, which stops the flow into the cylinder.",
+   "sources": [
+    "https://www.propane101.com/opdcylindervalves.htm"
+   ],
+   "quote": "pushes a float upward stopping the flow of gas into the bottle",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "A float inside the tank valve shuts off the fill.",
+   "sources": [
+    "https://www.propanestationfinder.com/learn/what-is-an-opd-valve/"
+   ],
+   "quote": "a float inside the tank valve that shuts off the fill",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "The remaining space lets the liquid expand as it warms.",
+   "sources": [
+    "https://www.propanestationfinder.com/learn/what-is-an-opd-valve/"
+   ],
+   "quote": "The remaining space lets the liquid expand as it warms.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "An overfilled tank can vent propane through the relief valve in a hot car or in the sun.",
+   "sources": [
+    "https://www.propanestationfinder.com/learn/what-is-an-opd-valve/"
+   ],
+   "quote": "can vent propane through the relief valve when it sits in a hot car or in the sun",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "The gas discharged by the relief valve is flammable.",
+   "sources": [
+    "https://www.ncagr.gov/divisions/standards/standards-proper-storage-propane-containers"
+   ],
+   "quote": "This discharge is also flammable. This is why it must be stored away from fire and flame.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "Cylinders with these valves are still filled by weight, as the law requires.",
+   "sources": [
+    "https://www.propane101.com/opdcylindervalves.htm"
+   ],
+   "quote": "Bottles equipped with OPD valves are still to be filled by weight as required by law.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "The device was designed as a secondary safety mechanism.",
+   "sources": [
+    "https://www.propane101.com/opdcylindervalves.htm"
+   ],
+   "quote": "It was designed as a secondary safety mechanism.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
+   "text": "As of April 1, 2002, the device is required on US propane cylinders of 4 to 40 pounds.",
+   "sources": [
+    "https://www.eldoradocounty.ca.gov/Public-Safety-Justice/Waste-Disposal/Solid-Waste-Disposal/Propane-Tanks"
+   ],
+   "quote": "As of April 1, 2002, OPDs are required on all propane cylinders between 4 and 40 pounds propane capacity",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c11": {
+   "text": "Cylinders with the device can be identified by a triangular handwheel.",
+   "sources": [
+    "https://www.eldoradocounty.ca.gov/Public-Safety-Justice/Waste-Disposal/Solid-Waste-Disposal/Propane-Tanks"
+   ],
+   "quote": "Propane cylinders with OPDs can be identified by a triangular hand-wheel",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

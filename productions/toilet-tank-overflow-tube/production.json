@@ -1,0 +1,190 @@
+{
+ "id": "toilet-tank-overflow-tube",
+ "series": "FAILSAFE",
+ "title": {
+  "en": "Why Is There an Open Pipe Inside Your Toilet Tank?"
+ },
+ "languages": {
+  "en": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 1.08
+  }
+ },
+ "cover": {
+  "shot": "hook",
+  "frame": 30,
+  "text": {
+   "en": [
+    "WHY IS IT",
+    "OPEN?"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "The open pipe in your toilet guards your floor."
+   },
+   "claims": [
+    "c3",
+    "c4"
+   ],
+   "picture": "Extreme macro cutaway filling the frame: the vermilion overflow tube's open mouth standing in a toilet tank. Water is already rising and trembling just under its lip on the first frame, lit warm amber against dark petrol. A first tongue of water tips over the edge."
+  },
+  {
+   "id": "save",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "When filling won't stop, it sends extra water into the bowl."
+   },
+   "claims": [
+    "c3"
+   ],
+   "picture": "Doll's-house side cutaway of the whole toilet. Water keeps pouring into the tank, slides over the lip of the vermilion tube, falls down inside it and arrives in the bowl below. The tank level holds steady and the floor stays dry."
+  },
+  {
+   "id": "float",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "Normally, a rising float shuts the water off."
+   },
+   "claims": [
+    "c1",
+    "c2"
+   ],
+   "picture": "Close view inside the tank: a cream float cup rides upward with the water, pushing a chunky toy-like lever that presses a petrol-grey plug onto the inlet. The stream thins and stops. The vermilion tube stands quiet and dry beside it."
+  },
+  {
+   "id": "stuck",
+   "pad": 0.35,
+   "estimate": 4.2,
+   "vo": {
+    "en": "But floats come loose. Valves fail. The water keeps climbing."
+   },
+   "claims": [
+    "c3"
+   ],
+   "picture": "Macro of the same parts: the float pops off its arm and bobs away, and the valve plug sits crooked so a stream keeps gushing. The water line climbs past a painted level mark toward the tank rim."
+  },
+  {
+   "id": "rim",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "So the pipe ends below the tank's rim, with no cap."
+   },
+   "claims": [
+    "c7"
+   ],
+   "picture": "Straight side view like a measuring diagram: the tank rim and the vermilion tube's open top, with a clear gap between them. Rising water reaches the lower edge first and slips into the tube, leaving the gap above it dry."
+  },
+  {
+   "id": "history",
+   "pad": 0.35,
+   "estimate": 6.43,
+   "vo": {
+    "en": "That float valve? Mexican priest José Antonio de Alzate described the modern version in seventeen ninety."
+   },
+   "claims": [
+    "c6"
+   ],
+   "picture": "Warm candlelit study as a small doll's-house room: a big-headed vinyl priest-scientist in dark clothes at a desk, drawing a lever and hollow ball with a quill. Beside them a little water basin with a working model float rises and closes its spout."
+  },
+  {
+   "id": "cost",
+   "pad": 0.35,
+   "estimate": 3.83,
+   "vo": {
+    "en": "The catch: water keeps running, sometimes gallons every minute."
+   },
+   "claims": [
+    "c5"
+   ],
+   "picture": "Wide cutaway of the bathroom and the pipes under the floor: water loops endlessly from inlet to tank, down the vermilion tube, through the bowl and out the drain. A row of toy jugs fills one after another beside the toilet as a visual counter."
+  },
+  {
+   "id": "close",
+   "pad": 1.0,
+   "estimate": 5.31,
+   "vo": {
+    "en": "So if your toilet won't stop, fix it. What's keeping your floor dry?"
+   },
+   "claims": [
+    "c3",
+    "c4"
+   ],
+   "picture": "A big-headed vinyl figure in socks lifts the tank lid on a dry floor and peers in. The camera dives past their face into the tank, ending on the same extreme close-up of the vermilion tube's open mouth as the first frame, water just under its lip."
+  }
+ ],
+ "claims": {
+  "c1": {
+   "text": "The float makes the valve turn water on when the tank is empty and off when it is full.",
+   "sources": [
+    "https://www.mrrooter.com/about/blog/how-toilet-tanks-work/"
+   ],
+   "quote": "They make the valve turn on the water once the tank is empty and turn off the water when the tank is full.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c2": {
+   "text": "When the float rises to the set level, the tank stops filling.",
+   "sources": [
+    "https://www.mrrooter.com/about/blog/how-toilet-tanks-work/"
+   ],
+   "quote": "to rise to the set level, the tank stops filling.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c3": {
+   "text": "The overflow tube is a failsafe that sends extra water into the bowl if the float comes loose or the filler valve malfunctions.",
+   "sources": [
+    "https://www.mrrooter.com/about/blog/how-toilet-tanks-work/"
+   ],
+   "quote": "Acts as a failsafe if the float ball comes loose or the filler valve malfunctions, preventing a tank overflow by redirecting extra water into the toilet bowl.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c4": {
+   "text": "The overflow tube is a safety device that keeps the tank from spilling water onto the floor.",
+   "sources": [
+    "https://www.hunker.com/12495059/how-to-fix-an-overflow-in-a-toilet-tank/"
+   ],
+   "quote": "The overflow tube, which is a safety device, prevents the tank from spilling water onto the floor",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c5": {
+   "text": "An open fill valve can pass three to five gallons of water per minute.",
+   "sources": [
+    "https://www.nyc.gov/site/dep/water/detecting-toilet-leaks.page"
+   ],
+   "quote": "Water can flow through an open fill valve at a rate of three to five gallons per minute",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "José Antonio de Alzate y Ramírez, a Mexican priest and scientist, described the modern float valve in 1790.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ballcock"
+   ],
+   "quote": "José Antonio de Alzate y Ramírez, a Mexican priest and scientist, who described the device in 1790",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "The overflow tube ends a little below the top of the tank and lets excess water drain into the bowl.",
+   "sources": [
+    "https://www.greatersudbury.ca/live/water-wastewater-treatment-compliance/water/water-efficiency-and-conservation/water-efficiency-and-conservation-accordion-2-toilet-leaks/overflow-tubes/"
+   ],
+   "quote": "rises to within an inch or two from the top of the toilet tank to allow excess water to drain into the toilet bowl",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  }
+ }
+}

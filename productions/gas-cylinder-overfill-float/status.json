@@ -1,0 +1,22 @@
+{
+ "subject": "Gas cylinder overfill float",
+ "state": "rejected",
+ "origin": "auto",
+ "created": "2027-01-01 10:05",
+ "resumes": 3,
+ "topic": {
+  "subject": "Gas cylinder overfill float",
+  "mechanism": "Inside the grill-style propane cylinder, a float rides up on the liquid during filling, much like the float in a toilet tank. Near 80% full it trips a linkage that closes the inlet valve. Build it as a steel cylinder, a float on a lever, a cam and a vermilion shut-off plug. The close-up is the triangular handwheel, which marks a valve with this device in the US.",
+  "danger": "An overfilled cylinder has no room for the liquid to expand as it warms. Pressure climbs and the relief valve can vent flammable gas beside a grill or a home.",
+  "true_story": "The US fire code NFPA 58 (1998 edition onward) brought in overfill prevention devices for 4 to 40 lb cylinders. Sources give April 2002 as the date older cylinders could no longer be refilled without one.",
+  "why_it_works_on_screen": "It is a household gas object, in the same family as our best film, the gas stove valve. The surprise is that a full tank is deliberately one fifth empty. The rising float gives one clear motion with a visible stop. The triangle wheel is a US and North American marking, so keep the hook on the cylinder itself.",
+  "source_urls": [
+   "https://mde.maryland.gov/programs/land/RecyclingandOperationsprogram/documents/PropaneCylinders.pdf",
+   "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6810905",
+   "https://forestriverinc.com/files/Component-Manuals/Safety/Manchester%20Tank%20-%20LP%20Gas%20Helpful%20Hints.pdf",
+   "https://www.eldoradocounty.ca.gov/Public-Safety-Justice/Waste-Disposal/Solid-Waste-Disposal/Propane-Tanks"
+  ]
+ },
+ "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "updated": "2027-01-01 10:08"
+}

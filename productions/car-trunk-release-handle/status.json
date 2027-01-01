@@ -1,9 +1,9 @@
 {
  "subject": "Car trunk release handle",
- "state": "working",
+ "state": "rejected",
  "origin": "auto",
  "created": "2027-01-01 06:47",
- "resumes": 0,
+ "resumes": 3,
  "topic": {
   "subject": "Car trunk release handle",
   "mechanism": "A handle inside the trunk pulls a cable. The cable turns a lever that lifts the pawl off the latch claw, and a spring raises the lid. Build it from a handle, a cable in a tube, a lever, a pawl, a claw and a spring. The handle is vermilion.",
@@ -15,5 +15,7 @@
    "https://www.federalregister.gov/documents/2000/10/20/00-27038/federal-motor-vehicle-safety-standards-interior-trunk-release",
    "https://www.kidsandcars.org/news/the-glowing-trunk-handle-exists-because-of-one-kidnapping"
   ]
- }
+ },
+ "reason": "failed 3 times: TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+ "updated": "2027-01-01 09:51"
 }
