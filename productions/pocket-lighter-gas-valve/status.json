@@ -1,6 +1,6 @@
 {
  "subject": "Pocket lighter gas valve",
- "state": "ready",
+ "state": "uploaded",
  "origin": "auto",
  "created": "2027-01-01 05:22",
  "resumes": 0,
@@ -20,5 +20,8 @@
  "updated": "2027-01-02 05:28",
  "step": "done",
  "ready_at": "2027-01-02T05:28:52Z",
- "film": "53244773141"
+ "film": "53244773141",
+ "youtube_id": "aHOdvt4N2fk",
+ "uploaded_at": "2027-01-02T11:30:20Z",
+ "fingerprint": "91b8452144ac3cb2"
 }
