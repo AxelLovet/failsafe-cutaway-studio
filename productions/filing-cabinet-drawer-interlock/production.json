@@ -2,7 +2,7 @@
  "id": "filing-cabinet-drawer-interlock",
  "series": "FAILSAFE",
  "title": {
-  "en": "Why Won't That Second Filing Cabinet Drawer Open?"
+  "en": "Why Won't This Filing Cabinet Drawer Open?"
  },
  "languages": {
   "en": {
@@ -16,8 +16,8 @@
   "frame": 30,
   "text": {
    "en": [
-    "NOT STUCK",
-    "SAVING YOU"
+    "NOT LOCKED",
+    "WON'T OPEN"
    ]
   }
  },
@@ -25,157 +25,152 @@
   {
    "id": "hook",
    "pad": 0.35,
-   "estimate": 3.09,
+   "estimate": 4.2,
    "vo": {
-    "en": "This stuck filing drawer is protecting you."
+    "en": "This filing cabinet drawer won't open. Nobody turned a key."
    },
    "claims": [
-    "c1",
-    "c6"
+    "c2"
    ],
-   "picture": "Extreme close-up filling the frame: a big-headed vinyl figure's chunky hand is already yanking the handle of the second drawer of a toy-like filing cabinet. The drawer jerks a hair and stops dead, twice. Dark petrol surroundings, warm amber rim light. A thin sliver of vermilion glints through the gap beside the drawer."
+   "picture": "Extreme close-up: a big vinyl hand is already yanking a drawer handle on frame one. The drawer front fills the frame in warm amber light against dark petrol. It jerks a hair and stops dead, twice. The keyhole at the top edge sits untouched."
   },
   {
    "id": "reveal",
    "pad": 0.35,
-   "estimate": 4.2,
+   "estimate": 3.46,
    "vo": {
-    "en": "No key turned. Another open drawer is holding it shut."
+    "en": "Your other open drawer is holding it shut."
    },
    "claims": [
     "c1",
-    "c2"
+    "c5"
    ],
-   "picture": "The cabinet's side wall swings away like a doll's house. The camera pulls back slightly to show the top drawer open and, beside the second drawer, a vermilion blocker hooked firmly against it. The hand tugs again and the blocker holds. The small keyhole on the front stays motionless."
+   "picture": "The camera pulls back and the cabinet side splits open like a doll's house. The drawer just above is wide open. Down the side channel runs a column of chunky vermilion catches. A glowing outline traces from the open drawer's wedge to the catch blocking the tugged drawer."
   },
   {
-   "id": "lift",
+   "id": "tip",
    "pad": 0.35,
-   "estimate": 4.2,
+   "estimate": 4.57,
    "vo": {
-    "en": "In one typical design, that open drawer lifts a bar."
+    "en": "Why? Two heavy drawers out can tip the cabinet onto you."
    },
    "claims": [
-    "c2",
-    "c3"
+    "c6",
+    "c7"
    ],
-   "picture": "Macro cutaway, time rewound: the top drawer slides out and a small peg on its side rides up a ramp on a long vertical rigid bar, pushing the whole bar upward in one clean step. The bar is plain metal grey and runs past every drawer."
+   "picture": "Wide room view. A big-headed vinyl office worker stands before a tall cabinet. A pale ghost copy with two loaded drawers out leans slowly toward them and freezes well short. The real cabinet, one drawer open, stands firm. No impact."
   },
   {
-   "id": "hooks",
+   "id": "push",
+   "pad": 0.35,
+   "estimate": 4.57,
+   "vo": {
+    "en": "In one design, your open drawer shoves this red catch up."
+   },
+   "claims": [
+    "c3"
+   ],
+   "picture": "Macro cutaway, replayed from closed. A sloped steel block on the drawer's side slides forward, meets the bottom edge of one vermilion catch and rides under it, forcing it straight up in slow motion."
+  },
+  {
+   "id": "stack",
    "pad": 0.35,
    "estimate": 3.46,
    "vo": {
-    "en": "The bar raises hooks that catch the others."
+    "en": "That one lifts every catch stacked above it."
+   },
+   "claims": [
+    "c4"
+   ],
+   "picture": "Tall narrow view up the side channel. The raised vermilion catch bumps the next, which bumps the next, a quick ripple upward through the column of rigid bars."
+  },
+  {
+   "id": "block",
+   "pad": 0.35,
+   "estimate": 7.17,
+   "vo": {
+    "en": "Now tug a lower drawer. Its catch needs to go up, but the open drawer blocks the way."
    },
    "claims": [
     "c3",
-    "c4"
+    "c5"
    ],
-   "picture": "Side cutaway of the full stack: as the grey bar rises, rigid vermilion blockers beside each closed drawer swing up one after another into matching notches. The camera travels down the row as each one lands."
-  },
-  {
-   "id": "why",
-   "pad": 0.35,
-   "estimate": 4.2,
-   "vo": {
-    "en": "Why? Two open drawers can tip the cabinet onto you."
-   },
-   "claims": [
-    "c5",
-    "c6"
-   ],
-   "picture": "Wide view, restrained: a see-through imagined version with no blockers, two loaded drawers out, the cabinet leaning slowly toward a big-headed vinyl office worker. It freezes at a gentle tilt, well before contact. A dotted amber dot marking the weight slides forward past the front foot."
-  },
-  {
-   "id": "reset",
-   "pad": 0.35,
-   "estimate": 4.2,
-   "vo": {
-    "en": "Shut it, and gravity drops the bar, freeing the rest."
-   },
-   "claims": [
-    "c7"
-   ],
-   "picture": "Macro cutaway: the open top drawer glides closed, the grey bar sinks under its own weight, and the vermilion blockers tip back out of their notches one by one. The hand then slides the second drawer open smoothly."
-  },
-  {
-   "id": "law",
-   "pad": 0.35,
-   "estimate": 6.06,
-   "vo": {
-    "en": "In December twenty twenty-two, President Biden signed a dresser tip-over law. Dressers, not filing cabinets."
-   },
-   "claims": [
-    "c8",
-    "c9"
-   ],
-   "picture": "A big-headed vinyl figure at a small desk signs a sheet with a fat pen under a warm lamp. Beside the desk a toy clothes dresser with folded shirts lights up amber, while a filing cabinet slides back into petrol shadow."
+   "picture": "Macro cutaway holding two levels in one frame. Above, the open drawer's steel block sits in the channel, plugging the space the catches would need. Below, a hand tugs a shut drawer; its sloped block shoves at its vermilion catch, which bumps the catches above and stops against the open drawer's block. The lower drawer halts with a small jolt."
   },
   {
    "id": "anchor",
    "pad": 0.35,
-   "estimate": 3.46,
+   "estimate": 4.2,
    "vo": {
-    "en": "Still, anchor tall drawer furniture to your wall."
+    "en": "Still, strap it to the wall. That stops deadly tip-overs."
    },
    "claims": [
-    "c10"
+    "c9"
    ],
-   "picture": "Medium shot: a vinyl figure fastens a grey strap from the back of a tall drawer unit to the wall, then gives it a firm tug. The unit stays put. A small child figure plays safely at a distance."
+   "picture": "Medium view from the side. A visible gap between cabinet back and wall. Vinyl hands fix a dark metal strap from the cabinet top to the wall and tug it snug. The vermilion column stays visible in the open side."
   },
   {
    "id": "close",
    "pad": 1.0,
-   "estimate": 3.83,
+   "estimate": 4.57,
    "vo": {
-    "en": "Now, still think that stuck drawer is just jammed?"
+    "en": "So shut the other drawer before you call this one broken."
    },
    "claims": [
-    "c1"
+    "c1",
+    "c8"
    ],
-   "picture": "Back to the filing cabinet with the top drawer open: the camera pushes in past the vermilion blocker to the same extreme close-up of the hand gripping the second drawer's handle, beginning to pull, matching the first frame."
+   "picture": "The hand lets go of the stubborn handle. The camera tilts up to the drawer left open above, and the hand pushes it home. The vermilion catches drop in a neat cascade. The camera pushes back down to an extreme close-up of the shut drawer front, matching the first frame."
   }
  ],
  "claims": {
   "c1": {
-   "text": "Opening one drawer moves a bar vertically, which locks the other drawers against opening.",
+   "text": "Drawer interlocks let a user open only one drawer at a time, to prevent the cabinet from tipping over.",
    "sources": [
-    "https://patents.google.com/patent/US4239309A/en"
+    "https://patents.google.com/patent/US3941441A/en"
    ],
-   "quote": "vertical movement of the bar or bars upon opening of one drawer locks the other drawers against opening",
+   "quote": "which allow a cabinet user to open only one drawer at a time to thereby prevent the cabinet from tipping over.",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
   "c2": {
-   "text": "When one drawer is open, the other drawers are locked from opening.",
+   "text": "In some interlocks, opening a drawer is what locks the remaining drawers closed.",
    "sources": [
-    "https://patents.google.com/patent/US7823992B2/en"
+    "https://patents.google.com/patent/US3941441A/en"
    ],
-   "quote": "When one of the drawers is open, the other drawers will be locked from opening.",
+   "quote": "When a drawer is opened the rod rotates and locks the remaining drawers in a closed position.",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
   "c3": {
-   "text": "In this design the bar moves upward so that lock members lock the other drawers.",
+   "text": "In one design, the advancing drawer forces a catch upward.",
    "sources": [
-    "https://patents.google.com/patent/US4239309A/en"
+    "https://patents.google.com/patent/US4820002A/en"
    ],
-   "quote": "upwardly so that the other lock members 24 lock the other drawers from being opened",
+   "quote": "horizontal advancement of the drawer and retainer force the catch 15c upwardly",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
   "c4": {
-   "text": "A hook provides the locking action with a drawer.",
+   "text": "In that design, the raised catch forces up all the catches above it.",
    "sources": [
-    "https://patents.google.com/patent/US4239309A/en"
+    "https://patents.google.com/patent/US4820002A/en"
    ],
-   "quote": "extends forwardly and upwardly to provide locking action with the adjacent drawer",
+   "quote": "That catch in turn forces upwardly all the other catches above it in the cabinet channel.",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
   "c5": {
-   "text": "With two or more drawers open, the cabinet can topple over.",
+   "text": "The open drawer's retainer blocks the lower catches from moving up.",
+   "sources": [
+    "https://patents.google.com/patent/US4820002A/en"
+   ],
+   "quote": "The retainer of an open drawer blocks upward displacement of any lower catches,",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "With two or more drawers open, a cabinet can topple.",
    "sources": [
     "https://patents.google.com/patent/US3941441A/en"
    ],
@@ -183,43 +178,25 @@
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
-  "c6": {
-   "text": "The interlock keeps the cabinet from possibly tipping over forward.",
-   "sources": [
-    "https://patents.google.com/patent/US4239309A/en"
-   ],
-   "quote": "prevents the center of gravity of the file cabinet from moving so far forward as to possibly tip the cabinet over forwardly",
-   "confidence": "medium",
-   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
-  },
   "c7": {
-   "text": "As the drawer closes, gravity lets the bar move down.",
+   "text": "Heavily loaded drawers can tip a cabinet onto the person opening them.",
    "sources": [
-    "https://patents.google.com/patent/US4239309A/en"
+    "https://patents.google.com/patent/US4820002A/en"
    ],
-   "quote": "is allowed to move downwardly under the bias of gravity as the drawer closing continues",
+   "quote": "heavily loaded drawers tend to tip the cabinet onto a person opening the drawers",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
   "c8": {
-   "text": "President Biden signed the STURDY Act on December 29, 2022.",
+   "text": "The displaced catches fall back by gravity.",
    "sources": [
-    "https://www.govinfo.gov/content/pkg/FR-2023-05-04/html/2023-08997.htm"
+    "https://patents.google.com/patent/US4820002A/en"
    ],
-   "quote": "On December 29, 2022, President Biden signed STURDY into law.",
+   "quote": "all the displaced catches fall easily by gravity",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
   "c9": {
-   "text": "STURDY is a law about dresser tip-overs.",
-   "sources": [
-    "https://cpsc.gov/Newsroom/News-Releases/2023/CPSC-Adopts-Final-Consumer-Product-Safety-Standard-to-Prevent-Tip-overs-of-Dressers-and-Other-Clothing-Storage-Units"
-   ],
-   "quote": "STURDY, which stands for Stop Tip-overs of Unstable, Risky Dressers on Youth, was signed into law in December 2022.",
-   "confidence": "medium",
-   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
-  },
-  "c10": {
    "text": "Anchoring furniture with drawers to the wall prevents tip-over injuries and deaths.",
    "sources": [
     "https://www.anchorit.gov/"

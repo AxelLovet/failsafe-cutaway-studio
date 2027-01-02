@@ -1,6 +1,6 @@
 {
  "subject": "Blender lid safety switch",
- "state": "working",
+ "state": "rejected",
  "origin": "auto",
  "created": "2027-01-01 05:29",
  "resumes": 0,
@@ -15,6 +15,7 @@
    "https://www.usa.philips.com/c-t/XC000013238/my-philips-blender-is-not-working"
   ]
  },
- "reason": "",
- "updated": "2027-01-01 05:33"
+ "reason": "measurements failed: colour fidelity vs rendered frames 13.2/255 (lift)",
+ "updated": "2027-01-02 16:29",
+ "step": "film"
 }

@@ -2,7 +2,7 @@
  "id": "blender-lid-safety-switch",
  "series": "FAILSAFE",
  "title": {
-  "en": "Your Blender's Lid May Be Half of the On Switch"
+  "en": "Your Blender Lid Can Be a Hidden Switch"
  },
  "languages": {
   "en": {
@@ -16,8 +16,8 @@
   "frame": 30,
   "text": {
    "en": [
-    "NO LID?",
-    "NO SPIN"
+    "THE LID IS",
+    "A SWITCH"
    ]
   }
  },
@@ -25,177 +25,143 @@
   {
    "id": "hook",
    "pad": 0.35,
-   "estimate": 3.46,
-   "vo": {
-    "en": "Your blender's blades are waiting for the lid."
-   },
-   "claims": [
-    "c_open",
-    "c_arm"
-   ],
-   "picture": "Extreme top-down close-up into an open glass jug: four steel blades fill the frame. On the first frame a big-headed toy figure's spoon is already dipping toward them and a finger is landing on the button at the frame edge. The blades twitch not at all. Amber light glints on the steel against dark petrol."
-  },
-  {
-   "id": "still",
-   "pad": 0.35,
-   "estimate": 4.57,
-   "vo": {
-    "en": "In this design, bump the button with it off. Nothing spins."
-   },
-   "claims": [
-    "c_open",
-    "c_speed"
-   ],
-   "picture": "Side view of the whole blender on a counter, lid lying beside it. The figure's elbow bumps the big button, which sinks and clicks. A cutaway in the base shows the motor perfectly still, with a visible gap in its wire. The spoon in the jug rests beside motionless blades."
-  },
-  {
-   "id": "post",
-   "pad": 0.35,
    "estimate": 4.2,
    "vo": {
-    "en": "A hollow post beside the jug hides a red plunger."
+    "en": "Lift this whirling blender's lid: one red part cuts power."
    },
    "claims": [
-    "c_post",
-    "c_plunger"
+    "c2",
+    "c3",
+    "c4"
    ],
-   "picture": "The camera slides to a slim upright post on the base, reaching just past the jug rim. Its front wall swings open like a doll's house door, revealing a vermilion plunger with a flat closed top, standing high above a thin metal strip."
-  },
-  {
-   "id": "press",
-   "pad": 0.35,
-   "estimate": 4.2,
-   "vo": {
-    "en": "Seat the lid, and its arm pushes that plunger down."
-   },
-   "claims": [
-    "c_arm",
-    "c_plunger"
-   ],
-   "picture": "Room view pulling into the post: the figure lowers the lid onto the jug with both mitten hands. A short arm on the lid's side points downward, enters the top of the post and drives the vermilion plunger down."
-  },
-  {
-   "id": "leaf",
-   "pad": 0.35,
-   "estimate": 4.94,
-   "vo": {
-    "en": "That bends a leaf spring, closing a switch. Now the button works."
-   },
-   "claims": [
-    "c_leaf",
-    "c_plunger",
-    "c_speed",
-    "c_open"
-   ],
-   "picture": "Macro cutaway: the vermilion plunger's lower end shoves a thin flat metal strip sideways until two contact dots touch. An amber glow runs along the wire to the motor. The figure presses the button and the blades whirl safely under the closed lid."
+   "picture": "Extreme macro filling the frame: the rim of a blender jug with a clear lid, blades already whirling below it. On the first frame a lid tab is seated on a vermilion plunger in a hollow stalk. The tab rocks up a few millimetres, the plunger follows it, and the blades begin to slow."
   },
   {
    "id": "lift",
    "pad": 0.35,
-   "estimate": 5.31,
+   "estimate": 3.83,
    "vo": {
-    "en": "Lift the lid. Another spring raises the plunger, and the motor's power stops."
+    "en": "A spring throws it up, and two contacts part."
    },
    "claims": [
-    "c_return",
-    "c_open"
+    "c2",
+    "c3"
    ],
-   "picture": "Same macro cutaway, slightly wider: the lid arm rises out of the post, a small coil spring pushes the vermilion plunger up, the flat strip springs back, the contacts part and the amber glow in the wire goes dark. In the jug above, the blades wind down to still."
+   "picture": "Macro cutaway inside the stalk only, no lid or hand in view. A coil spring uncoils and shoves the vermilion plunger upward. Freed from its tip, a thin metal strip springs back and two contacts part, leaving a clear gap as a small amber lamp in the circuit goes dark."
   },
   {
-   "id": "jug",
+   "id": "why",
    "pad": 0.35,
-   "estimate": 5.31,
+   "estimate": 4.2,
    "vo": {
-    "en": "Why not just check for the jug? It could still be wide open."
+    "en": "A start button can't see your hand near the blades."
    },
    "claims": [
-    "c_danger"
+    "c6"
    ],
-   "picture": "Wide view: the jug clunks onto the base and a green-free amber tick lamp shows it is seated. The camera rises to look straight down the completely open top at the blades, while the figure's hand with a spoon hovers above and stops."
+   "picture": "Top-down view into an open jug with still blades, the lid lying on the counter. A toy figure's rounded hand with a spoon reaches down toward the blades, while the figure's other hand moves toward a large cream start button on the base. The vermilion plunger stands raised in its post beside the jug."
+  },
+  {
+   "id": "dead",
+   "pad": 0.35,
+   "estimate": 3.46,
+   "vo": {
+    "en": "With the lid off, pressing it does nothing."
+   },
+   "claims": [
+    "c3"
+   ],
+   "picture": "Macro side view of the cream start button and the base. The toy finger presses the button down twice. Behind it the blades stay perfectly still, the amber motor lamp stays dark, and the raised vermilion plunger does not move."
+  },
+  {
+   "id": "press",
+   "pad": 0.35,
+   "estimate": 7.17,
+   "vo": {
+    "en": "Close the lid: its tab drives the red plunger down, bending a springy arm until the switch closes."
+   },
+   "claims": [
+    "c1",
+    "c4",
+    "c5"
+   ],
+   "picture": "One continuous cutaway move down the hollow post beside the jug. The lid lowers, its tab enters the top of the post and drives the long vermilion plunger down as its spring squeezes. The camera follows the plunger to its tip, which bends a brass leaf spring sideways until two contacts touch and a small amber lamp glows."
+  },
+  {
+   "id": "story",
+   "pad": 0.35,
+   "estimate": 8.65,
+   "vo": {
+    "en": "A different blender's blades could run with its bottle off. Target had sold about one hundred ninety-nine thousand, and they were recalled."
+   },
+   "claims": [
+    "c7",
+    "c8"
+   ],
+   "picture": "A clearly different product on a quiet dark petrol shop shelf lit in warm amber, with a cream label reading VIVITAR BOTTLE BLENDER, 2025. A small clear bottle stands detached beside its white base, whose bare little blades are turning. A vinyl figure's hand stops short of the base. The camera pulls back along a long row of identical boxes as a cream return crate slides in."
   },
   {
    "id": "close",
    "pad": 1.0,
-   "estimate": 6.43,
+   "estimate": 4.94,
    "vo": {
-    "en": "So in this design, that lid isn't just for splashes. It's half of the on switch."
+    "en": "Back on this jug, the lid is more than a splash guard."
    },
    "claims": [
-    "c_arm",
-    "c_speed",
-    "c_open",
-    "c_locked"
+    "c4",
+    "c5"
    ],
-   "picture": "The figure sets the lid on; smoothie splashes against its underside. The lid turns see-through along its arm, the vermilion plunger sinks, and the button lights amber, two halves of one circuit. The camera dives through the lid toward the blades, matching the first frame."
+   "picture": "Back to the jug with the hollow post. The lid lowers while the figure watches, and drops of smoothie are caught under it. The camera dives toward the rim as the tab meets the vermilion plunger and presses it home, ending in the same extreme macro as the opening with blades spinning up."
   }
  ],
  "claims": {
-  "c_open": {
-   "text": "In this design the switch is normally open, so the motor is disabled because it gets no power.",
+  "c1": {
+   "text": "In this design the base has a hollow upright stalk at one side.",
    "sources": [
     "https://patents.google.com/patent/US6513966"
    ],
-   "quote": "normally in an open condition so that the motor is disabled since it does not receive power",
+   "quote": "The base unit includes a hollow upstanding projection or stalk 31 at one side.",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
-  "c_arm": {
-   "text": "The lid has an arm with a downward switch-operating projection.",
+  "c2": {
+   "text": "An internal spring pushes the actuator (plunger) upward, away from the spring arm.",
    "sources": [
     "https://patents.google.com/patent/US6513966"
    ],
-   "quote": "The lid includes an arm having a downwardly extending switch operating projection",
+   "quote": "is biased upwardly, away from the spring arm 32, by an internal spring 35",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
-  "c_post": {
-   "text": "The base has a hollow upright projection at one side.",
+  "c3": {
+   "text": "The switch is normally open, so the motor gets no power.",
    "sources": [
     "https://patents.google.com/patent/US6513966"
    ],
-   "quote": "The base unit includes a hollow upstanding projection at one side.",
+   "quote": "The switch 20 is normally in an open condition so that the motor is disabled since it does not receive power.",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
-  "c_plunger": {
-   "text": "The lid's projection engages a plunger and presses it to move the interlock switch.",
+  "c4": {
+   "text": "The lid's projection engages the plunger and pushes it down to move the switch.",
    "sources": [
     "https://patents.google.com/patent/US6513966"
    ],
-   "quote": "the projection engages a plunger and presses it into a position in which the interlock switch is moved",
+   "quote": "will engage with the plunger 34 and depress it to a position in which the switch 20 is moved",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
-  "c_leaf": {
-   "text": "The interlock switch has an arm that is a flexible leaf spring.",
+  "c5": {
+   "text": "The spring arm is flexed sideways, closing the switch.",
    "sources": [
     "https://patents.google.com/patent/US6513966"
    ],
-   "quote": "wherein the interlock switch means has a switch arm which comprises a flexible leaf spring",
+   "quote": "flex the spring arm 32 substantially horizontally, effectively closing the switch 20 to an enabled condition",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
-  "c_speed": {
-   "text": "The base also has a separate on, off and speed control switch.",
-   "sources": [
-    "https://patents.google.com/patent/US6513966"
-   ],
-   "quote": "Base unit 13 also includes an on/off/speed control switch",
-   "confidence": "medium",
-   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
-  },
-  "c_return": {
-   "text": "An internal spring biases the actuator upward, away from the spring arm.",
-   "sources": [
-    "https://patents.google.com/patent/US6513966"
-   ],
-   "quote": "is biased upwardly, away from the spring arm",
-   "confidence": "medium",
-   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
-  },
-  "c_danger": {
-   "text": "There is a potential danger if the blades can turn while the top of the container is fully open.",
+  "c6": {
+   "text": "Blades that can turn while the container is open are a potential danger.",
    "sources": [
     "https://patents.google.com/patent/US6513966"
    ],
@@ -203,12 +169,21 @@
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
-  "c_locked": {
-   "text": "On another maker's kitchen machine, the attachment and lid must be locked in place before it will operate.",
+  "c7": {
+   "text": "The recalled blender's blades could keep operating with the bottle not attached to the blender.",
    "sources": [
-    "https://www.kenwoodworld.com/en-gb/faqs/MultiPro-OneTouch%E2%84%A2:-What-are-the-built-in-safety-features-of-the-appliance/a/584176"
+    "https://www.cpsc.gov/Recalls/2025/Sakar-Recalls-Vivitar-Blender-Bottles-Due-to-Laceration-Hazard-Sold-Exclusively-at-Target"
    ],
-   "quote": "The attachment and lid need to be locked in place for the machine to operate.",
+   "quote": "The blender's blades can continue to operate when the bottle is not attached to the blender, posing a laceration hazard.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "About 199,000 Vivitar Blender Bottles sold at Target were recalled.",
+   "sources": [
+    "https://www.ktvu.com/news/blender-bottles-sold-target-recalled"
+   ],
+   "quote": "Approximately 199,000 Vivitar Blender Bottles sold at Target nationwide were recalled on April 3",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   }
