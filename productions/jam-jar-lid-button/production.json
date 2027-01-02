@@ -2,7 +2,7 @@
  "id": "jam-jar-lid-button",
  "series": "FAILSAFE",
  "title": {
-  "en": "Your Jar Lid Can Tell If Air Got In. Here's How"
+  "en": "No Click From Your Jam Lid? Don't Taste It"
  },
  "languages": {
   "en": {
@@ -16,8 +16,8 @@
   "frame": 30,
   "text": {
    "en": [
-    "THIS POP",
-    "MATTERS"
+    "DID IT",
+    "CLICK?"
    ]
   }
  },
@@ -25,105 +25,97 @@
   {
    "id": "hook",
    "pad": 0.35,
-   "estimate": 4.2,
+   "estimate": 3.46,
    "vo": {
-    "en": "Your jar lid can tell if air got in. Listen."
+    "en": "Your jam lid's missing click can mean danger."
    },
    "claims": [
-    "c1",
-    "c2",
-    "c4"
+    "c4",
+    "c5",
+    "c14"
    ],
-   "picture": "Extreme macro of one jar lid filling the frame. The vermilion dome is already flexing on the first frame and snaps from down to up, making the lid shiver and a few small toy air balls bounce off. Dark petrol background, amber rim light."
+   "picture": "Extreme macro: a metal jar lid fills the frame against dark petrol, lit warm amber. On the first frame the vermilion dome button is already standing high while a vinyl finger and thumb are twisting the lid. No rings of light come out. The thumb taps the raised vermilion disc, which dips and bobs straight back up."
   },
   {
-   "id": "vacuum",
-   "pad": 0.35,
-   "estimate": 3.09,
-   "vo": {
-    "en": "A sealed jar holds a vacuum underneath."
-   },
-   "claims": [
-    "c1"
-   ],
-   "picture": "The jar splits open like a doll's house. Above the food is an almost empty headspace with only two lonely toy air balls drifting. The camera glides down from the lid into the gap. The vermilion dome rests in its down position."
-  },
-  {
-   "id": "push",
-   "pad": 0.35,
-   "estimate": 3.83,
-   "vo": {
-    "en": "So the air outside pushes this little dome down."
-   },
-   "claims": [
-    "c3",
-    "c1"
-   ],
-   "picture": "Side cutaway of the lid. A crowd of toy air balls above hops onto the dome, a rigid vermilion disc on a small hinged lever, while only two balls push back from below. The disc clicks into its lower position."
-  },
-  {
-   "id": "break",
+   "id": "up",
    "pad": 0.35,
    "estimate": 4.57,
    "vo": {
-    "en": "Break the seal, air rushes in, and it springs back. Pop."
-   },
-   "claims": [
-    "c2",
-    "c4"
-   ],
-   "picture": "A big-headed vinyl figure's hand twists the lid. A gap opens at the rim, toy air balls stream into the headspace and push up from below, and the vermilion disc flips to its upper position with a hop."
-  },
-  {
-   "id": "nose",
-   "pad": 0.35,
-   "estimate": 4.2,
-   "vo": {
-    "en": "And your nose can't help. You can't smell botulism toxin."
+    "en": "Button already up before you open it? Throw the jar out."
    },
    "claims": [
     "c5"
    ],
-   "picture": "A big-headed vinyl figure in a warm kitchen lifts an ordinary-looking jar and sniffs it, then shrugs. The food inside looks perfectly normal. The camera pushes in past the face to the jar. No red except the raised dome on the lid."
+   "picture": "A big-headed vinyl figure in a warm kitchen holds a normal-looking jar, spoon ready. The view punches in on the lid, where the vermilion button is standing high. The figure lowers the spoon, drops the closed jar into a bin and shuts the bin."
   },
   {
-   "id": "warn",
+   "id": "toxin",
    "pad": 0.35,
-   "estimate": 4.57,
+   "estimate": 3.09,
    "vo": {
-    "en": "Button already up? The seal may be broken. Don't eat it."
+    "en": "Botulism toxin can't be seen or smelled."
    },
    "claims": [
-    "c6",
-    "c7"
+    "c10"
    ],
-   "picture": "A shelf of identical jars seen wide. The camera slides along flat lids and stops at one whose vermilion dome stands up. A vinyl figure's hand sets that jar apart, away from the others, and drops it into a bin."
+   "picture": "Macro of an unopened jar with its vermilion button high, the toy jam inside looking perfectly ordinary. A big-headed figure sweeps a magnifying glass across the glass, finds nothing, leans in to sniff and shrugs."
+  },
+  {
+   "id": "seal",
+   "pad": 0.35,
+   "estimate": 6.43,
+   "vo": {
+    "en": "Outside air pins that button down. Break the seal, air rushes in, and it snaps up."
+   },
+   "claims": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "picture": "One continuous doll's-house cutaway of the jar and lid, showing chunky toy jam and the headspace under the lid. A crowd of small cream toy balls bounces on top and shoves the vermilion rigid disc, mounted on a small visible spring lever, into its low position, with only a few balls drifting underneath. Then a vinyl hand twists the lid, a gap opens at the rim, balls stream into the headspace and push from below, and the lever flicks the disc to its high position."
   },
   {
    "id": "story",
    "pad": 0.35,
-   "estimate": 7.17,
+   "estimate": 6.06,
    "vo": {
-    "en": "In nineteen thirty-four, New York's Carl Schoonmaker filed a patent for a dome showing home canners their seal."
+    "en": "In nineteen thirty-four, a New York inventor filed plans for a seal you can see."
    },
    "claims": [
+    "c6",
+    "c7",
     "c8",
-    "c9",
-    "c10"
+    "c9"
    ],
-   "picture": "A warm vintage kitchen workbench. A big-headed vinyl inventor lowers a dome-topped closure onto a glass canning jar; the vermilion dome sinks gently inward as the jar cools, and the inventor leans in and nods."
+   "picture": "Wide view of a small nineteen-thirties kitchen diorama with a steaming canning pot. A big-headed vinyl inventor points at a glass jar cooling on the table. Its vermilion dome dips into the low position as the jar seals, and the inventor nods at a drawing of the lid."
+  },
+  {
+   "id": "limit",
+   "pad": 0.35,
+   "estimate": 4.94,
+   "vo": {
+    "en": "But down isn't proof. Spurting, mold or a bad smell? Toss it."
+   },
+   "claims": [
+    "c11",
+    "c12",
+    "c13"
+   ],
+   "picture": "Macro of a jar with its vermilion button low. A vinyl hand opens it: a little spurt of toy liquid jumps out, then the view tips inside to show a fuzzy cream-grey patch of mold on the jam, and the big-headed figure wrinkles their nose. The hand closes the jar and sets it into a bin."
   },
   {
    "id": "close",
    "pad": 1.0,
-   "estimate": 4.57,
+   "estimate": 3.83,
    "vo": {
-    "en": "So before you twist, check the button. It may already know."
+    "en": "Twist and hear nothing? Stop before that first spoonful."
    },
    "claims": [
-    "c6"
+    "c4",
+    "c14",
+    "c15"
    ],
-   "picture": "A vinyl figure's hand reaches for a jar and pauses above the lid. The camera dives into an extreme macro of the vermilion dome, matching the framing of the first shot so the film loops."
+   "picture": "Back in the warm kitchen, the figure twists a jar lid and tilts an ear toward it. No rings of light appear. The spoon stops in mid-air and is set down. The view pushes in tight on the lid, its vermilion button standing high, ending on the same framing as the first shot."
   }
  ],
  "claims": {
@@ -137,33 +129,78 @@
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
   "c2": {
-   "text": "The button snaps back up when the vacuum is relieved.",
+   "text": "The higher pressure of the air outside the jar presses and holds the lid down.",
    "sources": [
-    "https://patents.google.com/patent/US5016769A"
+    "https://healthycanning.com/lids-for-home-canning/"
    ],
-   "quote": "causes the button 24 to snap up to its initial position when the vacuum within the container is relieved",
+   "quote": "the greater pressure of the air outside the jar is pressing and holding the lid down.",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
   "c3": {
-   "text": "Atmospheric pressure depresses the dome of a sealed closure.",
+   "text": "When the vacuum is released, stored energy snaps the button up.",
    "sources": [
-    "https://patents.google.com/patent/US2040798A"
+    "https://patents.google.com/patent/US5016769A"
    ],
-   "quote": "causes the atmospheric pressure to collapse or depress the dome shaped body H",
+   "quote": "causes the button 24 to snap up to its initial position",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
   "c4": {
-   "text": "The button can be heard to pop as the closure is twisted off.",
+   "text": "The button can be heard to pop as the lid is twisted off.",
    "sources": [
     "https://patents.google.com/patent/US5016769A"
    ],
-   "quote": "It is also very reassuring to hear the button \"pop\" as the closure is twisted off the container.",
+   "quote": "hear the button \"pop\" as the closure is twisted off the container",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
   "c5": {
+   "text": "Jars with broken seals or a popped-up top should be thrown out.",
+   "sources": [
+    "https://www.canada.ca/en/health-canada/services/food-nutrition/legislation-guidelines/guidance-documents/model-guideline-food-safety-food-banks.html"
+   ],
+   "quote": "Jars which have the seals broken (or the top has popped up) should be discarded.",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c6": {
+   "text": "Carl Schoonmaker of New York patented a telltale closure device.",
+   "sources": [
+    "https://patents.google.com/patent/US2040798A/en"
+   ],
+   "quote": "TELLTALE CLOSURE DEVICE Carl Schoonmaker, New York",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c7": {
+   "text": "The patent application was filed on June 5, 1934.",
+   "sources": [
+    "https://patents.google.com/patent/US2040798A/en"
+   ],
+   "quote": "Application June 5, 1934, Serial N0. 729,069",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c8": {
+   "text": "The telltale shows the pressure difference to denote that the container is sealed.",
+   "sources": [
+    "https://patents.google.com/patent/US2040798A/en"
+   ],
+   "quote": "visibly indicates a difference in pressure between the interior of the container and atmospheric pressure",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c9": {
+   "text": "The device was for containers used in home canning.",
+   "sources": [
+    "https://patents.google.com/patent/US2040798A/en"
+   ],
+   "quote": "or other similar containers used in the home canning of foods",
+   "confidence": "medium",
+   "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
+  },
+  "c10": {
    "text": "The toxin that causes botulism cannot be seen, smelled or tasted.",
    "sources": [
     "https://www.cdc.gov/botulism/prevention/home-canned-foods.html"
@@ -172,48 +209,48 @@
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
-  "c6": {
-   "text": "A raised button can mean the seal was broken, for example by rough handling, slow leakage or cracked glass.",
+  "c11": {
+   "text": "A sealed lid's sound alone does not establish that canned food is safe.",
    "sources": [
-    "https://patents.google.com/patent/US5016769A"
+    "https://extension.psu.edu/is-my-sealed-jar-safe"
    ],
-   "quote": "has the seal been broken because of other causes, such as: severe handling, slow leakage or cracked glass",
+   "quote": "Safety of a canned good depends upon more than a lid pinging as it cools.",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
-  "c7": {
-   "text": "Food from a jar found unsealed in storage should not be eaten.",
+  "c12": {
+   "text": "A container that spurts liquid or foam when opened shows a sign of contamination and should be thrown out.",
    "sources": [
-    "https://extension.psu.edu/when-a-jar-becomes-unsealed"
+    "https://www.cdc.gov/botulism/prevention/home-canned-foods.html"
    ],
-   "quote": "If you find an unsealed jar in storage, do not eat the product.",
+   "quote": "The container spurts liquid or foam when opened",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
-  "c8": {
-   "text": "The patent application was filed on June 5, 1934.",
+  "c13": {
+   "text": "Food that is discolored, moldy or smells bad shows a sign of contamination and should be thrown out.",
    "sources": [
-    "https://patents.google.com/patent/US2040798A"
+    "https://www.cdc.gov/botulism/prevention/home-canned-foods.html"
    ],
-   "quote": "Application June 5, 1934, Serial N0. 729,069",
+   "quote": "The food is discolored, moldy, or smells bad",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
-  "c9": {
-   "text": "The inventor was Carl Schoonmaker of New York.",
+  "c14": {
+   "text": "A baby-food jar whose lid does not pop when opened should not be used.",
    "sources": [
-    "https://patents.google.com/patent/US2040798A"
+    "https://www.fda.gov/food/people-risk-foodborne-illness/once-baby-arrives-food-safety-moms-be"
    ],
-   "quote": "Carl Schoonmaker, New York; N. Y.",
+   "quote": "If the jar lid doesn't \"pop\" when opened, don't use the product.",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   },
-  "c10": {
-   "text": "The device let home canners know whether the contents had been properly sealed.",
+  "c15": {
+   "text": "Food from a jar with an unsealed lid should not be tasted.",
    "sources": [
-    "https://patents.google.com/patent/US2040798A"
+    "https://nchfp.uga.edu/how/can/general-information/identifying-and-handling-spoiled-canned-food/"
    ],
-   "quote": "may positively know whether or not the contents of the container have been properly sealed",
+   "quote": "Do not taste food from a jar with an unsealed lid or food that shows signs of spoilage.",
    "confidence": "medium",
    "note": "Quotation found on the page by program; line compared with the passage by an independent agent."
   }

@@ -4,11 +4,12 @@
  },
  "youtube_ai_use": "Yes",
  "en": {
-  "description": "The little dome in a jar lid is held down by outside air pressing against the vacuum inside, and it usually springs up when air gets in. A button that is down suggests the seal held, but it does not prove the food is safe. Not every jar or lid has this button, and you should also discard containers that are leaking, bulging or damaged.\n\nScenes are simplified illustrations, not safety advice.\n\nSources\nhttps://patents.google.com/patent/US5016769A\nhttps://patents.google.com/patent/US2040798A\nhttps://www.cdc.gov/botulism/prevention/home-canned-foods.html\nhttps://extension.psu.edu/when-a-jar-becomes-unsealed",
+  "description": "That little dome in a jar lid is held down while the jar keeps its vacuum, and it can pop up when the seal breaks. If it is already up, or a button lid gives no pop when you first open it, don't eat what's inside; the FDA gives the no-pop advice for baby-food jars. A button that is down is not a guarantee that the food is safe: throw out food that spurts, smells bad or shows mold, and remember that botulism toxin cannot be seen, smelled or tasted. Not every jar lid has a button, and lids without one may not pop.\n\nScenes are simplified illustrations, not safety advice.\n\nSources\nhttps://patents.google.com/patent/US5016769A\nhttps://healthycanning.com/lids-for-home-canning/\nhttps://www.canada.ca/en/health-canada/services/food-nutrition/legislation-guidelines/guidance-documents/model-guideline-food-safety-food-banks.html\nhttps://patents.google.com/patent/US2040798A/en\nhttps://www.cdc.gov/botulism/prevention/home-canned-foods.html\nhttps://extension.psu.edu/is-my-sealed-jar-safe\nhttps://www.fda.gov/food/people-risk-foodborne-illness/once-baby-arrives-food-safety-moms-be\nhttps://nchfp.uga.edu/how/can/general-information/identifying-and-handling-spoiled-canned-food/",
   "hashtags": [
-   "#HowItWorks",
    "#FoodSafety",
-   "#Engineering",
+   "#HowItWorks",
+   "#EverydayEngineering",
+   "#3DAnimation",
    "#Shorts"
   ]
  }
