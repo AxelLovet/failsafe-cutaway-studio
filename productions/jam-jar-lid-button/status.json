@@ -1,6 +1,6 @@
 {
  "subject": "Jam jar lid button",
- "state": "ready",
+ "state": "uploaded",
  "origin": "auto",
  "created": "2027-01-01 05:27",
  "resumes": 0,
@@ -20,5 +20,8 @@
  "updated": "2027-01-02 11:35",
  "step": "done",
  "ready_at": "2027-01-02T11:35:15Z",
- "film": "53279383765"
+ "film": "53279383765",
+ "youtube_id": "lIXLhfrUubY",
+ "uploaded_at": "2027-01-02T16:31:42Z",
+ "fingerprint": "b7574c113b4f0aae"
 }
