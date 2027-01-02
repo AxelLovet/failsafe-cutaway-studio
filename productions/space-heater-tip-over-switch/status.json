@@ -1,6 +1,6 @@
 {
  "subject": "Space heater tip-over switch",
- "state": "uploaded",
+ "state": "published",
  "origin": "auto",
  "created": "2027-01-01 01:15",
  "resumes": 0,
@@ -23,5 +23,6 @@
  "film": "53190633191",
  "youtube_id": "dOHGK02e17g",
  "uploaded_at": "2027-01-01T21:21:48Z",
- "fingerprint": "7e697c28588bd99a"
+ "fingerprint": "7e697c28588bd99a",
+ "published_at": "2027-01-02T05:30:11Z"
 }
